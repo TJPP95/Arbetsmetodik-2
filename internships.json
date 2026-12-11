@@ -1,0 +1,3113 @@
+[
+  {
+    "id": 1,
+    "title": "Frontendutvecklare (LIA)",
+    "company": "Nordkod AB",
+    "city": "Malmö",
+    "location": {
+      "lat": 55.605,
+      "lng": 13.0038
+    },
+    "remote": false,
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React"
+    ],
+    "description": "Du blir en del av ett team på fem som bygger kundportaler för fastighetsbolag. Vi vill att du kan HTML, CSS och JavaScript på riktigt och är nyfiken på React. Du får en egen handledare och egna uppgifter från dag ett.",
+    "weeks": 10,
+    "startDate": "2027-03-15",
+    "applicationDeadline": "2027-01-15",
+    "postedDate": "2026-11-20",
+    "contact": {
+      "name": "Sara Lindqvist",
+      "email": "sara.lindqvist@nordkod.example"
+    }
+  },
+  {
+    "id": 2,
+    "title": "Fullstackutvecklare JavaScript (LIA)",
+    "company": "Bryggan Software",
+    "city": "Göteborg",
+    "location": {
+      "lat": 57.7089,
+      "lng": 11.9746
+    },
+    "remote": false,
+    "technologies": [
+      "JavaScript",
+      "TypeScript",
+      "Node.js",
+      "Express",
+      "React"
+    ],
+    "description": "Vi utvecklar bokningssystem för skärgårdstrafik. LIA-perioden är upplagd kring ett eget delprojekt med stöd av en senior utvecklare. Hybrid: tre dagar på kontoret i Majorna.",
+    "weeks": 10,
+    "startDate": "2027-03-15",
+    "applicationDeadline": "2027-01-31",
+    "postedDate": "2026-11-25",
+    "contact": {
+      "name": "Johan Ek",
+      "email": "johan.ek@bryggan.example"
+    }
+  },
+  {
+    "id": 3,
+    "title": "Utvecklare JavaScript/TypeScript (LIA)",
+    "company": "Lingon Labs",
+    "city": "Stockholm",
+    "location": {
+      "lat": 59.3293,
+      "lng": 18.0686
+    },
+    "remote": false,
+    "technologies": [
+      "TypeScript",
+      "Vue",
+      "Vite",
+      "Git"
+    ],
+    "description": "Produktbolag inom digital hälsa. Du arbetar i vårt frontendteam med komponenter i Vue och TypeScript, deltar i code review och daily. Vi tar emot två LIA-studerande per period.",
+    "weeks": 8,
+    "startDate": "2027-03-22",
+    "applicationDeadline": "2027-01-10",
+    "postedDate": "2026-11-18",
+    "contact": {
+      "name": "Amina Yusuf",
+      "email": "amina.yusuf@lingonlabs.example"
+    }
+  },
+  {
+    "id": 4,
+    "title": "Webbutvecklare React (LIA)",
+    "company": "Fyrtornet Digital",
+    "city": "Helsingborg",
+    "location": {
+      "lat": 56.0465,
+      "lng": 12.6945
+    },
+    "remote": false,
+    "technologies": [
+      "React",
+      "JavaScript",
+      "Sass",
+      "REST API"
+    ],
+    "description": "Webbyrå med femton anställda som bygger sajter och webbappar åt kommuner och föreningar. Hos oss får du vara med i hela flödet från skiss till driftsättning.",
+    "weeks": 10,
+    "startDate": "2027-03-15",
+    "applicationDeadline": "2027-02-01",
+    "postedDate": "2026-12-01",
+    "contact": {
+      "name": "Petter Holm",
+      "email": "petter.holm@fyrtornet.example"
+    }
+  },
+  {
+    "id": 5,
+    "title": "Frontendutvecklare med fokus på tillgänglighet (LIA)",
+    "company": "Kompassen UX",
+    "city": "Lund",
+    "location": {
+      "lat": 55.7047,
+      "lng": 13.191
+    },
+    "remote": false,
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "WCAG",
+      "Figma"
+    ],
+    "description": "Vi gör tillgänglighetsgranskningar och bygger om offentliga webbplatser så att de klarar WCAG 2.2. Du behöver bry dig om semantisk HTML och tangentbordsnavigering. Ingen ramverkserfarenhet krävs.",
+    "weeks": 10,
+    "startDate": "2027-03-15",
+    "applicationDeadline": "2027-01-20",
+    "postedDate": "2026-11-28",
+    "contact": {
+      "name": "Linnea Åberg",
+      "email": "linnea.aberg@kompassen.example"
+    }
+  },
+  {
+    "id": 6,
+    "title": "Systemutvecklare Java (LIA)",
+    "company": "Granit Systems",
+    "city": "Linköping",
+    "location": {
+      "lat": 58.4108,
+      "lng": 15.6214
+    },
+    "remote": false,
+    "technologies": [
+      "Java",
+      "Spring Boot",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "description": "Backendutveckling av ärendehanteringssystem för myndigheter. Vi söker dig som läser en Java-inriktad utbildning och vill arbeta med Spring Boot och relationsdatabaser.",
+    "weeks": 12,
+    "startDate": "2027-03-01",
+    "applicationDeadline": "2027-01-15",
+    "postedDate": "2026-11-15",
+    "contact": {
+      "name": "Mats Berglund",
+      "email": "mats.berglund@granit.example"
+    }
+  },
+  {
+    "id": 7,
+    "title": "Frontendutvecklare e-handel (LIA)",
+    "company": "Hamnkontoret",
+    "city": "Göteborg",
+    "location": {
+      "lat": 57.7089,
+      "lng": 11.9746
+    },
+    "remote": false,
+    "technologies": [
+      "JavaScript",
+      "Next.js",
+      "React",
+      "Tailwind"
+    ],
+    "description": "Vi driver e-handel för tre varumärken inom friluftsliv. LIA-studerande arbetar i vårt frontendteam med produktsidor, kassaflöde och prestanda. Hybrid möjligt efter introduktionen.",
+    "weeks": 10,
+    "startDate": "2027-03-15",
+    "applicationDeadline": "2026-12-20",
+    "postedDate": "2026-11-10",
+    "contact": {
+      "name": "Elin Sandberg",
+      "email": "elin.sandberg@hamnkontoret.example"
+    }
+  },
+  {
+    "id": 8,
+    "title": ".NET-utvecklare C# (LIA)",
+    "company": "Tornet Konsult",
+    "city": "Stockholm",
+    "location": {
+      "lat": 59.3293,
+      "lng": 18.0686
+    },
+    "remote": false,
+    "technologies": [
+      "C#",
+      ".NET",
+      "Azure",
+      "SQL Server"
+    ],
+    "description": "Konsultbolag med uppdrag inom bank och försäkring. Du arbetar i ett team som bygger interna system i C# och .NET, med Azure som plattform.",
+    "weeks": 12,
+    "startDate": "2027-03-01",
+    "applicationDeadline": "2027-01-08",
+    "postedDate": "2026-11-12",
+    "contact": {
+      "name": "Henrik Palm",
+      "email": "henrik.palm@tornet.example"
+    }
+  },
+  {
+    "id": 9,
+    "title": "Frontendutvecklare (LIA, distans)",
+    "company": "Mossa Interactive",
+    "city": "Umeå",
+    "location": {
+      "lat": 63.8258,
+      "lng": 20.263
+    },
+    "remote": true,
+    "technologies": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Storybook"
+    ],
+    "description": "Helt distansbaserat team som bygger designsystem och komponentbibliotek för kunder i hela Norden. Vi träffas på video varje morgon och arbetar asynkront resten av dagen. Du behöver vara självgående och tycka om att skriva.",
+    "weeks": 10,
+    "startDate": "2027-03-15",
+    "applicationDeadline": "2027-01-25",
+    "postedDate": "2026-12-02",
+    "contact": {
+      "name": "Oskar Nyström",
+      "email": "oskar.nystrom@mossa.example"
+    }
+  },
+  {
+    "id": 10,
+    "title": "Webbutvecklare WordPress och frontend (LIA)",
+    "company": "Kvist & Söner IT",
+    "city": "Jönköping",
+    "location": {
+      "lat": 57.7826,
+      "lng": 14.1618
+    },
+    "remote": false,
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "WordPress",
+      "PHP"
+    ],
+    "description": "Familjeägd byrå som bygger och förvaltar webbplatser för småföretag i Småland. Du arbetar nära kunderna och får ansvar för egna sajter tidigt. Grundläggande PHP lär vi dig på plats.",
+    "weeks": 10,
+    "startDate": "2027-03-15",
+    "applicationDeadline": "2027-02-10",
+    "postedDate": "2026-12-03",
+    "contact": {
+      "name": "Anders Kvist",
+      "email": "anders.kvist@kvistsoner.example"
+    }
+  },
+  {
+    "id": 11,
+    "title": "DevSecOps-praktikant (LIA)",
+    "company": "Skärgårdsbyrån",
+    "city": "Stockholm",
+    "location": {
+      "lat": 59.3293,
+      "lng": 18.0686
+    },
+    "remote": false,
+    "technologies": [
+      "Kubernetes",
+      "Terraform",
+      "Linux",
+      "CI/CD",
+      "Python"
+    ],
+    "description": "Vi bygger och säkrar driftsplattformar för fintechbolag. Du behöver vana vid Linux och grundläggande skriptning. Frontendkunskaper är inte relevanta för rollen.",
+    "weeks": 12,
+    "startDate": "2027-03-01",
+    "applicationDeadline": "2027-01-15",
+    "postedDate": "2026-11-22",
+    "contact": {
+      "name": "Fredrik Ström",
+      "email": "fredrik.strom@skargardsbyran.example"
+    }
+  },
+  {
+    "id": 12,
+    "title": "Frontendutvecklare Vue (LIA)",
+    "company": "Älvdata",
+    "city": "Karlstad",
+    "location": {
+      "lat": 59.3793,
+      "lng": 13.5036
+    },
+    "remote": false,
+    "technologies": [
+      "Vue",
+      "JavaScript",
+      "CSS",
+      "Pinia"
+    ],
+    "description": "Vi utvecklar system för skogsbruk och logistik. Frontendteamet arbetar i Vue 3 och behöver förstärkning under våren. Du får arbeta med kartvyer och datavisualisering.",
+    "weeks": 10,
+    "startDate": "2027-03-15",
+    "applicationDeadline": "2027-01-29",
+    "postedDate": "2026-11-30",
+    "contact": {
+      "name": "Karin Åslund",
+      "email": "karin.aslund@alvdata.example"
+    }
+  },
+  {
+    "id": 13,
+    "title": "Fullstackutvecklare (LIA)",
+    "company": "Klinga Tech",
+    "city": "Uppsala",
+    "location": {
+      "lat": 59.8586,
+      "lng": 17.6389
+    },
+    "remote": false,
+    "technologies": [
+      "JavaScript",
+      "Node.js",
+      "MongoDB",
+      "React",
+      "Git"
+    ],
+    "description": "Startup inom utbildningsteknik med åtta anställda. Du arbetar över hela stacken men med tyngdpunkt där du är starkast. Vi förväntar oss att du är van vid Git och pull requests.",
+    "weeks": 10,
+    "startDate": "2027-03-22",
+    "applicationDeadline": "2027-02-05",
+    "postedDate": "2026-12-04",
+    "contact": {
+      "name": "Jonas Klinga",
+      "email": "jonas.klinga@klinga.example"
+    }
+  },
+  {
+    "id": 14,
+    "title": "Testautomatiserare (LIA)",
+    "company": "Granit Systems",
+    "city": "Linköping",
+    "location": {
+      "lat": 58.4108,
+      "lng": 15.6214
+    },
+    "remote": false,
+    "technologies": [
+      "JavaScript",
+      "Playwright",
+      "Cypress",
+      "Git"
+    ],
+    "description": "Vi bygger upp automatiserade tester för våra webbgränssnitt och söker dig som kan JavaScript och vill lära dig testverktyg som Playwright. Bra ingång för frontendutvecklare som vill förstå kvalitetsarbete.",
+    "weeks": 10,
+    "startDate": "2027-03-15",
+    "applicationDeadline": "2027-01-22",
+    "postedDate": "2026-11-26",
+    "contact": {
+      "name": "Mats Berglund",
+      "email": "mats.berglund@granit.example"
+    }
+  },
+  {
+    "id": 15,
+    "title": "Frontendutvecklare (LIA)",
+    "company": "Blåbär Digital",
+    "city": "Malmö",
+    "location": {
+      "lat": 55.605,
+      "lng": 13.0038
+    },
+    "remote": false,
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Figma"
+    ],
+    "description": "Liten designdriven byrå i Västra hamnen. Vi söker dig som tycker om att få en skiss i Figma att bli pixelperfekt HTML och CSS, och som vill lära dig mer JavaScript på vägen.",
+    "weeks": 10,
+    "startDate": "2027-03-15",
+    "applicationDeadline": "2026-12-05",
+    "postedDate": "2026-11-05",
+    "contact": {
+      "name": "Maja Rask",
+      "email": "maja.rask@blabar.example"
+    }
+  },
+  {
+    "id": 16,
+    "title": "Mobilutvecklare Kotlin (LIA)",
+    "company": "Fjärden Apps",
+    "city": "Västerås",
+    "location": {
+      "lat": 59.6099,
+      "lng": 16.5448
+    },
+    "remote": false,
+    "technologies": [
+      "Kotlin",
+      "Android",
+      "Jetpack Compose"
+    ],
+    "description": "Vi utvecklar Androidappar för kollektivtrafik. Du behöver ha läst mobilutveckling eller motsvarande. Ingen webbutveckling ingår i rollen.",
+    "weeks": 12,
+    "startDate": "2027-03-01",
+    "applicationDeadline": "2027-01-12",
+    "postedDate": "2026-11-17",
+    "contact": {
+      "name": "Daniel Fors",
+      "email": "daniel.fors@fjarden.example"
+    }
+  },
+  {
+    "id": 17,
+    "title": "Utvecklare TypeScript/React (LIA, hybrid)",
+    "company": "Lingon Labs",
+    "city": "Stockholm",
+    "location": {
+      "lat": 59.3293,
+      "lng": 18.0686
+    },
+    "remote": false,
+    "technologies": [
+      "TypeScript",
+      "React",
+      "GraphQL",
+      "Jest"
+    ],
+    "description": "Andra teamet hos oss arbetar i React och TypeScript mot ett GraphQL-API. Du får skriva komponenter och tester och delta i våra tvåveckorssprintar. Två dagar på kontoret vid Odenplan.",
+    "weeks": 8,
+    "startDate": "2027-03-22",
+    "applicationDeadline": "2027-01-10",
+    "postedDate": "2026-11-18",
+    "contact": {
+      "name": "Amina Yusuf",
+      "email": "amina.yusuf@lingonlabs.example"
+    }
+  },
+  {
+    "id": 18,
+    "title": "Webbutvecklare (LIA)",
+    "company": "Norrsken Media",
+    "city": "Sundsvall",
+    "location": {
+      "lat": 62.3908,
+      "lng": 17.3069
+    },
+    "remote": false,
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Vue"
+    ],
+    "description": "Mediehus med lokaltidningar i Norrland. Vårt webbteam bygger nyhetssajter och interaktiva inslag. Du får arbeta med allt från CSS till Vue-komponenter, beroende på vad som behövs den veckan.",
+    "weeks": 10,
+    "startDate": "2027-03-15",
+    "applicationDeadline": "2027-02-12",
+    "postedDate": "2026-12-05",
+    "contact": {
+      "name": "Ingrid Sjölund",
+      "email": "ingrid.sjolund@norrsken.example"
+    }
+  },
+  {
+    "id": 19,
+    "title": "Dataingenjör Python (LIA)",
+    "company": "Älvdata",
+    "city": "Karlstad",
+    "location": {
+      "lat": 59.3793,
+      "lng": 13.5036
+    },
+    "remote": false,
+    "technologies": [
+      "Python",
+      "SQL",
+      "Airflow",
+      "dbt"
+    ],
+    "description": "Vårt dataplattformsteam söker en LIA-studerande med Python- och SQL-kunskaper för arbete med datapipelines. Rollen är inte lämplig för dig som läser frontendutveckling.",
+    "weeks": 12,
+    "startDate": "2027-03-01",
+    "applicationDeadline": "2027-01-29",
+    "postedDate": "2026-11-30",
+    "contact": {
+      "name": "Karin Åslund",
+      "email": "karin.aslund@alvdata.example"
+    }
+  },
+  {
+    "id": 20,
+    "title": "Frontendutvecklare (LIA, distans)",
+    "company": "Tallkotten",
+    "city": "Luleå",
+    "location": {
+      "lat": 65.5848,
+      "lng": 22.1547
+    },
+    "remote": true,
+    "technologies": [
+      "JavaScript",
+      "React",
+      "CSS",
+      "Git"
+    ],
+    "description": "Vi bygger ett verktyg för energiuppföljning i fastigheter och arbetar helt på distans. Du får en egen feature att äga under LIA-perioden, med daglig avstämning och code review på allt.",
+    "weeks": 10,
+    "startDate": "2027-03-15",
+    "applicationDeadline": "2027-02-01",
+    "postedDate": "2026-12-01",
+    "contact": {
+      "name": "Tove Lindgren",
+      "email": "tove.lindgren@tallkotten.example"
+    }
+  },
+  {
+    "id": 21,
+    "title": "Fullstackutvecklare JavaScript (LIA)",
+    "company": "Hamnkontoret",
+    "city": "Mölndal",
+    "location": {
+      "lat": 57.6554,
+      "lng": 12.0134
+    },
+    "remote": false,
+    "technologies": [
+      "JavaScript",
+      "Node.js",
+      "Express",
+      "React",
+      "PostgreSQL"
+    ],
+    "description": "Vårt lagersystem behöver ett nytt gränssnitt och ett par nya API-endpoints. Du arbetar med en senior utvecklare på plats i Mölndal och får se både frontend och backend.",
+    "weeks": 10,
+    "startDate": "2027-03-15",
+    "applicationDeadline": "2027-01-18",
+    "postedDate": "2026-11-24",
+    "contact": {
+      "name": "Elin Sandberg",
+      "email": "elin.sandberg@hamnkontoret.example"
+    }
+  },
+  {
+    "id": 22,
+    "title": "Frontendutvecklare (LIA)",
+    "company": "Stenbocken IT",
+    "city": "Örebro",
+    "location": {
+      "lat": 59.2753,
+      "lng": 15.2134
+    },
+    "remote": false,
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Bootstrap"
+    ],
+    "description": "IT-avdelning på ett tillverkande företag. Vi bygger interna verktyg för produktion och lager och vill ha hjälp att modernisera gränssnitten. Lugn arbetsmiljö och tydliga uppgifter.",
+    "weeks": 10,
+    "startDate": "2027-03-15",
+    "applicationDeadline": "2027-01-31",
+    "postedDate": "2026-11-27",
+    "contact": {
+      "name": "Per Stenbock",
+      "email": "per.stenbock@stenbocken.example"
+    }
+  },
+  {
+    "id": 23,
+    "title": "UX- och frontendpraktikant (LIA)",
+    "company": "Kompassen UX",
+    "city": "Lund",
+    "location": {
+      "lat": 55.7047,
+      "lng": 13.191
+    },
+    "remote": false,
+    "technologies": [
+      "Figma",
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "description": "Du arbetar mellan design och kod: prototyper i Figma som du sedan själv bygger i HTML, CSS och JavaScript. Vi söker någon som tycker om användartester och att iterera.",
+    "weeks": 10,
+    "startDate": "2027-03-15",
+    "applicationDeadline": "2027-01-20",
+    "postedDate": "2026-11-28",
+    "contact": {
+      "name": "Linnea Åberg",
+      "email": "linnea.aberg@kompassen.example"
+    }
+  },
+  {
+    "id": 24,
+    "title": "Systemutvecklare C# (LIA)",
+    "company": "Fjärden Apps",
+    "city": "Västerås",
+    "location": {
+      "lat": 59.6099,
+      "lng": 16.5448
+    },
+    "remote": false,
+    "technologies": [
+      "C#",
+      ".NET",
+      "Entity Framework",
+      "SQL Server"
+    ],
+    "description": "Backendteamet bakom våra appar söker en LIA-studerande med C#-kunskaper. Arbetet rör API:er och databasmodeller.",
+    "weeks": 12,
+    "startDate": "2027-03-01",
+    "applicationDeadline": "2026-12-01",
+    "postedDate": "2026-11-03",
+    "contact": {
+      "name": "Daniel Fors",
+      "email": "daniel.fors@fjarden.example"
+    }
+  },
+  {
+    "id": 25,
+    "title": "Frontendutvecklare (LIA)",
+    "company": "Vindrosen",
+    "city": "Växjö",
+    "location": {
+      "lat": 56.8777,
+      "lng": 14.8091
+    },
+    "remote": false,
+    "technologies": [
+      "JavaScript",
+      "TypeScript",
+      "Svelte",
+      "CSS"
+    ],
+    "description": "Vi bygger bokningssystem för vandrarhem och campingar. Frontend i Svelte, men du behöver inte kunna det i förväg, bara JavaScript ordentligt. Vi är sex personer och sitter centralt i Växjö.",
+    "weeks": 10,
+    "startDate": "2027-03-15",
+    "applicationDeadline": "2027-02-08",
+    "postedDate": "2026-12-06",
+    "contact": {
+      "name": "Nils Vinter",
+      "email": "nils.vinter@vindrosen.example"
+    }
+  },
+  {
+    "id": 26,
+    "title": "Webbutvecklare React (LIA)",
+    "company": "Bryggan Software",
+    "city": "Göteborg",
+    "location": {
+      "lat": 57.7089,
+      "lng": 11.9746
+    },
+    "remote": false,
+    "technologies": [
+      "React",
+      "TypeScript",
+      "REST API",
+      "Git"
+    ],
+    "description": "Vårt andra LIA-erbjudande i vår: ett renodlat frontenduppdrag i kundportalen för rederier. Du arbetar i React med TypeScript och får en egen handledare.",
+    "weeks": 10,
+    "startDate": "2027-03-15",
+    "applicationDeadline": "2027-01-31",
+    "postedDate": "2026-11-25",
+    "contact": {
+      "name": "Johan Ek",
+      "email": "johan.ek@bryggan.example"
+    }
+  },
+  {
+    "id": 27,
+    "title": "Frontendutvecklare (LIA, hybrid)",
+    "company": "Nordkod AB",
+    "city": "Malmö",
+    "location": {
+      "lat": 55.605,
+      "lng": 13.0038
+    },
+    "remote": false,
+    "technologies": [
+      "JavaScript",
+      "React",
+      "Tailwind",
+      "Vite"
+    ],
+    "description": "Andra platsen i vårt portalteam. Samma upplägg som vår första annons, men med möjlighet till två dagar hemifrån efter de första veckorna.",
+    "weeks": 10,
+    "startDate": "2027-03-15",
+    "applicationDeadline": "2027-01-15",
+    "postedDate": "2026-11-20",
+    "contact": {
+      "name": "Sara Lindqvist",
+      "email": "sara.lindqvist@nordkod.example"
+    }
+  },
+  {
+    "id": 28,
+    "title": "Utvecklare JavaScript (LIA)",
+    "company": "Kullen Kommunikation",
+    "city": "Halmstad",
+    "location": {
+      "lat": 56.6745,
+      "lng": 12.8568
+    },
+    "remote": false,
+    "technologies": [
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "Node.js"
+    ],
+    "description": "Kommunikationsbyrå som bygger kampanjsajter och interaktiva installationer för mässor. Mycket vanilla JavaScript, animationer och kreativa lösningar. Bra plats för dig som vill bli snabb i grunderna.",
+    "weeks": 10,
+    "startDate": "2027-03-15",
+    "applicationDeadline": "2027-02-15",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Lisa Kull",
+      "email": "lisa.kull@kullen.example"
+    }
+  },
+  {
+    "id": 29,
+    "title": "Frontendutvecklare (LIA, distans)",
+    "company": "Tallkotten",
+    "city": "Luleå",
+    "location": {
+      "lat": 65.5848,
+      "lng": 22.1547
+    },
+    "remote": true,
+    "technologies": [
+      "TypeScript",
+      "React",
+      "Playwright"
+    ],
+    "description": "Andra distansplatsen hos oss, med tyngdpunkt på testning av gränssnittet. Du skriver komponenter och de tester som hör till dem.",
+    "weeks": 10,
+    "startDate": "2027-03-15",
+    "applicationDeadline": "2027-02-01",
+    "postedDate": "2026-12-01",
+    "contact": {
+      "name": "Tove Lindgren",
+      "email": "tove.lindgren@tallkotten.example"
+    }
+  },
+  {
+    "id": 30,
+    "title": "Webbutvecklare (LIA)",
+    "company": "Gävle Webbstudio",
+    "city": "Gävle",
+    "location": {
+      "lat": 60.6749,
+      "lng": 17.1413
+    },
+    "remote": false,
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "WordPress"
+    ],
+    "description": "Tre personers byrå som bygger webbplatser för lokala företag och föreningar. Du får egna kunduppdrag från start och lär dig hela kedjan från möte till lansering.",
+    "weeks": 10,
+    "startDate": "2027-03-15",
+    "applicationDeadline": "2027-02-19",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Robert Gran",
+      "email": "robert.gran@gavlewebb.example"
+    }
+  },
+  {
+    "id": 31,
+    "title": "Frontendutvecklare (LIA)",
+    "company": "Älvdata",
+    "city": "Västerås",
+    "location": {
+      "lat": 59.6099,
+      "lng": 16.5448
+    },
+    "remote": false,
+    "technologies": [
+      "Sass",
+      "CSS",
+      "Git",
+      "Figma"
+    ],
+    "description": "Älvdata utvecklar webbappar för föreningar, och vi är nio anställda. Arbetet rör gränssnitt, tillgänglighet och prestanda, och du är med i hela flödet från skiss till driftsättning. Vi har tagit emot LIA-studerande i flera år och vet hur man gör det bra.",
+    "weeks": 8,
+    "startDate": "2027-03-08",
+    "applicationDeadline": "2027-01-28",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Karin Åslund",
+      "email": "karin.aslund@alvdata.example"
+    }
+  },
+  {
+    "id": 32,
+    "title": "Webbutvecklare WordPress och frontend (LIA)",
+    "company": "Gruvan Software",
+    "city": "Falun",
+    "location": {
+      "lat": 60.6065,
+      "lng": 15.6355
+    },
+    "remote": false,
+    "technologies": [
+      "CSS",
+      "WordPress",
+      "JavaScript",
+      "PHP"
+    ],
+    "description": "Vi är ett tjugotal utvecklare som bygger webbplatser åt föreningar. Du får ansvar för egna kundsajter tidigt och lär dig kedjan från möte till lansering. Vi tar emot tre LIA-studerande per period.",
+    "weeks": 10,
+    "startDate": "2027-03-01",
+    "applicationDeadline": "2026-12-14",
+    "postedDate": "2026-11-22",
+    "contact": {
+      "name": "Gustav Berg",
+      "email": "gustav.berg@gruvan.example"
+    }
+  },
+  {
+    "id": 33,
+    "title": "Utvecklare JavaScript (LIA)",
+    "company": "Vindrosen",
+    "city": "Växjö",
+    "location": {
+      "lat": 56.8777,
+      "lng": 14.8091
+    },
+    "remote": false,
+    "technologies": [
+      "Git",
+      "JavaScript",
+      "Node.js",
+      "HTML"
+    ],
+    "description": "Vi är ett tjugotal utvecklare som bygger bokningssystem åt kunder i hela Norden. Du skriver komponenter och de tester som hör till dem, och granskar andras pull requests. Vi sitter centralt i Växjö.",
+    "weeks": 8,
+    "startDate": "2027-03-01",
+    "applicationDeadline": "2027-01-21",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Nils Vinter",
+      "email": "nils.vinter@vindrosen.example"
+    }
+  },
+  {
+    "id": 34,
+    "title": "Dataingenjör Python (LIA)",
+    "company": "Lövskogen Labs",
+    "city": "Skövde",
+    "location": {
+      "lat": 58.3903,
+      "lng": 13.8461
+    },
+    "remote": false,
+    "technologies": [
+      "Python",
+      "dbt",
+      "Spark"
+    ],
+    "description": "Produktbolag med nio anställda. Vi gör mobilappar som används av föreningar. Du behöver vana vid Python och grundläggande kunskaper i databaser. Vi har tagit emot LIA-studerande i flera år och vet hur man gör det bra.",
+    "weeks": 12,
+    "startDate": "2027-09-06",
+    "applicationDeadline": "2027-02-16",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Emma Lövgren",
+      "email": "emma.lovgren@lovskogen.example"
+    }
+  },
+  {
+    "id": 35,
+    "title": "Frontendutvecklare med fokus på tillgänglighet (LIA)",
+    "company": "Stenbocken IT",
+    "city": "Örebro",
+    "location": {
+      "lat": 59.2753,
+      "lng": 15.2134
+    },
+    "remote": false,
+    "technologies": [
+      "WCAG",
+      "CSS",
+      "ARIA",
+      "Figma"
+    ],
+    "description": "Produktbolag med ett litet team. Vi gör e-handel som används av logistikföretag. Du får ansvar för egna kundsajter tidigt och lär dig kedjan från möte till lansering. Vi sitter centralt i Örebro.",
+    "weeks": 10,
+    "startDate": "2027-03-01",
+    "applicationDeadline": "2027-02-14",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Per Stenbock",
+      "email": "per.stenbock@stenbocken.example"
+    }
+  },
+  {
+    "id": 36,
+    "title": "Fullstackutvecklare JavaScript (LIA)",
+    "company": "Tornet Konsult",
+    "city": "Stockholm",
+    "location": {
+      "lat": 59.3293,
+      "lng": 18.0686
+    },
+    "remote": false,
+    "technologies": [
+      "REST API",
+      "React",
+      "MongoDB",
+      "Express",
+      "TypeScript"
+    ],
+    "description": "Vi är femton personer som bygger kundportaler åt kunder i hela Norden. Du får egna uppgifter från dag ett och en handledare som granskar allt du gör. Vi sitter centralt i Stockholm.",
+    "weeks": 12,
+    "startDate": "2027-03-22",
+    "applicationDeadline": "2027-02-12",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Henrik Palm",
+      "email": "henrik.palm@tornet.example"
+    }
+  },
+  {
+    "id": 37,
+    "title": "Utvecklare JavaScript/TypeScript (LIA)",
+    "company": "Sjöfararen",
+    "city": "Linköping",
+    "location": {
+      "lat": 58.4108,
+      "lng": 15.6214
+    },
+    "remote": false,
+    "technologies": [
+      "Jest",
+      "JavaScript",
+      "React"
+    ],
+    "description": "Hos oss, ett litet team i Linköping, arbetar vi med interna verktyg för vården. Under LIA-perioden äger du en egen feature, från skiss till merge. Vi har tagit emot LIA-studerande i flera år och vet hur man gör det bra.",
+    "weeks": 10,
+    "startDate": "2027-03-01",
+    "applicationDeadline": "2027-01-21",
+    "postedDate": "2026-12-01",
+    "contact": {
+      "name": "Lars Ahlgren",
+      "email": "lars.ahlgren@sjofararen.example"
+    }
+  },
+  {
+    "id": 38,
+    "title": "Systemutvecklare Java (LIA)",
+    "company": "Bryggan Software",
+    "city": "Göteborg",
+    "location": {
+      "lat": 57.7089,
+      "lng": 11.9746
+    },
+    "remote": false,
+    "technologies": [
+      "Spring Boot",
+      "PostgreSQL",
+      "Docker",
+      "Java"
+    ],
+    "description": "Bryggan Software utvecklar driftsplattformar för föreningar, och vi är ett team på sex. Du behöver vana vid Spring Boot och grundläggande kunskaper i databaser. Du blir en del av ett team som kör tvåveckorssprintar.",
+    "weeks": 12,
+    "startDate": "2027-03-15",
+    "applicationDeadline": "2027-01-19",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Johan Ek",
+      "email": "johan.ek@bryggan.example"
+    }
+  },
+  {
+    "id": 39,
+    "title": "Frontendutvecklare TypeScript (LIA)",
+    "company": "Vattentornet",
+    "city": "Kalmar",
+    "location": {
+      "lat": 56.6634,
+      "lng": 16.3567
+    },
+    "remote": false,
+    "technologies": [
+      "Git",
+      "React",
+      "Jest",
+      "TypeScript",
+      "Storybook"
+    ],
+    "description": "Vi är ett tjugotal utvecklare som bygger dashboards för uppföljning åt kommuner och regioner. Du får egna uppgifter från dag ett och en handledare som granskar allt du gör. Du blir en del av ett team som kör tvåveckorssprintar.",
+    "weeks": 10,
+    "startDate": "2027-03-22",
+    "applicationDeadline": "2027-03-09",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Agnes Rydberg",
+      "email": "agnes.rydberg@vattentornet.example"
+    }
+  },
+  {
+    "id": 40,
+    "title": "Frontendutvecklare Vue (LIA)",
+    "company": "Mossa Interactive",
+    "city": "Umeå",
+    "location": {
+      "lat": 63.8258,
+      "lng": 20.263
+    },
+    "remote": false,
+    "technologies": [
+      "JavaScript",
+      "Vite",
+      "TypeScript",
+      "Pinia"
+    ],
+    "description": "Hos oss, ett tjugotal utvecklare i Umeå, arbetar vi med dashboards för uppföljning för besöksnäringen. Du får ansvar för egna kundsajter tidigt och lär dig kedjan från möte till lansering. Hybrid: två dagar på kontoret i Umeå.",
+    "weeks": 10,
+    "startDate": "2027-03-15",
+    "applicationDeadline": "2027-02-07",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Oskar Nyström",
+      "email": "oskar.nystrom@mossa.example"
+    }
+  },
+  {
+    "id": 41,
+    "title": "Frontendutvecklare med fokus på tillgänglighet (LIA)",
+    "company": "Norrsken Media",
+    "city": "Sundsvall",
+    "location": {
+      "lat": 62.3908,
+      "lng": 17.3069
+    },
+    "remote": false,
+    "technologies": [
+      "ARIA",
+      "WCAG",
+      "JavaScript"
+    ],
+    "description": "Produktbolag med femton personer. Vi gör webbplatser som används av småföretag. Du får ansvar för egna kundsajter tidigt och lär dig kedjan från möte till lansering. Vi tar emot två LIA-studerande per period.",
+    "weeks": 10,
+    "startDate": "2027-09-06",
+    "applicationDeadline": "2027-02-15",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Ingrid Sjölund",
+      "email": "ingrid.sjolund@norrsken.example"
+    }
+  },
+  {
+    "id": 42,
+    "title": "Fullstackutvecklare JavaScript (LIA)",
+    "company": "Kajen Studio",
+    "city": "Göteborg",
+    "location": {
+      "lat": 57.7089,
+      "lng": 11.9746
+    },
+    "remote": false,
+    "technologies": [
+      "React",
+      "Express",
+      "REST API"
+    ],
+    "description": "Produktbolag med ett litet team. Vi gör webbplatser som används av banker. Vi förväntar oss att du kan HTML, CSS och JavaScript ordentligt och är nyfiken på resten. Vi tar emot en LIA-studerande per period.",
+    "weeks": 10,
+    "startDate": "2027-03-08",
+    "applicationDeadline": "2027-01-17",
+    "postedDate": "2026-11-19",
+    "contact": {
+      "name": "Simon Dahl",
+      "email": "simon.dahl@kajen.example"
+    }
+  },
+  {
+    "id": 43,
+    "title": "Testautomatiserare (LIA)",
+    "company": "Hällmark IT",
+    "city": "Eskilstuna",
+    "location": {
+      "lat": 59.371,
+      "lng": 16.5098
+    },
+    "remote": false,
+    "technologies": [
+      "Git",
+      "JavaScript",
+      "Cypress",
+      "Playwright"
+    ],
+    "description": "Vi är tolv personer som bygger webbappar åt småföretag. Vi förväntar oss att du kan HTML, CSS och JavaScript ordentligt och är nyfiken på resten. Vi sitter centralt i Eskilstuna.",
+    "weeks": 10,
+    "startDate": "2027-03-08",
+    "applicationDeadline": "2027-01-26",
+    "postedDate": "2026-11-29",
+    "contact": {
+      "name": "Björn Sahlin",
+      "email": "bjorn.sahlin@hallmark.example"
+    }
+  },
+  {
+    "id": 44,
+    "title": "Testautomatiserare (LIA, distans)",
+    "company": "Fiskebryggan IT",
+    "city": "Halmstad",
+    "location": {
+      "lat": 56.6745,
+      "lng": 12.8568
+    },
+    "remote": true,
+    "technologies": [
+      "TypeScript",
+      "Cypress",
+      "JavaScript",
+      "Git"
+    ],
+    "description": "Hos oss, ett tjugotal utvecklare i Halmstad, arbetar vi med designsystem och komponentbibliotek för detaljhandeln. Vi arbetar helt på distans, träffas på video varje morgon och arbetar asynkront resten av dagen. Vi träffas fysiskt två gånger under perioden.",
+    "weeks": 10,
+    "startDate": "2027-03-22",
+    "applicationDeadline": "2027-02-01",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Marcus Vik",
+      "email": "marcus.vik@fiskebryggan.example"
+    }
+  },
+  {
+    "id": 45,
+    "title": ".NET-utvecklare C# (LIA)",
+    "company": "Gävle Webbstudio",
+    "city": "Eskilstuna",
+    "location": {
+      "lat": 59.371,
+      "lng": 16.5098
+    },
+    "remote": false,
+    "technologies": [
+      "Entity Framework",
+      ".NET",
+      "Azure",
+      "SQL Server",
+      "C#"
+    ],
+    "description": "Produktbolag med ett litet team. Vi gör driftsplattformar som används av fastighetsbolag. Arbetet rör API:er, datamodeller och drift. Ingen webbutveckling ingår. Vi tar emot en LIA-studerande per period.",
+    "weeks": 12,
+    "startDate": "2027-03-01",
+    "applicationDeadline": "2027-01-12",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Robert Gran",
+      "email": "robert.gran@gavlewebb.example"
+    }
+  },
+  {
+    "id": 46,
+    "title": "Webbutvecklare (LIA)",
+    "company": "Norrsken Media",
+    "city": "Mölndal",
+    "location": {
+      "lat": 57.6554,
+      "lng": 12.0134
+    },
+    "remote": false,
+    "technologies": [
+      "Git",
+      "CSS",
+      "WordPress",
+      "Vue"
+    ],
+    "description": "Vi är nio anställda som bygger kundportaler åt banker. Du skriver komponenter och de tester som hör till dem, och granskar andras pull requests. Hybrid: två dagar på kontoret i Mölndal.",
+    "weeks": 10,
+    "startDate": "2027-03-08",
+    "applicationDeadline": "2027-02-27",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Ingrid Sjölund",
+      "email": "ingrid.sjolund@norrsken.example"
+    }
+  },
+  {
+    "id": 47,
+    "title": "UX- och frontendpraktikant (LIA)",
+    "company": "Stigen Digital",
+    "city": "Norrköping",
+    "location": {
+      "lat": 58.5877,
+      "lng": 16.1924
+    },
+    "remote": false,
+    "technologies": [
+      "HTML",
+      "Figma",
+      "JavaScript"
+    ],
+    "description": "Vi är tolv personer som bygger bokningssystem åt energibolag. Du får ansvar för egna kundsajter tidigt och lär dig kedjan från möte till lansering. Vi tar emot tre LIA-studerande per period.",
+    "weeks": 10,
+    "startDate": "2027-03-15",
+    "applicationDeadline": "2027-03-21",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Alva Stig",
+      "email": "alva.stig@stigen.example"
+    }
+  },
+  {
+    "id": 48,
+    "title": "Webbutvecklare (LIA)",
+    "company": "Fyrtornet Digital",
+    "city": "Trollhättan",
+    "location": {
+      "lat": 58.2837,
+      "lng": 12.2886
+    },
+    "remote": false,
+    "technologies": [
+      "Git",
+      "CSS",
+      "WordPress",
+      "HTML",
+      "JavaScript"
+    ],
+    "description": "Fyrtornet Digital utvecklar webbplatser för energibolag, och vi är femton personer. Du får ansvar för egna kundsajter tidigt och lär dig kedjan från möte till lansering. Vi sitter centralt i Trollhättan.",
+    "weeks": 10,
+    "startDate": "2027-03-15",
+    "applicationDeadline": "2027-02-12",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Petter Holm",
+      "email": "petter.holm@fyrtornet.example"
+    }
+  },
+  {
+    "id": 49,
+    "title": "Frontendutvecklare TypeScript (LIA, distans)",
+    "company": "Stigen Digital",
+    "city": "Uppsala",
+    "location": {
+      "lat": 59.8586,
+      "lng": 17.6389
+    },
+    "remote": true,
+    "technologies": [
+      "Jest",
+      "Git",
+      "React",
+      "CSS",
+      "Storybook"
+    ],
+    "description": "Vi är ett litet team som bygger kundportaler åt föreningar. Vi arbetar helt på distans, träffas på video varje morgon och arbetar asynkront resten av dagen. Vi träffas fysiskt två gånger under perioden.",
+    "weeks": 10,
+    "startDate": "2027-09-06",
+    "applicationDeadline": "2027-01-31",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Alva Stig",
+      "email": "alva.stig@stigen.example"
+    }
+  },
+  {
+    "id": 50,
+    "title": "Webbutvecklare (LIA)",
+    "company": "Gävle Webbstudio",
+    "city": "Linköping",
+    "location": {
+      "lat": 58.4108,
+      "lng": 15.6214
+    },
+    "remote": false,
+    "technologies": [
+      "WordPress",
+      "Git",
+      "JavaScript"
+    ],
+    "description": "Hos oss, nio anställda i Linköping, arbetar vi med dashboards för uppföljning för skolor. Under LIA-perioden äger du en egen feature, från skiss till merge. Ingen ramverkserfarenhet krävs, bara grunderna på riktigt.",
+    "weeks": 10,
+    "startDate": "2027-09-06",
+    "applicationDeadline": "2027-02-12",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Robert Gran",
+      "email": "robert.gran@gavlewebb.example"
+    }
+  },
+  {
+    "id": 51,
+    "title": "Frontendutvecklare TypeScript (LIA)",
+    "company": "Pilgrim Interactive",
+    "city": "Nacka",
+    "location": {
+      "lat": 59.3107,
+      "lng": 18.1636
+    },
+    "remote": false,
+    "technologies": [
+      "CSS",
+      "Storybook",
+      "TypeScript"
+    ],
+    "description": "Produktbolag med ett tjugotal utvecklare. Vi gör webbappar som används av föreningar. Du arbetar i vårt frontendteam med komponenter, formulär och gränssnitt, och deltar i daily och code review. Hybrid: två dagar på kontoret i Nacka.",
+    "weeks": 10,
+    "startDate": "2027-03-22",
+    "applicationDeadline": "2027-01-23",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Mikael Hed",
+      "email": "mikael.hed@pilgrim.example"
+    }
+  },
+  {
+    "id": 52,
+    "title": "Webbutvecklare (LIA)",
+    "company": "Hamnkontoret",
+    "city": "Växjö",
+    "location": {
+      "lat": 56.8777,
+      "lng": 14.8091
+    },
+    "remote": false,
+    "technologies": [
+      "WordPress",
+      "CSS",
+      "HTML",
+      "JavaScript"
+    ],
+    "description": "Hos oss, ett team på sex i Växjö, arbetar vi med interna verktyg för energibolag. Du arbetar i vårt frontendteam med komponenter, formulär och gränssnitt, och deltar i daily och code review. Vi använder Git och pull requests i allt vi gör, och förväntar oss att du är van vid det.",
+    "weeks": 10,
+    "startDate": "2027-03-22",
+    "applicationDeadline": "2027-02-24",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Elin Sandberg",
+      "email": "elin.sandberg@hamnkontoret.example"
+    }
+  },
+  {
+    "id": 53,
+    "title": "Fullstackutvecklare JavaScript (LIA)",
+    "company": "Lyktan Webb",
+    "city": "Borås",
+    "location": {
+      "lat": 57.721,
+      "lng": 12.9401
+    },
+    "remote": false,
+    "technologies": [
+      "PostgreSQL",
+      "Express",
+      "Node.js",
+      "MongoDB",
+      "React"
+    ],
+    "description": "Hos oss, femton personer i Borås, arbetar vi med webbappar för fastighetsbolag. Vi förväntar oss att du kan HTML, CSS och JavaScript ordentligt och är nyfiken på resten. Du blir en del av ett team som kör tvåveckorssprintar.",
+    "weeks": 12,
+    "startDate": "2027-03-01",
+    "applicationDeadline": "2027-01-18",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Erik Molin",
+      "email": "erik.molin@lyktan.example"
+    }
+  },
+  {
+    "id": 54,
+    "title": "Frontendutvecklare TypeScript (LIA)",
+    "company": "Skärgårdsbyrån",
+    "city": "Stockholm",
+    "location": {
+      "lat": 59.3293,
+      "lng": 18.0686
+    },
+    "remote": false,
+    "technologies": [
+      "CSS",
+      "Jest",
+      "Storybook",
+      "Git"
+    ],
+    "description": "Hos oss, fyra utvecklare och en designer i Stockholm, arbetar vi med designsystem och komponentbibliotek för banker. Du får ansvar för egna kundsajter tidigt och lär dig kedjan från möte till lansering. Hybrid: tre dagar på kontoret i Stockholm.",
+    "weeks": 10,
+    "startDate": "2027-03-22",
+    "applicationDeadline": "2027-01-06",
+    "postedDate": "2026-11-27",
+    "contact": {
+      "name": "Fredrik Ström",
+      "email": "fredrik.strom@skargardsbyran.example"
+    }
+  },
+  {
+    "id": 55,
+    "title": "Webbutvecklare (LIA)",
+    "company": "Kompassen UX",
+    "city": "Lund",
+    "location": {
+      "lat": 55.7047,
+      "lng": 13.191
+    },
+    "remote": false,
+    "technologies": [
+      "HTML",
+      "Vue",
+      "WordPress"
+    ],
+    "description": "Kompassen UX utvecklar e-handel för småföretag, och vi är ett team på sex. Du får egna uppgifter från dag ett och en handledare som granskar allt du gör. Hybrid: två dagar på kontoret i Lund.",
+    "weeks": 10,
+    "startDate": "2027-03-08",
+    "applicationDeadline": "2026-12-11",
+    "postedDate": "2026-10-14",
+    "contact": {
+      "name": "Linnea Åberg",
+      "email": "linnea.aberg@kompassen.example"
+    }
+  },
+  {
+    "id": 56,
+    "title": "Fullstackutvecklare JavaScript (LIA)",
+    "company": "Nordkod AB",
+    "city": "Mölndal",
+    "location": {
+      "lat": 57.6554,
+      "lng": 12.0134
+    },
+    "remote": false,
+    "technologies": [
+      "Express",
+      "TypeScript",
+      "JavaScript",
+      "React"
+    ],
+    "description": "Hos oss, ett team på sex i Mölndal, arbetar vi med interna verktyg för vården. Du får ansvar för egna kundsajter tidigt och lär dig kedjan från möte till lansering. Vi har tagit emot LIA-studerande i flera år och vet hur man gör det bra.",
+    "weeks": 10,
+    "startDate": "2027-03-08",
+    "applicationDeadline": "2027-02-17",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Sara Lindqvist",
+      "email": "sara.lindqvist@nordkod.example"
+    }
+  },
+  {
+    "id": 57,
+    "title": "Systemutvecklare Java (LIA)",
+    "company": "Slussen Kod",
+    "city": "Södertälje",
+    "location": {
+      "lat": 59.1955,
+      "lng": 17.6253
+    },
+    "remote": false,
+    "technologies": [
+      "Spring Boot",
+      "Java",
+      "Maven",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "description": "Produktbolag med fyra utvecklare och en designer. Vi gör backendsystem som används av detaljhandeln. Du behöver vana vid Spring Boot och grundläggande kunskaper i databaser. Hybrid: två dagar på kontoret i Södertälje.",
+    "weeks": 12,
+    "startDate": "2027-09-06",
+    "applicationDeadline": "2027-02-01",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Nadia Karim",
+      "email": "nadia.karim@slussen.example"
+    }
+  },
+  {
+    "id": 58,
+    "title": "Fullstackutvecklare JavaScript (LIA)",
+    "company": "Sjömärket Digital",
+    "city": "Nacka",
+    "location": {
+      "lat": 59.3107,
+      "lng": 18.1636
+    },
+    "remote": false,
+    "technologies": [
+      "REST API",
+      "MongoDB",
+      "TypeScript",
+      "React"
+    ],
+    "description": "Vi är femton personer som bygger webbappar åt vården. Du arbetar i vårt frontendteam med komponenter, formulär och gränssnitt, och deltar i daily och code review. Vi använder Git och pull requests i allt vi gör, och förväntar oss att du är van vid det.",
+    "weeks": 10,
+    "startDate": "2027-03-08",
+    "applicationDeadline": "2027-02-10",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Hanna Bergström",
+      "email": "hanna.bergstrom@sjomarket.example"
+    }
+  },
+  {
+    "id": 59,
+    "title": "Frontendutvecklare Vue (LIA)",
+    "company": "Strandvägen Digital",
+    "city": "Lidingö",
+    "location": {
+      "lat": 59.3666,
+      "lng": 18.1495
+    },
+    "remote": false,
+    "technologies": [
+      "Vite",
+      "JavaScript",
+      "CSS",
+      "TypeScript",
+      "Pinia"
+    ],
+    "description": "Vi är femton personer som bygger nyhetssajter åt energibolag. Du får ansvar för egna kundsajter tidigt och lär dig kedjan från möte till lansering. Vi har tagit emot LIA-studerande i flera år och vet hur man gör det bra.",
+    "weeks": 10,
+    "startDate": "2027-09-06",
+    "applicationDeadline": "2027-01-07",
+    "postedDate": "2026-11-30",
+    "contact": {
+      "name": "Camilla Öst",
+      "email": "camilla.ost@strandvagen.example"
+    }
+  },
+  {
+    "id": 60,
+    "title": "Utvecklare JavaScript/TypeScript (LIA)",
+    "company": "Klippan Tech",
+    "city": "Helsingborg",
+    "location": {
+      "lat": 56.0465,
+      "lng": 12.6945
+    },
+    "remote": false,
+    "technologies": [
+      "React",
+      "Vue",
+      "TypeScript"
+    ],
+    "description": "Produktbolag med fyra utvecklare och en designer. Vi gör webbplatser som används av besöksnäringen. Arbetet rör gränssnitt, tillgänglighet och prestanda, och du är med i hela flödet från skiss till driftsättning. Vi använder Git och pull requests i allt vi gör, och förväntar oss att du är van vid det.",
+    "weeks": 10,
+    "startDate": "2027-03-22",
+    "applicationDeadline": "2027-01-23",
+    "postedDate": "2026-11-29",
+    "contact": {
+      "name": "Victor Pålsson",
+      "email": "victor.palsson@klippan.example"
+    }
+  },
+  {
+    "id": 61,
+    "title": "Frontendutvecklare med fokus på tillgänglighet (LIA, distans)",
+    "company": "Vindrosen",
+    "city": "Växjö",
+    "location": {
+      "lat": 56.8777,
+      "lng": 14.8091
+    },
+    "remote": true,
+    "technologies": [
+      "Figma",
+      "CSS",
+      "ARIA",
+      "WCAG",
+      "JavaScript"
+    ],
+    "description": "Hos oss, femton personer i Växjö, arbetar vi med e-handel för kommuner och regioner. Vi arbetar helt på distans, träffas på video varje morgon och arbetar asynkront resten av dagen. Vi träffas fysiskt två gånger under perioden.",
+    "weeks": 10,
+    "startDate": "2027-03-01",
+    "applicationDeadline": "2027-01-11",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Nils Vinter",
+      "email": "nils.vinter@vindrosen.example"
+    }
+  },
+  {
+    "id": 62,
+    "title": "Dataingenjör Python (LIA)",
+    "company": "Slussen Kod",
+    "city": "Södertälje",
+    "location": {
+      "lat": 59.1955,
+      "lng": 17.6253
+    },
+    "remote": false,
+    "technologies": [
+      "Airflow",
+      "Python",
+      "dbt",
+      "SQL",
+      "Spark"
+    ],
+    "description": "Produktbolag med ett tjugotal utvecklare. Vi gör affärssystem som används av vården. Arbetet rör API:er, datamodeller och drift. Ingen webbutveckling ingår. Vi använder Git och pull requests i allt vi gör, och förväntar oss att du är van vid det.",
+    "weeks": 12,
+    "startDate": "2027-03-22",
+    "applicationDeadline": "2027-02-08",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Nadia Karim",
+      "email": "nadia.karim@slussen.example"
+    }
+  },
+  {
+    "id": 63,
+    "title": "Utvecklare JavaScript/TypeScript (LIA)",
+    "company": "Brofästet",
+    "city": "Trollhättan",
+    "location": {
+      "lat": 58.2837,
+      "lng": 12.2886
+    },
+    "remote": false,
+    "technologies": [
+      "Git",
+      "JavaScript",
+      "Vue"
+    ],
+    "description": "Produktbolag med femton personer. Vi gör e-handel som används av kunder i hela Norden. Du skriver komponenter och de tester som hör till dem, och granskar andras pull requests. Hybrid: tre dagar på kontoret i Trollhättan.",
+    "weeks": 8,
+    "startDate": "2027-03-08",
+    "applicationDeadline": "2027-02-19",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Jenny Åkesson",
+      "email": "jenny.akesson@brofastet.example"
+    }
+  },
+  {
+    "id": 64,
+    "title": "Webbutvecklare WordPress och frontend (LIA)",
+    "company": "Hamnkontoret",
+    "city": "Göteborg",
+    "location": {
+      "lat": 57.7089,
+      "lng": 11.9746
+    },
+    "remote": false,
+    "technologies": [
+      "WordPress",
+      "CSS",
+      "PHP",
+      "HTML",
+      "JavaScript"
+    ],
+    "description": "Vi är ett tjugotal utvecklare som bygger webbplatser åt småföretag. Under LIA-perioden äger du en egen feature, från skiss till merge. Vi har tagit emot LIA-studerande i flera år och vet hur man gör det bra.",
+    "weeks": 10,
+    "startDate": "2027-03-08",
+    "applicationDeadline": "2027-02-28",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Elin Sandberg",
+      "email": "elin.sandberg@hamnkontoret.example"
+    }
+  },
+  {
+    "id": 65,
+    "title": "Utvecklare JavaScript/TypeScript (LIA)",
+    "company": "Klinga Tech",
+    "city": "Uppsala",
+    "location": {
+      "lat": 59.8586,
+      "lng": 17.6389
+    },
+    "remote": false,
+    "technologies": [
+      "Vue",
+      "React",
+      "Vite"
+    ],
+    "description": "Vi är ett team på sex som bygger formulär- och ärendetjänster åt föreningar. Arbetet rör gränssnitt, tillgänglighet och prestanda, och du är med i hela flödet från skiss till driftsättning. Vi tar emot två LIA-studerande per period.",
+    "weeks": 10,
+    "startDate": "2027-09-06",
+    "applicationDeadline": "2027-01-26",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Jonas Klinga",
+      "email": "jonas.klinga@klinga.example"
+    }
+  },
+  {
+    "id": 66,
+    "title": "iOS-utvecklare Swift (LIA)",
+    "company": "Blåbär Digital",
+    "city": "Ystad",
+    "location": {
+      "lat": 55.4295,
+      "lng": 13.82
+    },
+    "remote": false,
+    "technologies": [
+      "Xcode",
+      "Swift",
+      "SwiftUI"
+    ],
+    "description": "Vi är ett team på sex som bygger driftsplattformar åt detaljhandeln. Rollen kräver att du läser en utbildning med inriktning mot Xcode. Hybrid: tre dagar på kontoret i Ystad.",
+    "weeks": 12,
+    "startDate": "2027-03-22",
+    "applicationDeadline": "2027-02-12",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Maja Rask",
+      "email": "maja.rask@blabar.example"
+    }
+  },
+  {
+    "id": 67,
+    "title": "iOS-utvecklare Swift (LIA)",
+    "company": "Hamnkontoret",
+    "city": "Göteborg",
+    "location": {
+      "lat": 57.7089,
+      "lng": 11.9746
+    },
+    "remote": false,
+    "technologies": [
+      "Swift",
+      "SwiftUI",
+      "Xcode"
+    ],
+    "description": "Hos oss, fyra utvecklare och en designer i Göteborg, arbetar vi med datapipelines för detaljhandeln. Du behöver vana vid Swift och grundläggande kunskaper i databaser. Vi använder Git och pull requests i allt vi gör, och förväntar oss att du är van vid det.",
+    "weeks": 12,
+    "startDate": "2027-03-15",
+    "applicationDeadline": "2027-02-23",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Elin Sandberg",
+      "email": "elin.sandberg@hamnkontoret.example"
+    }
+  },
+  {
+    "id": 68,
+    "title": "Utvecklare JavaScript (LIA)",
+    "company": "Bryggan Software",
+    "city": "Göteborg",
+    "location": {
+      "lat": 57.7089,
+      "lng": 11.9746
+    },
+    "remote": false,
+    "technologies": [
+      "CSS",
+      "Git",
+      "HTML",
+      "JavaScript"
+    ],
+    "description": "Bryggan Software utvecklar bokningssystem för skolor, och vi är tolv personer. Arbetet rör gränssnitt, tillgänglighet och prestanda, och du är med i hela flödet från skiss till driftsättning. Vi har tagit emot LIA-studerande i flera år och vet hur man gör det bra.",
+    "weeks": 10,
+    "startDate": "2027-03-22",
+    "applicationDeadline": "2026-11-29",
+    "postedDate": "2026-10-16",
+    "contact": {
+      "name": "Johan Ek",
+      "email": "johan.ek@bryggan.example"
+    }
+  },
+  {
+    "id": 69,
+    "title": "Webbutvecklare React (LIA)",
+    "company": "Blåbär Digital",
+    "city": "Kristianstad",
+    "location": {
+      "lat": 56.0294,
+      "lng": 14.1567
+    },
+    "remote": false,
+    "technologies": [
+      "Tailwind",
+      "React",
+      "REST API"
+    ],
+    "description": "Blåbär Digital utvecklar designsystem och komponentbibliotek för föreningar, och vi är tolv personer. Du får ansvar för egna kundsajter tidigt och lär dig kedjan från möte till lansering. Vi har tagit emot LIA-studerande i flera år och vet hur man gör det bra.",
+    "weeks": 10,
+    "startDate": "2027-03-22",
+    "applicationDeadline": "2027-01-27",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Maja Rask",
+      "email": "maja.rask@blabar.example"
+    }
+  },
+  {
+    "id": 70,
+    "title": "Testautomatiserare (LIA)",
+    "company": "Vindrosen",
+    "city": "Växjö",
+    "location": {
+      "lat": 56.8777,
+      "lng": 14.8091
+    },
+    "remote": false,
+    "technologies": [
+      "Git",
+      "TypeScript",
+      "JavaScript",
+      "Playwright",
+      "Cypress"
+    ],
+    "description": "Vi är ett tjugotal utvecklare som bygger bokningssystem åt småföretag. Arbetet rör gränssnitt, tillgänglighet och prestanda, och du är med i hela flödet från skiss till driftsättning. Du blir en del av ett team som kör tvåveckorssprintar.",
+    "weeks": 10,
+    "startDate": "2027-03-08",
+    "applicationDeadline": "2027-02-10",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Nils Vinter",
+      "email": "nils.vinter@vindrosen.example"
+    }
+  },
+  {
+    "id": 71,
+    "title": "Frontendutvecklare med fokus på tillgänglighet (LIA)",
+    "company": "Fyrtornet Digital",
+    "city": "Helsingborg",
+    "location": {
+      "lat": 56.0465,
+      "lng": 12.6945
+    },
+    "remote": false,
+    "technologies": [
+      "WCAG",
+      "JavaScript",
+      "ARIA"
+    ],
+    "description": "Vi är ett team på sex som bygger dashboards för uppföljning åt småföretag. Du skriver komponenter och de tester som hör till dem, och granskar andras pull requests. Hybrid: två dagar på kontoret i Helsingborg.",
+    "weeks": 10,
+    "startDate": "2027-03-01",
+    "applicationDeadline": "2027-01-12",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Petter Holm",
+      "email": "petter.holm@fyrtornet.example"
+    }
+  },
+  {
+    "id": 72,
+    "title": "Fullstackutvecklare JavaScript (LIA)",
+    "company": "Toppstugan Apps",
+    "city": "Östersund",
+    "location": {
+      "lat": 63.1792,
+      "lng": 14.6357
+    },
+    "remote": false,
+    "technologies": [
+      "React",
+      "PostgreSQL",
+      "TypeScript"
+    ],
+    "description": "Produktbolag med tolv personer. Vi gör formulär- och ärendetjänster som används av skolor. Under LIA-perioden äger du en egen feature, från skiss till merge. Vi sitter centralt i Östersund.",
+    "weeks": 10,
+    "startDate": "2027-09-06",
+    "applicationDeadline": "2027-01-07",
+    "postedDate": "2026-11-16",
+    "contact": {
+      "name": "Malin Fjell",
+      "email": "malin.fjell@toppstugan.example"
+    }
+  },
+  {
+    "id": 73,
+    "title": "UX- och frontendpraktikant (LIA)",
+    "company": "Fiskebryggan IT",
+    "city": "Lidingö",
+    "location": {
+      "lat": 59.3666,
+      "lng": 18.1495
+    },
+    "remote": false,
+    "technologies": [
+      "HTML",
+      "JavaScript",
+      "Figma"
+    ],
+    "description": "Hos oss, ett tjugotal utvecklare i Lidingö, arbetar vi med designsystem och komponentbibliotek för föreningar. Vi förväntar oss att du kan HTML, CSS och JavaScript ordentligt och är nyfiken på resten. Vi använder Git och pull requests i allt vi gör, och förväntar oss att du är van vid det.",
+    "weeks": 10,
+    "startDate": "2027-03-08",
+    "applicationDeadline": "2027-02-25",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Marcus Vik",
+      "email": "marcus.vik@fiskebryggan.example"
+    }
+  },
+  {
+    "id": 74,
+    "title": "DevSecOps-praktikant (LIA)",
+    "company": "Gruvan Software",
+    "city": "Jönköping",
+    "location": {
+      "lat": 57.7826,
+      "lng": 14.1618
+    },
+    "remote": false,
+    "technologies": [
+      "Python",
+      "CI/CD",
+      "Kubernetes"
+    ],
+    "description": "Vi är femton personer som bygger datapipelines åt besöksnäringen. Du behöver vana vid Python och grundläggande kunskaper i databaser. Vi sitter centralt i Jönköping.",
+    "weeks": 12,
+    "startDate": "2027-03-01",
+    "applicationDeadline": "2027-01-31",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Gustav Berg",
+      "email": "gustav.berg@gruvan.example"
+    }
+  },
+  {
+    "id": 75,
+    "title": "UX- och frontendpraktikant (LIA)",
+    "company": "Slussen Kod",
+    "city": "Södertälje",
+    "location": {
+      "lat": 59.1955,
+      "lng": 17.6253
+    },
+    "remote": false,
+    "technologies": [
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "Figma"
+    ],
+    "description": "Hos oss, ett litet team i Södertälje, arbetar vi med designsystem och komponentbibliotek för kommuner och regioner. Under LIA-perioden äger du en egen feature, från skiss till merge. Ingen ramverkserfarenhet krävs, bara grunderna på riktigt.",
+    "weeks": 10,
+    "startDate": "2027-03-01",
+    "applicationDeadline": "2026-12-04",
+    "postedDate": "2026-11-10",
+    "contact": {
+      "name": "Nadia Karim",
+      "email": "nadia.karim@slussen.example"
+    }
+  },
+  {
+    "id": 76,
+    "title": "Webbutvecklare React (LIA)",
+    "company": "Älvdata",
+    "city": "Karlstad",
+    "location": {
+      "lat": 59.3793,
+      "lng": 13.5036
+    },
+    "remote": false,
+    "technologies": [
+      "React",
+      "REST API",
+      "Next.js",
+      "JavaScript"
+    ],
+    "description": "Älvdata utvecklar designsystem och komponentbibliotek för detaljhandeln, och vi är tolv personer. Vi förväntar oss att du kan HTML, CSS och JavaScript ordentligt och är nyfiken på resten. Hybrid: tre dagar på kontoret i Karlstad.",
+    "weeks": 10,
+    "startDate": "2027-09-06",
+    "applicationDeadline": "2027-01-06",
+    "postedDate": "2026-11-20",
+    "contact": {
+      "name": "Karin Åslund",
+      "email": "karin.aslund@alvdata.example"
+    }
+  },
+  {
+    "id": 77,
+    "title": "Frontendutvecklare TypeScript (LIA, distans)",
+    "company": "Skärgårdsbyrån",
+    "city": "Stockholm",
+    "location": {
+      "lat": 59.3293,
+      "lng": 18.0686
+    },
+    "remote": true,
+    "technologies": [
+      "CSS",
+      "Git",
+      "Jest",
+      "React"
+    ],
+    "description": "Produktbolag med femton personer. Vi gör formulär- och ärendetjänster som används av skolor. Vi arbetar helt på distans, träffas på video varje morgon och arbetar asynkront resten av dagen. Vi träffas fysiskt två gånger under perioden.",
+    "weeks": 10,
+    "startDate": "2027-03-01",
+    "applicationDeadline": "2026-12-20",
+    "postedDate": "2026-11-02",
+    "contact": {
+      "name": "Fredrik Ström",
+      "email": "fredrik.strom@skargardsbyran.example"
+    }
+  },
+  {
+    "id": 78,
+    "title": "Systemutvecklare Java (LIA)",
+    "company": "Brofästet",
+    "city": "Trollhättan",
+    "location": {
+      "lat": 58.2837,
+      "lng": 12.2886
+    },
+    "remote": false,
+    "technologies": [
+      "PostgreSQL",
+      "Java",
+      "Spring Boot"
+    ],
+    "description": "Brofästet utvecklar driftsplattformar för besöksnäringen, och vi är ett team på sex. Du behöver vana vid PostgreSQL och grundläggande kunskaper i databaser. Vi sitter centralt i Trollhättan.",
+    "weeks": 12,
+    "startDate": "2027-03-08",
+    "applicationDeadline": "2027-02-16",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Jenny Åkesson",
+      "email": "jenny.akesson@brofastet.example"
+    }
+  },
+  {
+    "id": 79,
+    "title": "Dataingenjör Python (LIA)",
+    "company": "Älvdata",
+    "city": "Ystad",
+    "location": {
+      "lat": 55.4295,
+      "lng": 13.82
+    },
+    "remote": false,
+    "technologies": [
+      "Airflow",
+      "dbt",
+      "SQL",
+      "Python"
+    ],
+    "description": "Vi är tolv personer som bygger backendsystem åt kunder i hela Norden. Rollen kräver att du läser en utbildning med inriktning mot Airflow. Vi tar emot tre LIA-studerande per period.",
+    "weeks": 12,
+    "startDate": "2027-03-01",
+    "applicationDeadline": "2027-01-19",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Karin Åslund",
+      "email": "karin.aslund@alvdata.example"
+    }
+  },
+  {
+    "id": 80,
+    "title": "DevSecOps-praktikant (LIA)",
+    "company": "Kajen Studio",
+    "city": "Göteborg",
+    "location": {
+      "lat": 57.7089,
+      "lng": 11.9746
+    },
+    "remote": false,
+    "technologies": [
+      "Terraform",
+      "CI/CD",
+      "Kubernetes",
+      "Python"
+    ],
+    "description": "Kajen Studio utvecklar datapipelines för banker, och vi är femton personer. Rollen kräver att du läser en utbildning med inriktning mot Terraform. Vi har tagit emot LIA-studerande i flera år och vet hur man gör det bra.",
+    "weeks": 12,
+    "startDate": "2027-03-08",
+    "applicationDeadline": "2027-02-10",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Simon Dahl",
+      "email": "simon.dahl@kajen.example"
+    }
+  },
+  {
+    "id": 81,
+    "title": "iOS-utvecklare Swift (LIA)",
+    "company": "Nordkod AB",
+    "city": "Malmö",
+    "location": {
+      "lat": 55.605,
+      "lng": 13.0038
+    },
+    "remote": false,
+    "technologies": [
+      "Swift",
+      "Xcode",
+      "SwiftUI"
+    ],
+    "description": "Vi är ett team på sex som bygger mobilappar åt detaljhandeln. Frontendkunskaper är inte relevanta för rollen. Du blir en del av ett team som kör tvåveckorssprintar.",
+    "weeks": 12,
+    "startDate": "2027-09-06",
+    "applicationDeadline": "2026-12-11",
+    "postedDate": "2026-11-13",
+    "contact": {
+      "name": "Sara Lindqvist",
+      "email": "sara.lindqvist@nordkod.example"
+    }
+  },
+  {
+    "id": 82,
+    "title": "Frontendutvecklare (LIA)",
+    "company": "Slussen Kod",
+    "city": "Södertälje",
+    "location": {
+      "lat": 59.1955,
+      "lng": 17.6253
+    },
+    "remote": false,
+    "technologies": [
+      "Sass",
+      "JavaScript",
+      "CSS"
+    ],
+    "description": "Hos oss, ett tjugotal utvecklare i Södertälje, arbetar vi med interna verktyg för detaljhandeln. Du får egna uppgifter från dag ett och en handledare som granskar allt du gör. Hybrid: tre dagar på kontoret i Södertälje.",
+    "weeks": 8,
+    "startDate": "2027-03-15",
+    "applicationDeadline": "2027-01-20",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Nadia Karim",
+      "email": "nadia.karim@slussen.example"
+    }
+  },
+  {
+    "id": 83,
+    "title": "Fullstackutvecklare JavaScript (LIA)",
+    "company": "Stenbocken IT",
+    "city": "Örebro",
+    "location": {
+      "lat": 59.2753,
+      "lng": 15.2134
+    },
+    "remote": false,
+    "technologies": [
+      "JavaScript",
+      "React",
+      "Node.js",
+      "REST API",
+      "TypeScript"
+    ],
+    "description": "Hos oss, fyra utvecklare och en designer i Örebro, arbetar vi med designsystem och komponentbibliotek för fastighetsbolag. Du får egna uppgifter från dag ett och en handledare som granskar allt du gör. Vi sitter centralt i Örebro.",
+    "weeks": 12,
+    "startDate": "2027-03-01",
+    "applicationDeadline": "2027-01-29",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Per Stenbock",
+      "email": "per.stenbock@stenbocken.example"
+    }
+  },
+  {
+    "id": 84,
+    "title": "Webbutvecklare (LIA, distans)",
+    "company": "Kvist & Söner IT",
+    "city": "Jönköping",
+    "location": {
+      "lat": 57.7826,
+      "lng": 14.1618
+    },
+    "remote": true,
+    "technologies": [
+      "JavaScript",
+      "HTML",
+      "Git",
+      "Vue",
+      "CSS"
+    ],
+    "description": "Vi är nio anställda som bygger formulär- och ärendetjänster åt vården. Vi arbetar helt på distans, träffas på video varje morgon och arbetar asynkront resten av dagen. Vi träffas fysiskt två gånger under perioden.",
+    "weeks": 10,
+    "startDate": "2027-09-06",
+    "applicationDeadline": "2027-02-06",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Anders Kvist",
+      "email": "anders.kvist@kvistsoner.example"
+    }
+  },
+  {
+    "id": 85,
+    "title": "Frontendutvecklare Vue (LIA)",
+    "company": "Lövskogen Labs",
+    "city": "Skövde",
+    "location": {
+      "lat": 58.3903,
+      "lng": 13.8461
+    },
+    "remote": false,
+    "technologies": [
+      "Pinia",
+      "Vue",
+      "CSS",
+      "TypeScript"
+    ],
+    "description": "Lövskogen Labs utvecklar bokningssystem för skolor, och vi är tolv personer. Du får ansvar för egna kundsajter tidigt och lär dig kedjan från möte till lansering. Ingen ramverkserfarenhet krävs, bara grunderna på riktigt.",
+    "weeks": 10,
+    "startDate": "2027-03-22",
+    "applicationDeadline": "2027-01-14",
+    "postedDate": "2026-11-25",
+    "contact": {
+      "name": "Emma Lövgren",
+      "email": "emma.lovgren@lovskogen.example"
+    }
+  },
+  {
+    "id": 86,
+    "title": "Inbyggda system C (LIA)",
+    "company": "Lyktan Webb",
+    "city": "Borås",
+    "location": {
+      "lat": 57.721,
+      "lng": 12.9401
+    },
+    "remote": false,
+    "technologies": [
+      "Embedded Linux",
+      "RTOS",
+      "C"
+    ],
+    "description": "Vi är ett team på sex som bygger driftsplattformar åt logistikföretag. Arbetet rör API:er, datamodeller och drift. Ingen webbutveckling ingår. Ingen ramverkserfarenhet krävs, bara grunderna på riktigt.",
+    "weeks": 12,
+    "startDate": "2027-03-01",
+    "applicationDeadline": "2027-02-10",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Erik Molin",
+      "email": "erik.molin@lyktan.example"
+    }
+  },
+  {
+    "id": 87,
+    "title": "Dataingenjör Python (LIA)",
+    "company": "Lyktan Webb",
+    "city": "Borås",
+    "location": {
+      "lat": 57.721,
+      "lng": 12.9401
+    },
+    "remote": false,
+    "technologies": [
+      "SQL",
+      "dbt",
+      "Python",
+      "Airflow",
+      "Spark"
+    ],
+    "description": "Hos oss, femton personer i Borås, arbetar vi med datapipelines för skolor. Rollen kräver att du läser en utbildning med inriktning mot SQL. Du blir en del av ett team som kör tvåveckorssprintar.",
+    "weeks": 12,
+    "startDate": "2027-03-08",
+    "applicationDeadline": "2027-01-25",
+    "postedDate": "2026-12-06",
+    "contact": {
+      "name": "Erik Molin",
+      "email": "erik.molin@lyktan.example"
+    }
+  },
+  {
+    "id": 88,
+    "title": "Fullstackutvecklare JavaScript (LIA)",
+    "company": "Brofästet",
+    "city": "Trollhättan",
+    "location": {
+      "lat": 58.2837,
+      "lng": 12.2886
+    },
+    "remote": false,
+    "technologies": [
+      "TypeScript",
+      "PostgreSQL",
+      "REST API",
+      "React"
+    ],
+    "description": "Hos oss, tolv personer i Trollhättan, arbetar vi med kundportaler för föreningar. Under LIA-perioden äger du en egen feature, från skiss till merge. Vi sitter centralt i Trollhättan.",
+    "weeks": 12,
+    "startDate": "2027-09-06",
+    "applicationDeadline": "2026-12-02",
+    "postedDate": "2026-10-20",
+    "contact": {
+      "name": "Jenny Åkesson",
+      "email": "jenny.akesson@brofastet.example"
+    }
+  },
+  {
+    "id": 89,
+    "title": "Mobilutvecklare Kotlin (LIA)",
+    "company": "Vindrosen",
+    "city": "Växjö",
+    "location": {
+      "lat": 56.8777,
+      "lng": 14.8091
+    },
+    "remote": false,
+    "technologies": [
+      "Jetpack Compose",
+      "Kotlin",
+      "Android"
+    ],
+    "description": "Vindrosen utvecklar driftsplattformar för småföretag, och vi är fyra utvecklare och en designer. Arbetet rör API:er, datamodeller och drift. Ingen webbutveckling ingår. Hybrid: tre dagar på kontoret i Växjö.",
+    "weeks": 12,
+    "startDate": "2027-09-06",
+    "applicationDeadline": "2027-01-05",
+    "postedDate": "2026-11-12",
+    "contact": {
+      "name": "Nils Vinter",
+      "email": "nils.vinter@vindrosen.example"
+    }
+  },
+  {
+    "id": 90,
+    "title": "Dataingenjör Python (LIA)",
+    "company": "Norrsken Media",
+    "city": "Växjö",
+    "location": {
+      "lat": 56.8777,
+      "lng": 14.8091
+    },
+    "remote": false,
+    "technologies": [
+      "Airflow",
+      "SQL",
+      "Python"
+    ],
+    "description": "Produktbolag med ett team på sex. Vi gör integrationer som används av detaljhandeln. Rollen kräver att du läser en utbildning med inriktning mot Airflow. Hybrid: två dagar på kontoret i Växjö.",
+    "weeks": 12,
+    "startDate": "2027-03-01",
+    "applicationDeadline": "2026-12-10",
+    "postedDate": "2026-11-05",
+    "contact": {
+      "name": "Ingrid Sjölund",
+      "email": "ingrid.sjolund@norrsken.example"
+    }
+  },
+  {
+    "id": 91,
+    "title": "Webbutvecklare WordPress och frontend (LIA)",
+    "company": "Kobolt Konsult",
+    "city": "Solna",
+    "location": {
+      "lat": 59.36,
+      "lng": 18.0009
+    },
+    "remote": false,
+    "technologies": [
+      "PHP",
+      "WordPress",
+      "CSS"
+    ],
+    "description": "Vi är nio anställda som bygger designsystem och komponentbibliotek åt småföretag. Du får ansvar för egna kundsajter tidigt och lär dig kedjan från möte till lansering. Hybrid: tre dagar på kontoret i Solna.",
+    "weeks": 10,
+    "startDate": "2027-03-08",
+    "applicationDeadline": "2027-03-04",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Sofia Wallin",
+      "email": "sofia.wallin@kobolt.example"
+    }
+  },
+  {
+    "id": 92,
+    "title": "Webbutvecklare WordPress och frontend (LIA, distans)",
+    "company": "Sjöfararen",
+    "city": "Kalmar",
+    "location": {
+      "lat": 56.6634,
+      "lng": 16.3567
+    },
+    "remote": true,
+    "technologies": [
+      "CSS",
+      "WordPress",
+      "PHP",
+      "HTML",
+      "JavaScript"
+    ],
+    "description": "Sjöfararen utvecklar interna verktyg för föreningar, och vi är fyra utvecklare och en designer. Teamet är distribuerat över hela landet. Du behöver vara självgående och tycka om att skriva. Vi träffas fysiskt två gånger under perioden.",
+    "weeks": 10,
+    "startDate": "2027-03-01",
+    "applicationDeadline": "2027-01-15",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Lars Ahlgren",
+      "email": "lars.ahlgren@sjofararen.example"
+    }
+  },
+  {
+    "id": 93,
+    "title": "iOS-utvecklare Swift (LIA)",
+    "company": "Sjöfararen",
+    "city": "Visby",
+    "location": {
+      "lat": 57.6348,
+      "lng": 18.2948
+    },
+    "remote": false,
+    "technologies": [
+      "SwiftUI",
+      "Xcode",
+      "Swift"
+    ],
+    "description": "Sjöfararen utvecklar driftsplattformar för energibolag, och vi är ett tjugotal utvecklare. Arbetet rör API:er, datamodeller och drift. Ingen webbutveckling ingår. Hybrid: tre dagar på kontoret i Visby.",
+    "weeks": 12,
+    "startDate": "2027-03-08",
+    "applicationDeadline": "2027-03-10",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Lars Ahlgren",
+      "email": "lars.ahlgren@sjofararen.example"
+    }
+  },
+  {
+    "id": 94,
+    "title": "Webbutvecklare (LIA)",
+    "company": "Skärgårdsbyrån",
+    "city": "Östersund",
+    "location": {
+      "lat": 63.1792,
+      "lng": 14.6357
+    },
+    "remote": false,
+    "technologies": [
+      "WordPress",
+      "Git",
+      "Vue"
+    ],
+    "description": "Hos oss, ett team på sex i Östersund, arbetar vi med webbplatser för logistikföretag. Du får ansvar för egna kundsajter tidigt och lär dig kedjan från möte till lansering. Vi har tagit emot LIA-studerande i flera år och vet hur man gör det bra.",
+    "weeks": 10,
+    "startDate": "2027-03-08",
+    "applicationDeadline": "2026-12-22",
+    "postedDate": "2026-11-14",
+    "contact": {
+      "name": "Fredrik Ström",
+      "email": "fredrik.strom@skargardsbyran.example"
+    }
+  },
+  {
+    "id": 95,
+    "title": "Frontendutvecklare TypeScript (LIA)",
+    "company": "Klippan Tech",
+    "city": "Helsingborg",
+    "location": {
+      "lat": 56.0465,
+      "lng": 12.6945
+    },
+    "remote": false,
+    "technologies": [
+      "CSS",
+      "Git",
+      "Jest",
+      "React",
+      "Storybook"
+    ],
+    "description": "Produktbolag med ett tjugotal utvecklare. Vi gör designsystem och komponentbibliotek som används av kunder i hela Norden. Du får egna uppgifter från dag ett och en handledare som granskar allt du gör. Hybrid: tre dagar på kontoret i Helsingborg.",
+    "weeks": 10,
+    "startDate": "2027-09-06",
+    "applicationDeadline": "2027-02-17",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Victor Pålsson",
+      "email": "victor.palsson@klippan.example"
+    }
+  },
+  {
+    "id": 96,
+    "title": "Frontendutvecklare Vue (LIA)",
+    "company": "Brofästet",
+    "city": "Trollhättan",
+    "location": {
+      "lat": 58.2837,
+      "lng": 12.2886
+    },
+    "remote": false,
+    "technologies": [
+      "Pinia",
+      "Vue",
+      "Vite",
+      "CSS",
+      "TypeScript"
+    ],
+    "description": "Vi är femton personer som bygger formulär- och ärendetjänster åt energibolag. Du arbetar i vårt frontendteam med komponenter, formulär och gränssnitt, och deltar i daily och code review. Du blir en del av ett team som kör tvåveckorssprintar.",
+    "weeks": 10,
+    "startDate": "2027-03-15",
+    "applicationDeadline": "2027-02-09",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Jenny Åkesson",
+      "email": "jenny.akesson@brofastet.example"
+    }
+  },
+  {
+    "id": 97,
+    "title": "Testautomatiserare (LIA)",
+    "company": "Bryggan Software",
+    "city": "Göteborg",
+    "location": {
+      "lat": 57.7089,
+      "lng": 11.9746
+    },
+    "remote": false,
+    "technologies": [
+      "Git",
+      "Playwright",
+      "TypeScript",
+      "JavaScript",
+      "Cypress"
+    ],
+    "description": "Bryggan Software utvecklar webbappar för föreningar, och vi är fyra utvecklare och en designer. Du skriver komponenter och de tester som hör till dem, och granskar andras pull requests. Ingen ramverkserfarenhet krävs, bara grunderna på riktigt.",
+    "weeks": 10,
+    "startDate": "2027-03-01",
+    "applicationDeadline": "2027-02-28",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Johan Ek",
+      "email": "johan.ek@bryggan.example"
+    }
+  },
+  {
+    "id": 98,
+    "title": "Frontendutvecklare med fokus på tillgänglighet (LIA)",
+    "company": "Fyrtornet Digital",
+    "city": "Ystad",
+    "location": {
+      "lat": 55.4295,
+      "lng": 13.82
+    },
+    "remote": false,
+    "technologies": [
+      "HTML",
+      "CSS",
+      "ARIA"
+    ],
+    "description": "Fyrtornet Digital utvecklar webbplatser för detaljhandeln, och vi är femton personer. Arbetet rör gränssnitt, tillgänglighet och prestanda, och du är med i hela flödet från skiss till driftsättning. Du blir en del av ett team som kör tvåveckorssprintar.",
+    "weeks": 10,
+    "startDate": "2027-03-15",
+    "applicationDeadline": "2027-01-25",
+    "postedDate": "2026-11-27",
+    "contact": {
+      "name": "Petter Holm",
+      "email": "petter.holm@fyrtornet.example"
+    }
+  },
+  {
+    "id": 99,
+    "title": "Frontendutvecklare med fokus på tillgänglighet (LIA)",
+    "company": "Brofästet",
+    "city": "Trollhättan",
+    "location": {
+      "lat": 58.2837,
+      "lng": 12.2886
+    },
+    "remote": false,
+    "technologies": [
+      "Figma",
+      "ARIA",
+      "CSS",
+      "WCAG"
+    ],
+    "description": "Brofästet utvecklar kundportaler för detaljhandeln, och vi är nio anställda. Du får ansvar för egna kundsajter tidigt och lär dig kedjan från möte till lansering. Ingen ramverkserfarenhet krävs, bara grunderna på riktigt.",
+    "weeks": 10,
+    "startDate": "2027-09-06",
+    "applicationDeadline": "2027-01-12",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Jenny Åkesson",
+      "email": "jenny.akesson@brofastet.example"
+    }
+  },
+  {
+    "id": 100,
+    "title": "DevSecOps-praktikant (LIA)",
+    "company": "Fiskebryggan IT",
+    "city": "Lidingö",
+    "location": {
+      "lat": 59.3666,
+      "lng": 18.1495
+    },
+    "remote": false,
+    "technologies": [
+      "AWS",
+      "Linux",
+      "Terraform",
+      "CI/CD",
+      "Kubernetes"
+    ],
+    "description": "Vi är fyra utvecklare och en designer som bygger driftsplattformar åt vården. Arbetet rör API:er, datamodeller och drift. Ingen webbutveckling ingår. Vi sitter centralt i Lidingö.",
+    "weeks": 12,
+    "startDate": "2027-09-06",
+    "applicationDeadline": "2027-03-08",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Marcus Vik",
+      "email": "marcus.vik@fiskebryggan.example"
+    }
+  },
+  {
+    "id": 101,
+    "title": "Frontendutvecklare (LIA)",
+    "company": "Sjöfararen",
+    "city": "Visby",
+    "location": {
+      "lat": 57.6348,
+      "lng": 18.2948
+    },
+    "remote": false,
+    "technologies": [
+      "Git",
+      "Figma",
+      "Sass"
+    ],
+    "description": "Produktbolag med fyra utvecklare och en designer. Vi gör bokningssystem som används av banker. Du får ansvar för egna kundsajter tidigt och lär dig kedjan från möte till lansering. Vi har tagit emot LIA-studerande i flera år och vet hur man gör det bra.",
+    "weeks": 8,
+    "startDate": "2027-09-06",
+    "applicationDeadline": "2026-12-12",
+    "postedDate": "2026-11-09",
+    "contact": {
+      "name": "Lars Ahlgren",
+      "email": "lars.ahlgren@sjofararen.example"
+    }
+  },
+  {
+    "id": 102,
+    "title": "UX- och frontendpraktikant (LIA)",
+    "company": "Gruvan Software",
+    "city": "Kista",
+    "location": {
+      "lat": 59.4032,
+      "lng": 17.9442
+    },
+    "remote": false,
+    "technologies": [
+      "Figma",
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "description": "Produktbolag med ett team på sex. Vi gör bokningssystem som används av detaljhandeln. Du får ansvar för egna kundsajter tidigt och lär dig kedjan från möte till lansering. Vi sitter centralt i Kista.",
+    "weeks": 10,
+    "startDate": "2027-03-22",
+    "applicationDeadline": "2027-01-16",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Gustav Berg",
+      "email": "gustav.berg@gruvan.example"
+    }
+  },
+  {
+    "id": 103,
+    "title": "Frontendutvecklare Vue (LIA)",
+    "company": "Blåbär Digital",
+    "city": "Malmö",
+    "location": {
+      "lat": 55.605,
+      "lng": 13.0038
+    },
+    "remote": false,
+    "technologies": [
+      "Pinia",
+      "Vue",
+      "TypeScript",
+      "JavaScript"
+    ],
+    "description": "Produktbolag med ett litet team. Vi gör formulär- och ärendetjänster som används av kunder i hela Norden. Arbetet rör gränssnitt, tillgänglighet och prestanda, och du är med i hela flödet från skiss till driftsättning. Vi använder Git och pull requests i allt vi gör, och förväntar oss att du är van vid det.",
+    "weeks": 10,
+    "startDate": "2027-03-08",
+    "applicationDeadline": "2027-01-05",
+    "postedDate": "2026-11-28",
+    "contact": {
+      "name": "Maja Rask",
+      "email": "maja.rask@blabar.example"
+    }
+  },
+  {
+    "id": 104,
+    "title": "Webbutvecklare WordPress och frontend (LIA)",
+    "company": "Fyrtornet Digital",
+    "city": "Landskrona",
+    "location": {
+      "lat": 55.8708,
+      "lng": 12.8301
+    },
+    "remote": false,
+    "technologies": [
+      "WordPress",
+      "HTML",
+      "PHP"
+    ],
+    "description": "Fyrtornet Digital utvecklar dashboards för uppföljning för vården, och vi är ett litet team. Du får egna uppgifter från dag ett och en handledare som granskar allt du gör. Vi har tagit emot LIA-studerande i flera år och vet hur man gör det bra.",
+    "weeks": 10,
+    "startDate": "2027-03-08",
+    "applicationDeadline": "2026-12-11",
+    "postedDate": "2026-11-03",
+    "contact": {
+      "name": "Petter Holm",
+      "email": "petter.holm@fyrtornet.example"
+    }
+  },
+  {
+    "id": 105,
+    "title": "Webbutvecklare WordPress och frontend (LIA)",
+    "company": "Hamnplan Studio",
+    "city": "Uppsala",
+    "location": {
+      "lat": 59.8586,
+      "lng": 17.6389
+    },
+    "remote": false,
+    "technologies": [
+      "WordPress",
+      "PHP",
+      "CSS",
+      "HTML"
+    ],
+    "description": "Produktbolag med fyra utvecklare och en designer. Vi gör webbplatser som används av energibolag. Arbetet rör gränssnitt, tillgänglighet och prestanda, och du är med i hela flödet från skiss till driftsättning. Du blir en del av ett team som kör tvåveckorssprintar.",
+    "weeks": 10,
+    "startDate": "2027-03-22",
+    "applicationDeadline": "2026-12-12",
+    "postedDate": "2026-11-20",
+    "contact": {
+      "name": "Ida Nordin",
+      "email": "ida.nordin@hamnplan.example"
+    }
+  },
+  {
+    "id": 106,
+    "title": "Dataingenjör Python (LIA)",
+    "company": "Sommarängen",
+    "city": "Mölndal",
+    "location": {
+      "lat": 57.6554,
+      "lng": 12.0134
+    },
+    "remote": false,
+    "technologies": [
+      "Airflow",
+      "Spark",
+      "Python",
+      "SQL",
+      "dbt"
+    ],
+    "description": "Sommarängen utvecklar affärssystem för fastighetsbolag, och vi är nio anställda. Frontendkunskaper är inte relevanta för rollen. Vi använder Git och pull requests i allt vi gör, och förväntar oss att du är van vid det.",
+    "weeks": 12,
+    "startDate": "2027-03-22",
+    "applicationDeadline": "2027-01-10",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Felix Ängman",
+      "email": "felix.angman@sommarangen.example"
+    }
+  },
+  {
+    "id": 107,
+    "title": "Inbyggda system C (LIA)",
+    "company": "Tallkotten",
+    "city": "Luleå",
+    "location": {
+      "lat": 65.5848,
+      "lng": 22.1547
+    },
+    "remote": false,
+    "technologies": [
+      "C",
+      "RTOS",
+      "Embedded Linux"
+    ],
+    "description": "Produktbolag med ett litet team. Vi gör mobilappar som används av kommuner och regioner. Rollen kräver att du läser en utbildning med inriktning mot C. Hybrid: tre dagar på kontoret i Luleå.",
+    "weeks": 12,
+    "startDate": "2027-03-01",
+    "applicationDeadline": "2027-01-27",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Tove Lindgren",
+      "email": "tove.lindgren@tallkotten.example"
+    }
+  },
+  {
+    "id": 108,
+    "title": "Webbutvecklare React (LIA)",
+    "company": "Strandvägen Digital",
+    "city": "Stockholm",
+    "location": {
+      "lat": 59.3293,
+      "lng": 18.0686
+    },
+    "remote": false,
+    "technologies": [
+      "Tailwind",
+      "JavaScript",
+      "TypeScript",
+      "REST API",
+      "Next.js"
+    ],
+    "description": "Hos oss, fyra utvecklare och en designer i Stockholm, arbetar vi med nyhetssajter för skolor. Du skriver komponenter och de tester som hör till dem, och granskar andras pull requests. Vi har tagit emot LIA-studerande i flera år och vet hur man gör det bra.",
+    "weeks": 10,
+    "startDate": "2027-09-06",
+    "applicationDeadline": "2027-02-22",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Camilla Öst",
+      "email": "camilla.ost@strandvagen.example"
+    }
+  },
+  {
+    "id": 109,
+    "title": "Webbutvecklare (LIA, distans)",
+    "company": "Fiskebryggan IT",
+    "city": "Sundsvall",
+    "location": {
+      "lat": 62.3908,
+      "lng": 17.3069
+    },
+    "remote": true,
+    "technologies": [
+      "WordPress",
+      "Git",
+      "CSS"
+    ],
+    "description": "Hos oss, femton personer i Sundsvall, arbetar vi med kundportaler för vården. Teamet är distribuerat över hela landet. Du behöver vara självgående och tycka om att skriva. Vi träffas fysiskt två gånger under perioden.",
+    "weeks": 10,
+    "startDate": "2027-03-01",
+    "applicationDeadline": "2027-02-06",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Marcus Vik",
+      "email": "marcus.vik@fiskebryggan.example"
+    }
+  },
+  {
+    "id": 110,
+    "title": "Mobilutvecklare Kotlin (LIA)",
+    "company": "Pilgrim Interactive",
+    "city": "Lund",
+    "location": {
+      "lat": 55.7047,
+      "lng": 13.191
+    },
+    "remote": false,
+    "technologies": [
+      "Kotlin",
+      "Android",
+      "Jetpack Compose"
+    ],
+    "description": "Produktbolag med femton personer. Vi gör driftsplattformar som används av besöksnäringen. Frontendkunskaper är inte relevanta för rollen. Hybrid: två dagar på kontoret i Lund.",
+    "weeks": 12,
+    "startDate": "2027-03-08",
+    "applicationDeadline": "2027-02-13",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Mikael Hed",
+      "email": "mikael.hed@pilgrim.example"
+    }
+  },
+  {
+    "id": 111,
+    "title": "Utvecklare JavaScript (LIA, distans)",
+    "company": "Kajen Studio",
+    "city": "Göteborg",
+    "location": {
+      "lat": 57.7089,
+      "lng": 11.9746
+    },
+    "remote": true,
+    "technologies": [
+      "CSS",
+      "JavaScript",
+      "HTML",
+      "Node.js"
+    ],
+    "description": "Produktbolag med ett tjugotal utvecklare. Vi gör kundportaler som används av kunder i hela Norden. Helt distansbaserat. Du får en egen feature att äga, med daglig avstämning och code review på allt. Vi träffas fysiskt två gånger under perioden.",
+    "weeks": 8,
+    "startDate": "2027-03-22",
+    "applicationDeadline": "2027-01-10",
+    "postedDate": "2026-12-05",
+    "contact": {
+      "name": "Simon Dahl",
+      "email": "simon.dahl@kajen.example"
+    }
+  },
+  {
+    "id": 112,
+    "title": "Webbutvecklare (LIA)",
+    "company": "Sandstranden Media",
+    "city": "Göteborg",
+    "location": {
+      "lat": 57.7089,
+      "lng": 11.9746
+    },
+    "remote": false,
+    "technologies": [
+      "CSS",
+      "Vue",
+      "HTML"
+    ],
+    "description": "Vi är ett team på sex som bygger dashboards för uppföljning åt banker. Under LIA-perioden äger du en egen feature, från skiss till merge. Vi tar emot en LIA-studerande per period.",
+    "weeks": 10,
+    "startDate": "2027-03-22",
+    "applicationDeadline": "2027-01-05",
+    "postedDate": "2026-11-28",
+    "contact": {
+      "name": "Tobias Strand",
+      "email": "tobias.strand@sandstranden.example"
+    }
+  },
+  {
+    "id": 113,
+    "title": "Fullstackutvecklare JavaScript (LIA)",
+    "company": "Kvarnen Digital",
+    "city": "Kristianstad",
+    "location": {
+      "lat": 56.0294,
+      "lng": 14.1567
+    },
+    "remote": false,
+    "technologies": [
+      "REST API",
+      "React",
+      "PostgreSQL",
+      "TypeScript"
+    ],
+    "description": "Kvarnen Digital utvecklar webbappar för banker, och vi är ett team på sex. Under LIA-perioden äger du en egen feature, från skiss till merge. Ingen ramverkserfarenhet krävs, bara grunderna på riktigt.",
+    "weeks": 12,
+    "startDate": "2027-03-08",
+    "applicationDeadline": "2026-11-19",
+    "postedDate": "2026-10-27",
+    "contact": {
+      "name": "Olof Mård",
+      "email": "olof.mard@kvarnen.example"
+    }
+  },
+  {
+    "id": 114,
+    "title": "Webbutvecklare React (LIA)",
+    "company": "Enbuske Tech",
+    "city": "Borås",
+    "location": {
+      "lat": 57.721,
+      "lng": 12.9401
+    },
+    "remote": false,
+    "technologies": [
+      "Tailwind",
+      "TypeScript",
+      "Next.js"
+    ],
+    "description": "Enbuske Tech utvecklar dashboards för uppföljning för logistikföretag, och vi är tolv personer. Du får ansvar för egna kundsajter tidigt och lär dig kedjan från möte till lansering. Vi tar emot tre LIA-studerande per period.",
+    "weeks": 10,
+    "startDate": "2027-03-22",
+    "applicationDeadline": "2027-01-16",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Rasmus Lund",
+      "email": "rasmus.lund@enbuske.example"
+    }
+  },
+  {
+    "id": 115,
+    "title": "Testautomatiserare (LIA)",
+    "company": "Klippan Tech",
+    "city": "Helsingborg",
+    "location": {
+      "lat": 56.0465,
+      "lng": 12.6945
+    },
+    "remote": false,
+    "technologies": [
+      "JavaScript",
+      "Cypress",
+      "Git",
+      "TypeScript",
+      "Playwright"
+    ],
+    "description": "Vi är fyra utvecklare och en designer som bygger designsystem och komponentbibliotek åt skolor. Du skriver komponenter och de tester som hör till dem, och granskar andras pull requests. Du blir en del av ett team som kör tvåveckorssprintar.",
+    "weeks": 10,
+    "startDate": "2027-03-08",
+    "applicationDeadline": "2027-01-10",
+    "postedDate": "2026-11-13",
+    "contact": {
+      "name": "Victor Pålsson",
+      "email": "victor.palsson@klippan.example"
+    }
+  },
+  {
+    "id": 116,
+    "title": "Frontendutvecklare TypeScript (LIA)",
+    "company": "Gruvan Software",
+    "city": "Falun",
+    "location": {
+      "lat": 60.6065,
+      "lng": 15.6355
+    },
+    "remote": false,
+    "technologies": [
+      "Git",
+      "React",
+      "CSS",
+      "TypeScript",
+      "Jest"
+    ],
+    "description": "Gruvan Software utvecklar formulär- och ärendetjänster för kunder i hela Norden, och vi är femton personer. Vi förväntar oss att du kan HTML, CSS och JavaScript ordentligt och är nyfiken på resten. Ingen ramverkserfarenhet krävs, bara grunderna på riktigt.",
+    "weeks": 10,
+    "startDate": "2027-03-15",
+    "applicationDeadline": "2027-01-12",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Gustav Berg",
+      "email": "gustav.berg@gruvan.example"
+    }
+  },
+  {
+    "id": 117,
+    "title": "Testautomatiserare (LIA)",
+    "company": "Kobolt Konsult",
+    "city": "Solna",
+    "location": {
+      "lat": 59.36,
+      "lng": 18.0009
+    },
+    "remote": false,
+    "technologies": [
+      "Git",
+      "TypeScript",
+      "Cypress"
+    ],
+    "description": "Kobolt Konsult utvecklar kundportaler för föreningar, och vi är ett litet team. Du skriver komponenter och de tester som hör till dem, och granskar andras pull requests. Du blir en del av ett team som kör tvåveckorssprintar.",
+    "weeks": 10,
+    "startDate": "2027-03-08",
+    "applicationDeadline": "2027-02-18",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Sofia Wallin",
+      "email": "sofia.wallin@kobolt.example"
+    }
+  },
+  {
+    "id": 118,
+    "title": "Fullstackutvecklare JavaScript (LIA)",
+    "company": "Mossa Interactive",
+    "city": "Umeå",
+    "location": {
+      "lat": 63.8258,
+      "lng": 20.263
+    },
+    "remote": false,
+    "technologies": [
+      "Express",
+      "MongoDB",
+      "JavaScript",
+      "PostgreSQL",
+      "Node.js"
+    ],
+    "description": "Hos oss, femton personer i Umeå, arbetar vi med webbplatser för logistikföretag. Du skriver komponenter och de tester som hör till dem, och granskar andras pull requests. Ingen ramverkserfarenhet krävs, bara grunderna på riktigt.",
+    "weeks": 12,
+    "startDate": "2027-03-08",
+    "applicationDeadline": "2027-02-17",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Oskar Nyström",
+      "email": "oskar.nystrom@mossa.example"
+    }
+  },
+  {
+    "id": 119,
+    "title": "Frontendutvecklare med fokus på tillgänglighet (LIA)",
+    "company": "Gruvan Software",
+    "city": "Falun",
+    "location": {
+      "lat": 60.6065,
+      "lng": 15.6355
+    },
+    "remote": false,
+    "technologies": [
+      "WCAG",
+      "Figma",
+      "ARIA"
+    ],
+    "description": "Produktbolag med ett team på sex. Vi gör e-handel som används av vården. Du arbetar i vårt frontendteam med komponenter, formulär och gränssnitt, och deltar i daily och code review. Hybrid: tre dagar på kontoret i Falun.",
+    "weeks": 10,
+    "startDate": "2027-03-22",
+    "applicationDeadline": "2027-02-11",
+    "postedDate": "2026-12-07",
+    "contact": {
+      "name": "Gustav Berg",
+      "email": "gustav.berg@gruvan.example"
+    }
+  },
+  {
+    "id": 120,
+    "title": "Frontendutvecklare med fokus på tillgänglighet (LIA)",
+    "company": "Sjöfararen",
+    "city": "Visby",
+    "location": {
+      "lat": 57.6348,
+      "lng": 18.2948
+    },
+    "remote": false,
+    "technologies": [
+      "ARIA",
+      "HTML",
+      "Figma"
+    ],
+    "description": "Hos oss, femton personer i Visby, arbetar vi med formulär- och ärendetjänster för föreningar. Vi förväntar oss att du kan HTML, CSS och JavaScript ordentligt och är nyfiken på resten. Vi tar emot tre LIA-studerande per period.",
+    "weeks": 10,
+    "startDate": "2027-03-15",
+    "applicationDeadline": "2026-12-18",
+    "postedDate": "2026-10-31",
+    "contact": {
+      "name": "Lars Ahlgren",
+      "email": "lars.ahlgren@sjofararen.example"
+    }
+  }
+]
