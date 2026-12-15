@@ -3,17 +3,6 @@ let state = {
   internships: []
 };
 
-// Fetch internships data from JSON file
-fetch("internships.json")
-  .then(response => response.json())
-  .then(data => {
-    state.internships = data;
-
-    console.log("Antal annonser:", state.internships.length);
-
-    render();
-    
-  });
 
 // State and Render functions for LIA Internship Searcher
 function render() {
