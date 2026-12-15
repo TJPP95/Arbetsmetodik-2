@@ -8,7 +8,23 @@ async function loadAds() {
     }
     const ads = await response.json();
     console.log(`Antal annonser: ${ads.length}`);
-    return ads;
+    const adsContainer = document.getElementById("ads-container");
+    ads.forEach(function (ad) {
+      const adElement = document.createElement("article");
+      const title = document.createElement("h2");
+      title.textContent = ad.title;
+      const company = document.createElement("p");
+      company.textContet = "Företag:" + ad.company;
+
+      const city = document.createElement("p");
+      city.textContent = "Ort:" + ad.city;
+
+      const deadline = document.createElement("p");
+      deadline.textContent = "Sista ansökningsdag är:" + ad.applicationDeadline;
+
+      adElement.append(title, company, city, deadline);
+      adsContainer.appendChild(adElement);
+    });
 
   } catch (error) {
     errorMessage.textContent = "Det gick inte att hämta annonserna. Försök igen senare.";
