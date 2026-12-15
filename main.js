@@ -10,6 +10,9 @@ fetch("internships.json")
     state.internships = data;
 
     console.log("Antal annonser:", state.internships.length);
+
+    render();
+    
   });
 
 // State and Render functions for LIA Internship Searcher
