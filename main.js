@@ -14,8 +14,6 @@ async function loadAds() {
   return ads;
 }
 
-loadAds();
-
 //Render internships to the DOM
 function render() {
   const container = document.querySelector("#ads-container");
