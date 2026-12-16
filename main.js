@@ -18,7 +18,7 @@ async function loadAds() {
     return deadline >= today;
   });
     const adsContainer = document.getElementById("ads-container");
-    ads.forEach(function (ad) {
+    activeAds.forEach(function(ad) {
       const adElement = document.createElement("article");
       const title = document.createElement("h2");
       title.textContent = ad.title;
