@@ -9,16 +9,6 @@ async function loadAds() {
     const ads = await response.json();
     console.log(`Antal annonser: ${ads.length}`);
 
-    //Annonser filtreras bort efter att deras sista ansökningsdag har passerat
-    const today = new Date();
-    today.setHours(0, 0, 0, 0);
-
-    const activeAds = ads.filter(function(ad) {
-      const deadline = new Date(ad.applicationDeadline);
-      deadline.setHours(0, 0, 0, 0);
-      return deadline >= today;
-    });
-
     const adsContainer = document.getElementById("ads-container");
     ads.forEach(function (ad) {
       const adElement = document.createElement("article");
