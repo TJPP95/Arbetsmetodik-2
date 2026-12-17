@@ -1,43 +1,67 @@
+const state = {
+  ads: [],
+  error: ""
+};
+
 async function loadAds() {
-  const errorMessage = document.getElementById("error-message");
   try {
     const response = await fetch("internships.json");
-  
+
     if (!response.ok) {
-      throw new Error("Kunde inte läsa internships.json");
+      throw new Error("Kunde inte hämta listan.");
     }
+
     const ads = await response.json();
-    console.log(`Antal annonser: ${ads.length}`);
-    //Annonser filtreras bort efter deras sista ansökningsdag har passerat
-    const today = new Date();
-    today.setHours(0, 0, 0, 0);
 
-    const activeAds = ads.filter(function(ad) {
-      const deadline = new Date(ad.applicationDeadline);
-    deadline.setHours(0, 0, 0, 0);
-    return deadline >= today;
-  });
-    const adsContainer = document.getElementById("ads-container");
-    activeAds.forEach(function(ad) {
-      const adElement = document.createElement("article");
-      const title = document.createElement("h2");
-      title.textContent = ad.title;
-      const company = document.createElement("p");
-      company.textContet = "Företag:" + ad.company;
-
-      const city = document.createElement("p");
-      city.textContent = "Ort:" + ad.city;
-
-      const deadline = document.createElement("p");
-      deadline.textContent = "Sista ansökningsdag är:" + ad.applicationDeadline;
-
-      adElement.append(title, company, city, deadline);
-      adsContainer.appendChild(adElement);
-    });
-
+    if (!Array.isArray(ads)) {
+      throw new Error("Datan har fel format.");
+    }
+    return ads;
   } catch (error) {
-    errorMessage.textContent = "Det gick inte att hämta annonserna. Försök igen senare.";
-    console.error("Fel vid hämtning av annonser:", error);
+    console.error("Fel vid hämtning:", error);
+    throw error;
   }
 }
-loadAds();
+
+function createCard(ad) {
+  const adElement = document.createElement("article");
+
+  const title = document.createElement("h2");
+  title.textContent = ad.title;
+
+  const company = document.createElement("p");
+  company.textContent = "Företag: " + ad.company;
+
+  const city = document.createElement("p");
+  city.textContent = "Ort: " + ad.city;
+
+  const deadline = document.createElement("p");
+  deadline.textContent = "Sista ansökningsdag är: " + ad.applicationDeadline;
+
+  adElement.append(title, company, city, deadline);
+  return adElement;
+}
+
+function render() {
+  const container = document.getElementById("ads-container");
+  const errorMessage = document.getElementById("error-message");
+
+  container.innerHTML = "";
+  errorMessage.textContent = state.error || "";
+
+  state.ads.forEach(function (ad) {
+    container.appendChild(createCard(ad));
+  });
+}
+
+async function start() {
+  try {
+    state.ads = await loadAds();
+    console.log(`Antal annonser: ${state.ads.length}`);
+  } catch (error) {
+    state.error = "Kunde inte visa annonserna just nu.";
+  }
+  render();
+}
+
+start();
