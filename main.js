@@ -66,7 +66,6 @@ function render() {
 async function start() {
   try {
     state.ads = await loadAds();
-    console.log(`Antal annonser: ${state.ads.length}`);
   } catch (error) {
     state.error = "Kunde inte visa annonserna just nu.";
   }
