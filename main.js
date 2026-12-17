@@ -38,7 +38,10 @@ function createCard(ad) {
   const deadline = document.createElement("p");
   deadline.textContent = "Sista ansökningsdag är: " + ad.applicationDeadline;
 
-  adElement.append(title, company, city, deadline);
+  const technologies = document.createElement("p");
+  technologies.textContent = "Tekniker: " + ad.technologies.join(", "); 
+
+  adElement.append(title, company, city, deadline, technologies);
   return adElement;
 }
 
@@ -66,7 +69,6 @@ function render() {
 async function start() {
   try {
     state.ads = await loadAds();
-    console.log(`Antal annonser: ${state.ads.length}`);
   } catch (error) {
     state.error = "Kunde inte visa annonserna just nu.";
   }
