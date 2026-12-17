@@ -38,7 +38,10 @@ function createCard(ad) {
   const deadline = document.createElement("p");
   deadline.textContent = "Sista ansökningsdag är: " + ad.applicationDeadline;
 
-  adElement.append(title, company, city, deadline);
+  const technologies = document.createElement("p");
+  technologies.textContent = "Tekniker: " + ad.technologies.join(", "); 
+
+  adElement.append(title, company, city, deadline, technologies);
   return adElement;
 }
 
