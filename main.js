@@ -49,7 +49,13 @@ function render() {
   container.innerHTML = "";
   errorMessage.textContent = state.error || "";
 
-  state.ads.forEach(function (ad) {
+  const today = new Date();
+  today.setHours(0, 0, 0, 0);
+    const activeAds = state.ads.filter(function (ad){
+    return new Date(ad.applicationDeadline) >= today;
+  });
+
+  activeAds.forEach(function (ad) {
     container.appendChild(createCard(ad));
   });
 }
