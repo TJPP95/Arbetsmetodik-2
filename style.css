@@ -30,6 +30,8 @@ h1 {
   /* listan blir inte bredare än så */
   margin: 0 auto;
   /* centrerar listan på sidan */
+  align-items: start;
+  /* varje kort behåller sin egen höjd när ett fälls ut */
 }
 
 /* ===== Ett annonskort ===== */
@@ -56,4 +58,9 @@ article h2 {
   color: #b00020;
   /* röd text så att det syns */
   text-align: center;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: bold;
 }

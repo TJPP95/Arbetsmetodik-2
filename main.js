@@ -41,7 +41,26 @@ function createCard(ad) {
   const technologies = document.createElement("p");
   technologies.textContent = "Tekniker: " + ad.technologies.join(", "); 
 
-  adElement.append(title, company, city, deadline, technologies);
+  const details = document.createElement("details");
+
+  const summary = document.createElement("summary");
+  summary.textContent = "Visa mer";
+
+  const description = document.createElement("p");
+  description.textContent = ad.description;
+
+  const weeks = document.createElement("p");
+  weeks.textContent = "Antal veckor: " + ad.weeks;
+
+  const startDate = document.createElement("p");
+  startDate.textContent = "Startdatum: " + ad.startDate;
+
+  const contact = document.createElement("p");
+  contact.textContent = "Kontakt: " + ad.contact.name + ", " + ad.contact.email;
+
+  details.append(summary, description, weeks, startDate, contact); 
+
+  adElement.append(title, company, city, deadline, technologies, details);
   return adElement;
 }
 
