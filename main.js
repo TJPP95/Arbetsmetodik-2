@@ -8,7 +8,7 @@ async function loadAds() {
 
         const ads = await response.json();
 
-        if (!Array.isArray(ads) || ads.length === 0) {
+        if (!Array.isArray(ads)) {
             throw new Error("Listan är tom eller har fel format.");
         }
         return ads;
