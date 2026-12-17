@@ -52,7 +52,10 @@ function render() {
   const today = new Date();
   today.setHours(0, 0, 0, 0);
     const activeAds = state.ads.filter(function (ad){
-    return new Date(ad.applicationDeadline) >= today;
+      const deadline = new Date(ad.applicationDeadline)
+      deadline.setHours(0, 0, 0, 0); 
+      
+      return deadline >= today;
   });
 
   activeAds.forEach(function (ad) {
