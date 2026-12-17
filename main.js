@@ -1,6 +1,7 @@
 const state = {
   ads: [],
-  error: ""
+  error: "",
+  selectedTechnologies: []
 };
 
 async function loadAds() {
@@ -21,6 +22,69 @@ async function loadAds() {
     console.error("Fel vid hämtning:", error);
     throw error;
   }
+}
+
+function getAllTechnologies(ads) {
+  const technologies = [];
+  ads.forEach(function (ad) {
+    ad.technologies.forEach(function (technology) {
+      if (!technologies.includes(technology)) {
+        technologies.push(technology);
+      }
+    });
+  });
+  return technologies.sort();
+}
+
+function createTechnologyFilter(technologies) {
+  const list = document.createElement("div");
+  list.id = "technology-list";
+
+  technologies.forEach(function (technology) {
+    const label = document.createElement("label");
+    const checkbox = document.createElement("input");
+    checkbox.type = "checkbox";
+    checkbox.value = technology;
+
+    checkbox.addEventListener("change", function () {
+      if (checkbox.checked) {
+        state.selectedTechnologies.push(technology);
+      } else {
+        state.selectedTechnologies = state.selectedTechnologies.filter(function (selected) {
+          return selected !== technology;
+        });
+      }
+      render();
+    });
+
+    label.append(checkbox, technology);
+    list.append(label);
+  });
+
+  return list;
+}
+
+function createFilterDropdown(title, content) {
+  const dropdown = document.createElement("details");
+  dropdown.className = "filter-dropdown";
+
+  const summary = document.createElement("summary");
+  summary.textContent = title;
+
+  const body = document.createElement("div");
+  body.className = "filter-body";
+  body.append(content);
+
+  dropdown.append(summary, body);
+  return dropdown;
+}
+
+function createFilters() {
+  const filters = document.createElement("section");
+  filters.id = "filters";
+
+  filters.append(createFilterDropdown("Tekniker", createTechnologyFilter(getAllTechnologies(state.ads))));
+  return filters;
 }
 
 function createCard(ad) {
@@ -64,6 +128,16 @@ function createCard(ad) {
   return adElement;
 }
 
+function matchesTechnologies(ad) {
+  if (state.selectedTechnologies.length === 0) {
+    return true;
+  }
+
+  return ad.technologies.some(function (technology) {
+    return state.selectedTechnologies.includes(technology);
+  });
+}
+
 function render() {
   const container = document.getElementById("ads-container");
   const errorMessage = document.getElementById("error-message");
@@ -80,7 +154,9 @@ function render() {
       return deadline >= today;
   });
 
-  activeAds.forEach(function (ad) {
+  const filteredAds = activeAds.filter(matchesTechnologies);
+
+  filteredAds.forEach(function (ad) {
     container.appendChild(createCard(ad));
   });
 }
@@ -88,6 +164,7 @@ function render() {
 async function start() {
   try {
     state.ads = await loadAds();
+    document.getElementById("ads-container").before(createFilters());
   } catch (error) {
     state.error = "Kunde inte visa annonserna just nu.";
   }
