@@ -1,7 +1,8 @@
 const state = {
   ads: [],
   error: "",
-  selectedTechnologies: []
+  selectedTechnologies: [],
+  position: "",
 };
 
 async function loadAds() {
@@ -79,11 +80,81 @@ function createFilterDropdown(title, content) {
   return dropdown;
 }
 
-function createFilters() {
+function createPositionInput() {
+  const container = document.createElement("div");
+  container.id = "position-filter";
+
+  const label = document.createElement("label");
+  label.textContent = "Var bor du?";
+  label.htmlFor = "position-input";
+
+  const input = document.createElement("input");
+  input.type = "text";
+  input.id = "position-input";
+  input.placeholder = "Skriv eller välj din ort";
+  input.setAttribute("list", "position-suggestions");
+
+  const datalist = document.createElement("datalist");
+  datalist.id = "position-suggestions";
+
+  const cities = [
+    "Eskilstuna",
+    "Västerås",
+    "Stockholm",
+    "Helsingborg",
+    "Lund",
+    "Umeå",
+    "Jönköping",
+    "Karlstad",
+    "Malmö",
+    "Uppsala",
+    "Örebro",
+    "Norrköping",
+    "Sundsvall",
+    "Luleå",
+    "Mölndal",
+    "Växjö",
+    "Göteborg",
+    "Halmstad",
+    "Gävle",
+    "Falun",
+    "Skövde",
+    "Kalmar",
+    "Sundsvall",
+    "Trollhättan",
+    "Nacka",
+    "Borås",
+    "Södertälje",
+    "Lidingö",
+    "Ystad",
+    "Kristianstad",
+    "Östersund",
+    "Solna",
+    "Visby",
+    "Kista",
+    "Landskrona",
+  ];
+  cities.forEach(function (city) {
+    const option = document.createElement("option");
+    option.value = city;
+    datalist.append(option);
+  });
+
+  input.addEventListener("input", function () {
+    state.position = input.value.trim();
+  });
+
+  container.append(label, input, datalist);
+  return container;
+}
+
+function createFilters(){
   const filters = document.createElement("section");
   filters.id = "filters";
 
-  filters.append(createFilterDropdown("Tekniker", createTechnologyFilter(getAllTechnologies(state.ads))));
+  filters.append(
+  createPositionInput(),
+  createFilterDropdown("Tekniker", createTechnologyFilter(getAllTechnologies(state.ads))));
   return filters;
 }
 
