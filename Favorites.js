@@ -365,17 +365,6 @@ function startFavorites() {
 
   renderFavorites();
 
-  const container = document.getElementById("ads-container");
-
-  // Håller koll på när nya annonskort skapas
-  const observer = new MutationObserver(function () {
-    addFavoriteButtons();
-  });
-
-  observer.observe(container, {
-    childList: true
-  });
-
   addFavoriteButtons();
 }
 

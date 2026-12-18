@@ -83,6 +83,8 @@ function render() {
   activeAds.forEach(function (ad) {
     container.appendChild(createCard(ad));
   });
+
+  addFavoriteButtons();
 }
 
 async function start() {
