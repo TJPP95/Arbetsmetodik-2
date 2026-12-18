@@ -128,3 +128,22 @@ summary {
   font: inherit;
   cursor: pointer;
 }
+
+@media (max-width: 600px) {
+  #filters {
+    position: relative;
+    padding-right: 4.5rem;
+    /* plats för favorithjärtat */
+  }
+
+  .filter-dropdown {
+    position: static;
+  }
+
+  .filter-body {
+    left: 0;
+    right: 0;
+    width: auto;
+    max-width: none;
+  }
+}
