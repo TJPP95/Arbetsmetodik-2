@@ -159,15 +159,22 @@ function render() {
   filteredAds.forEach(function (ad) {
     container.appendChild(createCard(ad));
   });
+
+  addFavoriteButtons();
 }
 
 async function start() {
   try {
     state.ads = await loadAds();
+
+    renderFavorites();
+
     document.getElementById("ads-container").before(createFilters());
+
   } catch (error) {
     state.error = "Kunde inte visa annonserna just nu.";
   }
+
   render();
 }
 
