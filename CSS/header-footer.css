@@ -19,9 +19,7 @@
   margin: 0;
 }
 
-/* =================================
-   FOOTER
-================================= */
+/*FOOTER*/
 
 .site-footer {
   position: relative;
@@ -95,9 +93,7 @@
 }
 
 
-/* =================================
-   RESPONSIV DESIGN
-================================= */
+/*RESPONSIV DESIGN*/
 
 @media (max-width: 700px) {
 
