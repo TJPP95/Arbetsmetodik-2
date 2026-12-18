@@ -64,3 +64,52 @@ summary {
   cursor: pointer;
   font-weight: bold;
 }
+
+#filters {
+  max-width: 1100px;
+  margin: 0 auto 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: flex-start;
+}
+
+.filter-dropdown {
+  position: relative;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+}
+
+.filter-dropdown summary {
+  padding: 0.6rem 1rem;
+}
+
+.filter-body {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 10;
+  width: 320px;
+  max-width: 90vw;
+  margin-top: 0.25rem;
+  padding: 1rem;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+#technology-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.25rem 1rem;
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+#technology-list label {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  cursor: pointer;
+}
