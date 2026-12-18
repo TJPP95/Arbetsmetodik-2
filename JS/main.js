@@ -246,4 +246,44 @@ async function start() {
   render();
 }
 
+function closeFilters(except) {
+  document.querySelectorAll(".filter-dropdown").forEach(function (dropdown) {
+    if (dropdown !== except) {
+      dropdown.open = false;
+    }
+  });
+}
+
+function setupFilterClosing() {
+  // Stäng alla filterrutor vid klick utanför
+  document.addEventListener("click", function (event) {
+    if (!event.target.closest(".filter-dropdown")) {
+      closeFilters();
+    }
+  });
+
+  // Stäng alla filterrutor med Escape
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") {
+      closeFilters();
+    }
+  });
+
+  // Stäng den andra rutan när en ny öppnas
+  document.addEventListener("toggle", function (event) {
+    if (event.target.classList.contains("filter-dropdown") && event.target.open) {
+      closeFilters(event.target);
+    }
+  }, true);
+
+  // Stäng Längd på LIA när ett värde valts
+  document.addEventListener("change", function (event) {
+    if (event.target.id === "weeks-filter") {
+      closeFilters();
+    }
+  });
+}
+
+setupFilterClosing();
+
 start();
