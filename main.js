@@ -90,6 +90,7 @@ function render() {
 async function start() {
   try {
     state.ads = await loadAds();
+    renderFavorites();
   } catch (error) {
     state.error = "Kunde inte visa annonserna just nu.";
   }
