@@ -1,4 +1,6 @@
-/* HEADER */
+/* =========================
+   HEADER
+========================= */
 
 .site-header {
   background-color: #092746;
@@ -6,6 +8,7 @@
   padding: 10px 5%;
   box-sizing: border-box;
   border-bottom: 3px solid #78c9ed;
+
   display: flex;
   justify-content: flex-start;
   align-items: center;
@@ -19,7 +22,10 @@
   margin: 0;
 }
 
-/*FOOTER*/
+
+/* =========================
+   FOOTER
+========================= */
 
 .site-footer {
   position: relative;
@@ -27,7 +33,9 @@
   color: #ffffff;
   margin-top: 100px;
   padding: 55px 6% 25px;
+  box-sizing: border-box;
 }
+
 
 /* Dekorativ vågform */
 
@@ -44,6 +52,7 @@
   border-radius: 50% 50% 0 0 / 100% 100% 0 0;
 }
 
+
 .footer-container {
   max-width: 1500px;
   margin: 0 auto;
@@ -53,25 +62,30 @@
   gap: 40px;
 }
 
+
 .footer-column {
   padding: 0 35px;
   border-left: 1px solid #8295a9;
 }
+
 
 .footer-column:first-child {
   border-left: none;
   padding-left: 0;
 }
 
+
 .footer-column h2 {
   font-size: 27px;
   margin-bottom: 15px;
 }
 
+
 .footer-column h3 {
   font-size: 22px;
   margin-bottom: 15px;
 }
+
 
 .footer-column p {
   font-size: 16px;
@@ -79,6 +93,11 @@
   color: #e1e8f0;
   margin-bottom: 8px;
 }
+
+
+/* =========================
+   FOOTER BOTTOM
+========================= */
 
 .footer-bottom {
   max-width: 1500px;
@@ -93,17 +112,14 @@
 }
 
 
-/*RESPONSIV DESIGN*/
+/* =========================
+   RESPONSIV DESIGN
+========================= */
 
 @media (max-width: 700px) {
 
-  .site-logo {
-    font-size: 25px;
-  }
-
-  .logo-icon {
-    width: 48px;
-    height: 48px;
+  .header-image {
+    max-width: 100%;
   }
 
   .footer-container {
