@@ -119,3 +119,12 @@ summary {
   padding: 0.4rem;
   font: inherit;
 }
+
+#clear-filters {
+  padding: 0.6rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: #fff;
+  font: inherit;
+  cursor: pointer;
+}
