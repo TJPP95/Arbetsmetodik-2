@@ -116,25 +116,86 @@
    RESPONSIV DESIGN
 ========================= */
 
-@media (max-width: 700px) {
+/* =========================
+   RESPONSIV DESIGN
+========================= */
+
+/* Surfplatta */
+@media (max-width: 900px) {
+
+  .site-header {
+    padding: 10px 3%;
+  }
 
   .header-image {
+    max-width: 400px;
+  }
+
+  .footer-container {
+    gap: 20px;
+  }
+
+  .footer-column {
+    padding: 0 20px;
+  }
+}
+
+
+/* Mobil */
+@media (max-width: 700px) {
+
+  .site-header {
+    padding: 12px 15px;
+    justify-content: center;
+  }
+
+  .header-image {
+    width: 100%;
     max-width: 100%;
+    height: auto;
+  }
+
+  .site-footer {
+    margin-top: 70px;
+    padding: 45px 20px 20px;
+  }
+
+  .site-footer::before {
+    top: -30px;
+    height: 45px;
   }
 
   .footer-container {
     grid-template-columns: 1fr;
-    gap: 25px;
+    gap: 20px;
   }
 
   .footer-column {
     border-left: none;
     border-bottom: 1px solid #8295a9;
     padding: 0 0 20px;
+    text-align: center;
   }
 
   .footer-column:first-child {
     padding-left: 0;
   }
 
+  .footer-column h2 {
+    font-size: 23px;
+  }
+
+  .footer-column h3 {
+    font-size: 20px;
+  }
+
+  .footer-column p {
+    font-size: 15px;
+  }
+
+  .footer-bottom {
+    margin-top: 25px;
+    padding-top: 15px;
+    font-size: 13px;
+  }
 }
