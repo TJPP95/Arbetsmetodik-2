@@ -188,13 +188,40 @@ function createFilters() {
   const filters = document.createElement("section");
   filters.id = "filters";
 
+
+function createFilters() {
+  const filters = document.createElement("section");
+  filters.id = "filters";
+
   filters.append(
     createPositionInput(),
     createFilterDropdown("Tekniker", createTechnologyFilter(getAllTechnologies(state.ads))),
-    createFilterDropdown("Längd på LIA", createWeeksFilter(getAllWeeks(state.ads)))
+    createFilterDropdown("Längd på LIA", createWeeksFilter(getAllWeeks(state.ads))),
+    createClearButton()
   );
 
   return filters;
+}
+
+function createClearButton() {
+  const button = document.createElement("button");
+  button.type = "button";
+  button.id = "clear-filters";
+  button.textContent = "Rensa filter";
+
+  button.addEventListener("click", function () {
+    state.selectedTechnologies = [];
+    state.selectedWeeks = "";
+
+    document.querySelectorAll("#technology-list input").forEach(function (input) {
+      input.checked = false;
+    });
+    document.getElementById("weeks-filter").value = "";
+
+    render();
+  });
+
+  return button;
 }
 
 function createCard(ad) {
@@ -295,5 +322,45 @@ async function start() {
 
   render();
 }
+
+function closeFilters(except) {
+  document.querySelectorAll(".filter-dropdown").forEach(function (dropdown) {
+    if (dropdown !== except) {
+      dropdown.open = false;
+    }
+  });
+}
+
+function setupFilterClosing() {
+  // Stäng alla filterrutor vid klick utanför
+  document.addEventListener("click", function (event) {
+    if (!event.target.closest(".filter-dropdown")) {
+      closeFilters();
+    }
+  });
+
+  // Stäng alla filterrutor med Escape
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") {
+      closeFilters();
+    }
+  });
+
+  // Stäng den andra rutan när en ny öppnas
+  document.addEventListener("toggle", function (event) {
+    if (event.target.classList.contains("filter-dropdown") && event.target.open) {
+      closeFilters(event.target);
+    }
+  }, true);
+
+  // Stäng Längd på LIA när ett värde valts
+  document.addEventListener("change", function (event) {
+    if (event.target.id === "weeks-filter") {
+      closeFilters();
+    }
+  });
+}
+
+setupFilterClosing();
 
 start();

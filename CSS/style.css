@@ -121,6 +121,7 @@ summary {
   font: inherit;
 }
 
+
 /* Filter för användarens bostadsort */
 #position-filter {
   display: flex;
@@ -146,4 +147,32 @@ summary {
 #position-input:focus {
   outline: none;
   border-color: #5267d5;
+}
+
+#clear-filters {
+  padding: 0.6rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  #filters {
+    position: relative;
+    padding-right: 4.5rem;
+    /* plats för favorithjärtat */
+  }
+
+  .filter-dropdown {
+    position: static;
+  }
+
+  .filter-body {
+    left: 0;
+    right: 0;
+    width: auto;
+    max-width: none;
+  }
 }
