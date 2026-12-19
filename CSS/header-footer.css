@@ -12,17 +12,20 @@
   display: flex;
   justify-content: flex-start;
   align-items: center;
+
+  min-width: 0;
+  overflow: hidden;
 }
 
 .header-image {
   display: block;
-  width: 100%;
-  max-width: 500px;
+  width: 85%;
+  max-width: 300px;
+  min-width: 0;
   height: auto;
-  margin: 0;
+  object-fit: contain;
+  margin: 0 auto;
 }
-
-
 /* =========================
    FOOTER
 ========================= */
@@ -141,18 +144,24 @@
 }
 
 
-/* Mobil */
-@media (max-width: 700px) {
 
+/* Header – mobil */
   .site-header {
-    padding: 12px 15px;
+    width: 100%;
+    padding: 10px;
     justify-content: center;
+    box-sizing: border-box;
   }
 
   .header-image {
+    display: block;
     width: 100%;
-    max-width: 100%;
+    max-width: 230px;
+    min-width: 0;
     height: auto;
+    flex: 0 1 230px;
+    object-fit: contain;
+    margin: 0 auto;
   }
 
   .site-footer {
