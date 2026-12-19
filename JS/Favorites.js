@@ -56,16 +56,7 @@ function getVisibleAds() {
     return deadline >= today;
   });
 
-  if (!Array.isArray(state.selectedTechnologies) ||
-    state.selectedTechnologies.length === 0) {
-    return activeAds;
-  }
-
-  return activeAds.filter(function (ad) {
-    return ad.technologies.some(function (technology) {
-      return state.selectedTechnologies.includes(technology);
-    });
-  });
+  return activeAds.filter(matchesTechnologies).filter(matchesWeeks);
 }
 
 

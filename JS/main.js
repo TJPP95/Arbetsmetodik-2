@@ -1,7 +1,8 @@
 const state = {
   ads: [],
   error: "",
-  selectedTechnologies: []
+  selectedTechnologies: [],
+  selectedWeeks: ""
 };
 
 async function loadAds() {
@@ -64,6 +65,42 @@ function createTechnologyFilter(technologies) {
   return list;
 }
 
+function getAllWeeks(ads) {
+  const weeks = [];
+  ads.forEach(function (ad) {
+    if (!weeks.includes(ad.weeks)) {
+      weeks.push(ad.weeks);
+    }
+  });
+  return weeks.sort(function (a, b) {
+    return a - b;
+  });
+}
+
+function createWeeksFilter(weeks) {
+  const select = document.createElement("select");
+  select.id = "weeks-filter";
+
+  const allOption = document.createElement("option");
+  allOption.value = "";
+  allOption.textContent = "Alla";
+  select.append(allOption);
+
+  weeks.forEach(function (week) {
+    const option = document.createElement("option");
+    option.value = week;
+    option.textContent = week + " veckor";
+    select.append(option);
+  });
+
+  select.addEventListener("change", function () {
+    state.selectedWeeks = select.value;
+    render();
+  });
+
+  return select;
+}
+
 function createFilterDropdown(title, content) {
   const dropdown = document.createElement("details");
   dropdown.className = "filter-dropdown";
@@ -84,7 +121,30 @@ function createFilters() {
   filters.id = "filters";
 
   filters.append(createFilterDropdown("Tekniker", createTechnologyFilter(getAllTechnologies(state.ads))));
+  filters.append(createFilterDropdown("Längd på LIA", createWeeksFilter(getAllWeeks(state.ads))));
+  filters.append(createClearButton());
   return filters;
+}
+
+function createClearButton() {
+  const button = document.createElement("button");
+  button.type = "button";
+  button.id = "clear-filters";
+  button.textContent = "Rensa filter";
+
+  button.addEventListener("click", function () {
+    state.selectedTechnologies = [];
+    state.selectedWeeks = "";
+
+    document.querySelectorAll("#technology-list input").forEach(function (input) {
+      input.checked = false;
+    });
+    document.getElementById("weeks-filter").value = "";
+
+    render();
+  });
+
+  return button;
 }
 
 function createCard(ad) {
@@ -138,6 +198,14 @@ function matchesTechnologies(ad) {
   });
 }
 
+function matchesWeeks(ad) {
+  if (state.selectedWeeks === "") {
+    return true;
+  }
+
+  return ad.weeks === Number(state.selectedWeeks);
+}
+
 function render() {
   const container = document.getElementById("ads-container");
   const errorMessage = document.getElementById("error-message");
@@ -154,7 +222,7 @@ function render() {
       return deadline >= today;
   });
 
-  const filteredAds = activeAds.filter(matchesTechnologies);
+  const filteredAds = activeAds.filter(matchesTechnologies).filter(matchesWeeks);
 
   filteredAds.forEach(function (ad) {
     container.appendChild(createCard(ad));
@@ -177,5 +245,45 @@ async function start() {
 
   render();
 }
+
+function closeFilters(except) {
+  document.querySelectorAll(".filter-dropdown").forEach(function (dropdown) {
+    if (dropdown !== except) {
+      dropdown.open = false;
+    }
+  });
+}
+
+function setupFilterClosing() {
+  // Stäng alla filterrutor vid klick utanför
+  document.addEventListener("click", function (event) {
+    if (!event.target.closest(".filter-dropdown")) {
+      closeFilters();
+    }
+  });
+
+  // Stäng alla filterrutor med Escape
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") {
+      closeFilters();
+    }
+  });
+
+  // Stäng den andra rutan när en ny öppnas
+  document.addEventListener("toggle", function (event) {
+    if (event.target.classList.contains("filter-dropdown") && event.target.open) {
+      closeFilters(event.target);
+    }
+  }, true);
+
+  // Stäng Längd på LIA när ett värde valts
+  document.addEventListener("change", function (event) {
+    if (event.target.id === "weeks-filter") {
+      closeFilters();
+    }
+  });
+}
+
+setupFilterClosing();
 
 start();
