@@ -1,6 +1,4 @@
-/* =========================
-   HEADER
-========================= */
+/* HEADER*/
 
 .site-header {
   background-color: #092746;
@@ -10,25 +8,24 @@
   border-bottom: 3px solid #78c9ed;
 
   display: flex;
-  justify-content: flex-start;
+  justify-content: center;
   align-items: center;
-
   min-width: 0;
-  overflow: hidden;
 }
 
 .header-image {
   display: block;
-  width: 85%;
-  max-width: 300px;
+  width: 100%;
+  max-width: 500px;
   min-width: 0;
   height: auto;
   object-fit: contain;
-  margin: 0 auto;
+  flex: 0 1 500px;
+  margin: 0;
 }
-/* =========================
-   FOOTER
-========================= */
+
+
+/*FOOTER */
 
 .site-footer {
   position: relative;
@@ -47,14 +44,14 @@
   position: absolute;
   top: -45px;
   left: 0;
-
   width: 100%;
   height: 65px;
-
   background-color: #092746;
   border-radius: 50% 50% 0 0 / 100% 100% 0 0;
 }
 
+
+/* Footer */
 
 .footer-container {
   max-width: 1500px;
@@ -65,30 +62,25 @@
   gap: 40px;
 }
 
-
 .footer-column {
   padding: 0 35px;
   border-left: 1px solid #8295a9;
 }
-
 
 .footer-column:first-child {
   border-left: none;
   padding-left: 0;
 }
 
-
 .footer-column h2 {
   font-size: 27px;
   margin-bottom: 15px;
 }
 
-
 .footer-column h3 {
   font-size: 22px;
   margin-bottom: 15px;
 }
-
 
 .footer-column p {
   font-size: 16px;
@@ -98,15 +90,12 @@
 }
 
 
-/* =========================
-   FOOTER BOTTOM
-========================= */
+/*FOOTER BOTTOM*/
 
 .footer-bottom {
   max-width: 1500px;
   margin: 35px auto 0;
   padding-top: 20px;
-
   border-top: 1px solid #8295a9;
 
   text-align: center;
@@ -115,23 +104,18 @@
 }
 
 
-/* =========================
-   RESPONSIV DESIGN
-========================= */
+/*SURFPLATTA*/
 
-/* =========================
-   RESPONSIV DESIGN
-========================= */
-
-/* Surfplatta */
 @media (max-width: 900px) {
 
   .site-header {
     padding: 10px 3%;
+    justify-content: center;
   }
 
   .header-image {
     max-width: 400px;
+    flex-basis: 400px;
   }
 
   .footer-container {
@@ -144,8 +128,12 @@
 }
 
 
+/* MOBIL */
 
-/* Header – mobil */
+@media (max-width: 700px) {
+
+  /* Header */
+
   .site-header {
     width: 100%;
     padding: 10px;
@@ -161,8 +149,11 @@
     height: auto;
     flex: 0 1 230px;
     object-fit: contain;
-    margin: 0 auto;
+    margin: 0;
   }
+
+
+  /* Footer */
 
   .site-footer {
     margin-top: 70px;
@@ -207,4 +198,5 @@
     padding-top: 15px;
     font-size: 13px;
   }
+
 }
