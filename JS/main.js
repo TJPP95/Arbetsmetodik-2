@@ -122,7 +122,29 @@ function createFilters() {
 
   filters.append(createFilterDropdown("Tekniker", createTechnologyFilter(getAllTechnologies(state.ads))));
   filters.append(createFilterDropdown("Längd på LIA", createWeeksFilter(getAllWeeks(state.ads))));
+  filters.append(createClearButton());
   return filters;
+}
+
+function createClearButton() {
+  const button = document.createElement("button");
+  button.type = "button";
+  button.id = "clear-filters";
+  button.textContent = "Rensa filter";
+
+  button.addEventListener("click", function () {
+    state.selectedTechnologies = [];
+    state.selectedWeeks = "";
+
+    document.querySelectorAll("#technology-list input").forEach(function (input) {
+      input.checked = false;
+    });
+    document.getElementById("weeks-filter").value = "";
+
+    render();
+  });
+
+  return button;
 }
 
 function createCard(ad) {
