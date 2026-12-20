@@ -320,6 +320,22 @@ function createClearButton() {
   return button;
 }
 
+function saveOwnAds() {
+  const ownAds = state.ads.filter(function (ad) {
+    return ad.isOwn;
+  });
+  localStorage.setItem("ownAds", JSON.stringify(ownAds));
+}
+
+function loadOwnAds() {
+  try {
+    const saved = JSON.parse(localStorage.getItem("ownAds"));
+    return Array.isArray(saved) ? saved : [];
+  } catch (error) {
+    return [];
+  }
+}
+
 function createOwnPlaceForm() {
   const wrapper = document.createElement("details");
   wrapper.id = "own-place";
@@ -447,7 +463,7 @@ function createOwnPlaceForm() {
       title: title,
       company: company,
       city: city,
-      location: { lat: null, lng: null },
+      location: getLocationByCity(city),
       remote: false,
       technologies: technologies,
       description: description || "Egen tillagd LIA-plats.",
@@ -462,6 +478,7 @@ function createOwnPlaceForm() {
     };
 
     state.ads.unshift(newAd);
+    saveOwnAds();
     form.reset();
     message.textContent = "Din LIA-plats är tillagd.";
     render();
@@ -537,6 +554,7 @@ function createCard(ad) {
       state.ads = state.ads.filter(function (item) {
         return item.id !== ad.id;
       });
+      saveOwnAds();
       favorites = favorites.filter(function (id) {
         return id !== ad.id;
       });
@@ -623,6 +641,8 @@ function render() {
 async function start() {
   try {
     state.ads = await loadAds();
+
+    state.ads = loadOwnAds().concat(state.ads);
 
     loadFilterSettings();
 
