@@ -149,6 +149,37 @@ summary {
   outline: none;
   border-color: #5267d5;
 }
+/* Filter för maximalt pendlingsavstånd */
+#distance-filter {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+#filters {
+  align-items: flex-end;
+}
+
+#distance-filter label {
+  font-weight: bold;
+}
+
+#max-distance {
+  width: 100%;
+  max-width: 200px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: white;
+  font: inherit;
+  cursor: pointer;
+}
+
+#max-distance:focus {
+  outline: none;
+  border-color: #5267d5;
+}
 
 
 #clear-filters {
@@ -177,4 +208,23 @@ summary {
     width: auto;
     max-width: none;
   }
+}
+/* Styling för ikonen så att den ligger i rutan */
+.position-input-wrapper {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 0 10px;
+}
+
+.location-icon {
+  margin-right: 8px;
+}
+
+#position-input {
+  border: none;
+  outline: none;
+  flex: 1;
+  min-width: 0;
 }

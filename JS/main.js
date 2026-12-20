@@ -4,7 +4,22 @@ const state = {
   selectedTechnologies: [],
   selectedWeeks: "",
   position: "",
+  maxDistance: 10,
+  userLocation: null,
 };
+
+function distanceInKm(from, to) {
+  const earthRadiusKm = 6371;
+  const toRadians = degrees => degrees * Math.PI / 180;
+
+  const deltaLat = toRadians(to.lat - from.lat);
+  const deltaLng = toRadians(to.lng - from.lng);
+
+  const a = Math.sin(deltaLat / 2) ** 2
+    + Math.cos(toRadians(from.lat)) * Math.cos(toRadians(to.lat)) * Math.sin(deltaLng / 2) ** 2;
+
+  return 2 * earthRadiusKm * Math.asin(Math.sqrt(a));
+}
 
 async function loadAds() {
   try {
@@ -35,6 +50,7 @@ function getAllTechnologies(ads) {
       }
     });
   });
+
   return technologies.sort();
 }
 
@@ -56,6 +72,7 @@ function createTechnologyFilter(technologies) {
           return selected !== technology;
         });
       }
+
       render();
     });
 
@@ -73,6 +90,7 @@ function getAllWeeks(ads) {
       weeks.push(ad.weeks);
     }
   });
+
   return weeks.sort(function (a, b) {
     return a - b;
   });
@@ -117,18 +135,53 @@ function createFilterDropdown(title, content) {
   return dropdown;
 }
 
+function getLocationByCity(city) {
+  const matchingAd = state.ads.find(function (ad) {
+    return ad.city.toLowerCase() === city.toLowerCase() && ad.location;
+  });
+
+  return matchingAd ? matchingAd.location : null;
+}
+
+function saveFilterSettings() {
+  const settings = {
+    position: state.position,
+    maxDistance: state.maxDistance,
+  };
+    
+  localStorage.setItem("liaFilterSettings", JSON.stringify(settings));
+}
+
+function loadFilterSettings() {
+  const savedSettings = localStorage.getItem("liaFilterSettings");
+
+  if (savedSettings) {
+    const settings = JSON.parse(savedSettings);
+
+    state.position = settings.position || "";
+    state.maxDistance = Number(settings.maxDistance) || 10;
+    state.userLocation = getLocationByCity(state.position);
+  
+  }
+}
+
+
 function createPositionInput() {
   const container = document.createElement("div");
   container.id = "position-filter";
 
-  const label = document.createElement("label");
-  label.textContent = "Var bor du?";
-  label.htmlFor = "position-input";
+ const inputWrapper = document.createElement("div");
+inputWrapper.className = "position-input-wrapper";
 
+const icon = document.createElement("span");
+icon.className = "location-icon";
+icon.textContent = "📍";
+  
   const input = document.createElement("input");
   input.type = "text";
   input.id = "position-input";
-  input.placeholder = "Skriv eller välj din ort";
+  input.placeholder = "Skriv eller välj  ort";
+  input.value = state.position;
   input.setAttribute("list", "position-suggestions");
 
   const datalist = document.createElement("datalist");
@@ -170,6 +223,7 @@ function createPositionInput() {
     "Kista",
     "Landskrona",
   ];
+
   cities.forEach(function (city) {
     const option = document.createElement("option");
     option.value = city;
@@ -178,9 +232,50 @@ function createPositionInput() {
 
   input.addEventListener("input", function () {
     state.position = input.value.trim();
+    state.userLocation = getLocationByCity(state.position);
+
+    saveFilterSettings();
+    render();
+    });
+  
+  inputWrapper.append(icon, input);
+  container.append(inputWrapper, datalist);
+  return container;
+}
+
+function createDistanceFilter() {
+  const container = document.createElement("div");
+  container.id = "distance-filter";
+
+  const label = document.createElement("label");
+  label.textContent = "Max pendlingsavstånd:";
+  label.htmlFor = "max-distance";
+
+  const select = document.createElement("select");
+  select.id = "max-distance";
+
+  const distances = [10, 25, 50, 100];
+  
+  distances.forEach(function (distance) {
+    const option = document.createElement("option");
+    option.value = distance;
+    option.textContent = distance + " km";
+
+    if (distance === state.maxDistance) {
+      option.selected = true;
+    }
+
+    select.append(option);
   });
 
-  container.append(label, input, datalist);
+  select.addEventListener("change", function () {
+    state.maxDistance = Number(select.value);
+
+    saveFilterSettings();
+    render();
+  });
+
+  container.append(label, select);
   return container;
 }
 
@@ -188,12 +283,18 @@ function createFilters() {
   const filters = document.createElement("section");
   filters.id = "filters";
 
+  const resultsCount = document.createElement("p");
+  resultsCount.id = "results-count";
+
   filters.append(
+    createDistanceFilter(),
     createPositionInput(),
     createFilterDropdown("Tekniker", createTechnologyFilter(getAllTechnologies(state.ads))),
     createFilterDropdown("Längd på LIA", createWeeksFilter(getAllWeeks(state.ads))),
-    createClearButton()
+    createClearButton(),
+    resultsCount
   );
+
   return filters;
 }
 
@@ -210,6 +311,7 @@ function createClearButton() {
     document.querySelectorAll("#technology-list input").forEach(function (input) {
       input.checked = false;
     });
+
     document.getElementById("weeks-filter").value = "";
 
     render();
@@ -277,6 +379,24 @@ function matchesWeeks(ad) {
   return ad.weeks === Number(state.selectedWeeks);
 }
 
+function matchesDistance(ad) {
+  if (ad.remote === true) {
+    return true;
+  }
+
+  if (!state.userLocation) {
+    return true;
+  }
+
+  if (!ad.location) {
+    return false;
+  }
+
+  const distance = distanceInKm(state.userLocation, ad.location);
+
+  return distance <= state.maxDistance;
+}
+
 function render() {
   const container = document.getElementById("ads-container");
   const errorMessage = document.getElementById("error-message");
@@ -293,7 +413,16 @@ function render() {
       return deadline >= today;
   });
 
-  const filteredAds = activeAds.filter(matchesTechnologies).filter(matchesWeeks);
+  const filteredAds = activeAds
+    .filter(matchesTechnologies)
+    .filter(matchesWeeks)
+    .filter(matchesDistance);
+  
+  const resultsCount = document.getElementById("results-count");
+
+  if (resultsCount) {
+    resultsCount.textContent = filteredAds.length + " matchande annonser";
+  }
 
   filteredAds.forEach(function (ad) {
     container.appendChild(createCard(ad));
@@ -305,6 +434,8 @@ function render() {
 async function start() {
   try {
     state.ads = await loadAds();
+
+    loadFilterSettings();
 
     renderFavorites();
 
