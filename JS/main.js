@@ -347,8 +347,30 @@ function createOwnPlaceForm() {
     form.reset();
     message.textContent = "Din LIA-plats är tillagd.";
     render();
+    state.ads.unshift(newAd);
+    form.reset();
+    message.textContent = "Din LIA-plats är tillagd.";
+    render();
+    wrapper.open = false;
   });
 
+  document.addEventListener("click", function (event) {
+    if (wrapper.open && !wrapper.contains(event.target)) {
+      wrapper.open = false;
+    }
+  });
+
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") {
+      wrapper.open = false;
+    }
+  });
+
+  wrapper.addEventListener("toggle", function () {
+    if (!wrapper.open) {
+      message.textContent = "";
+    }
+  });
   wrapper.append(summary, form);
   return wrapper;
 }
