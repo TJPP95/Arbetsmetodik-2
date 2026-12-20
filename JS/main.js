@@ -307,13 +307,18 @@ function createClearButton() {
   button.addEventListener("click", function () {
     state.selectedTechnologies = [];
     state.selectedWeeks = "";
+    state.position = "";
+    state.maxDistance = 10;
+    state.userLocation = null;
 
     document.querySelectorAll("#technology-list input").forEach(function (input) {
       input.checked = false;
     });
 
     document.getElementById("weeks-filter").value = "";
-
+    document.getElementById("position-input").value = "";
+    document.getElementById("max-distance").value = "10";
+    saveFilterSettings();
     render();
   });
 
