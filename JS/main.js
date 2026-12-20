@@ -234,6 +234,10 @@ function createOwnPlaceForm() {
     { id: "own-city", label: "Ort", type: "text" },
     { id: "own-deadline", label: "Sista ansökningsdag", type: "date" },
     { id: "own-technologies", label: "Tekniker (separera med komma)", type: "text" },
+    { id: "own-description", label: "Beskrivning", type: "text" },
+    { id: "own-start", label: "Startdatum", type: "date" },
+    { id: "own-contact-name", label: "Kontaktperson", type: "text" },
+    { id: "own-contact-email", label: "Kontakt e-post", type: "email" },
   ];
 
   fields.forEach(function (field) {
@@ -279,6 +283,69 @@ function createOwnPlaceForm() {
 
   form.addEventListener("submit", function (event) {
     event.preventDefault();
+
+    const title = document.getElementById("own-title").value.trim();
+    const company = document.getElementById("own-company").value.trim();
+    const city = document.getElementById("own-city").value.trim();
+    const deadline = document.getElementById("own-deadline").value;
+    const weeks = Number(document.getElementById("own-weeks").value);
+    const description = document.getElementById("own-description").value.trim();
+    const startDate = document.getElementById("own-start").value;
+    const contactName = document.getElementById("own-contact-name").value.trim();
+    const contactEmail = document.getElementById("own-contact-email").value.trim();
+    const knownTechnologies = {};
+    state.ads.forEach(function (ad) {
+      ad.technologies.forEach(function (technology) {
+        knownTechnologies[technology.toLowerCase()] = technology;
+      });
+    });
+
+    const technologies = document
+      .getElementById("own-technologies")
+      .value.split(",")
+      .map(function (technology) {
+        const clean = technology.trim();
+        return knownTechnologies[clean.toLowerCase()] || clean;
+      })
+      .filter(function (technology) {
+        return technology !== "";
+      });
+
+    if (title === "" || company === "" || city === "" || deadline === "") {
+      message.textContent = "Fyll i titel, företag, ort och sista ansökningsdag.";
+      return;
+    }
+
+    const today = new Date().toISOString().slice(0, 10);
+
+    if (deadline < today) {
+      message.textContent = "Sista ansökningsdag kan inte vara i det förflutna.";
+      return;
+    }
+
+    const newAd = {
+      id: Date.now(),
+      title: title,
+      company: company,
+      city: city,
+      location: { lat: null, lng: null },
+      remote: false,
+      technologies: technologies,
+      description: description || "Egen tillagd LIA-plats.",
+      weeks: weeks,
+      startDate: startDate || "Ej angivet",
+      applicationDeadline: deadline,
+      postedDate: today,
+      contact: {
+        name: contactName || "Egen annons",
+        email: contactEmail || "ej angiven",
+      },
+    };
+
+    state.ads.unshift(newAd);
+    form.reset();
+    message.textContent = "Din LIA-plats är tillagd.";
+    render();
   });
 
   wrapper.append(summary, form);
