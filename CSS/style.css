@@ -30,8 +30,8 @@ h1 {
   /* listan blir inte bredare än så */
   margin: 0 auto;
   /* centrerar listan på sidan */
-  align-items: start;
-  /* varje kort behåller sin egen höjd när ett fälls ut */
+  align-items: stretch;
+  /* varje kort anpassar sin egen höjd när ett fälls ut */
 }
 
 /* ===== Ett annonskort ===== */
