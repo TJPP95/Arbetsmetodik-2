@@ -218,6 +218,73 @@ function createClearButton() {
   return button;
 }
 
+function createOwnPlaceForm() {
+  const wrapper = document.createElement("details");
+  wrapper.id = "own-place";
+
+  const summary = document.createElement("summary");
+  summary.textContent = "Lägg till egen LIA-plats";
+
+  const form = document.createElement("form");
+  form.id = "own-place-form";
+
+  const fields = [
+    { id: "own-title", label: "Titel", type: "text" },
+    { id: "own-company", label: "Företag", type: "text" },
+    { id: "own-city", label: "Ort", type: "text" },
+    { id: "own-deadline", label: "Sista ansökningsdag", type: "date" },
+    { id: "own-technologies", label: "Tekniker (separera med komma)", type: "text" },
+  ];
+
+  fields.forEach(function (field) {
+    const label = document.createElement("label");
+    label.htmlFor = field.id;
+    label.textContent = field.label;
+
+    const input = document.createElement("input");
+    input.id = field.id;
+    input.type = field.type;
+
+    const group = document.createElement("div");
+    group.className = "own-place-field";
+    group.append(label, input);
+    form.append(group); 
+  });
+
+  const weeksLabel = document.createElement("label");
+  weeksLabel.htmlFor = "own-weeks";
+  weeksLabel.textContent = "Längd på LIA";
+
+  const weeksSelect = document.createElement("select");
+  weeksSelect.id = "own-weeks";
+  [8, 10, 12].forEach(function (week) {
+    const option = document.createElement("option");
+    option.value = week;
+    option.textContent = week + " veckor";
+    weeksSelect.append(option);
+  });
+
+  const submit = document.createElement("button");
+  submit.type = "submit";
+  submit.textContent = "Lägg till";
+
+  const message = document.createElement("p");
+  message.id = "own-place-message";
+
+  const weeksGroup = document.createElement("div");
+  weeksGroup.className = "own-place-field";
+  weeksGroup.append(weeksLabel, weeksSelect);
+
+  form.append(weeksGroup, submit, message);
+
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+  });
+
+  wrapper.append(summary, form);
+  return wrapper;
+}
+
 function createCard(ad) {
   const adElement = document.createElement("article");
 
@@ -308,7 +375,7 @@ async function start() {
 
     renderFavorites();
 
-    document.getElementById("ads-container").before(createFilters());
+    document.getElementById("ads-container").before(createFilters(), createOwnPlaceForm());
 
   } catch (error) {
     state.error = "Kunde inte visa annonserna just nu.";
