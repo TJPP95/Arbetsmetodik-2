@@ -325,6 +325,7 @@ function createOwnPlaceForm() {
 
     const newAd = {
       id: Date.now(),
+      isOwn: true,
       title: title,
       company: company,
       city: city,
@@ -390,6 +391,21 @@ function createCard(ad) {
   details.append(summary, description, weeks, startDate, contact); 
 
   adElement.append(title, company, city, deadline, technologies, details);
+  if (ad.isOwn) {
+    const removeButton = document.createElement("button");
+    removeButton.type = "button";
+    removeButton.className = "remove-own-ad";
+    removeButton.textContent = "Ta bort";
+
+    removeButton.addEventListener("click", function () {
+      state.ads = state.ads.filter(function (item) {
+        return item.id !== ad.id;
+      });
+      render();
+    });
+
+    adElement.append(removeButton);
+  }
   return adElement;
 }
 
