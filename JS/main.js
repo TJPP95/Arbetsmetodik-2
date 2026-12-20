@@ -229,10 +229,10 @@ function createOwnPlaceForm() {
   form.id = "own-place-form";
 
   const fields = [
-    { id: "own-title", label: "Titel", type: "text" },
-    { id: "own-company", label: "Företag", type: "text" },
-    { id: "own-city", label: "Ort", type: "text" },
-    { id: "own-deadline", label: "Sista ansökningsdag", type: "date" },
+    { id: "own-title", label: "Titel", type: "text", required: true },
+    { id: "own-company", label: "Företag", type: "text", required: true },
+    { id: "own-city", label: "Ort", type: "text", required: true },
+    { id: "own-deadline", label: "Sista ansökningsdag", type: "date", required: true },
     { id: "own-technologies", label: "Tekniker (separera med komma)", type: "text" },
     { id: "own-description", label: "Beskrivning", type: "text" },
     { id: "own-start", label: "Startdatum", type: "date" },
@@ -240,19 +240,35 @@ function createOwnPlaceForm() {
     { id: "own-contact-email", label: "Kontakt e-post", type: "email" },
   ];
 
+  const hint = document.createElement("p");
+  hint.id = "own-place-hint";
+  hint.textContent = "* Obligatoriskt fält";
+  form.append(hint);
+
   fields.forEach(function (field) {
     const label = document.createElement("label");
     label.htmlFor = field.id;
     label.textContent = field.label;
 
+    if (field.required) {
+      const star = document.createElement("span");
+      star.className = "required-star";
+      star.textContent = " *";
+      label.append(star);
+    }
+
     const input = document.createElement("input");
     input.id = field.id;
     input.type = field.type;
 
+    if (field.required) {
+      input.setAttribute("aria-required", "true");
+    }
+
     const group = document.createElement("div");
     group.className = "own-place-field";
     group.append(label, input);
-    form.append(group); 
+    form.append(group);
   });
 
   const weeksLabel = document.createElement("label");
@@ -312,7 +328,7 @@ function createOwnPlaceForm() {
       });
 
     if (title === "" || company === "" || city === "" || deadline === "") {
-      message.textContent = "Fyll i titel, företag, ort och sista ansökningsdag.";
+      message.textContent = "Fyll i alla fält som är markerade med *.";
       return;
     }
 
