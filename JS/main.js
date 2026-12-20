@@ -148,7 +148,7 @@ function saveFilterSettings() {
     position: state.position,
     maxDistance: state.maxDistance,
   };
-    
+
   localStorage.setItem("liaFilterSettings", JSON.stringify(settings));
 }
 
@@ -161,7 +161,7 @@ function loadFilterSettings() {
     state.position = settings.position || "";
     state.maxDistance = Number(settings.maxDistance) || 10;
     state.userLocation = getLocationByCity(state.position);
-  
+
   }
 }
 
@@ -170,13 +170,13 @@ function createPositionInput() {
   const container = document.createElement("div");
   container.id = "position-filter";
 
- const inputWrapper = document.createElement("div");
-inputWrapper.className = "position-input-wrapper";
+  const inputWrapper = document.createElement("div");
+  inputWrapper.className = "position-input-wrapper";
 
-const icon = document.createElement("span");
-icon.className = "location-icon";
-icon.textContent = "📍";
-  
+  const icon = document.createElement("span");
+  icon.className = "location-icon";
+  icon.textContent = "📍";
+
   const input = document.createElement("input");
   input.type = "text";
   input.id = "position-input";
@@ -236,8 +236,8 @@ icon.textContent = "📍";
 
     saveFilterSettings();
     render();
-    });
-  
+  });
+
   inputWrapper.append(icon, input);
   container.append(inputWrapper, datalist);
   return container;
@@ -255,7 +255,7 @@ function createDistanceFilter() {
   select.id = "max-distance";
 
   const distances = [10, 25, 50, 100];
-  
+
   distances.forEach(function (distance) {
     const option = document.createElement("option");
     option.value = distance;
@@ -320,6 +320,192 @@ function createClearButton() {
   return button;
 }
 
+function saveOwnAds() {
+  const ownAds = state.ads.filter(function (ad) {
+    return ad.isOwn;
+  });
+  localStorage.setItem("ownAds", JSON.stringify(ownAds));
+}
+
+function loadOwnAds() {
+  try {
+    const saved = JSON.parse(localStorage.getItem("ownAds"));
+    return Array.isArray(saved) ? saved : [];
+  } catch (error) {
+    return [];
+  }
+}
+
+function createOwnPlaceForm() {
+  const wrapper = document.createElement("details");
+  wrapper.id = "own-place";
+
+  const summary = document.createElement("summary");
+  summary.textContent = "Lägg till egen LIA-plats";
+
+  const form = document.createElement("form");
+  form.id = "own-place-form";
+
+  const fields = [
+    { id: "own-title", label: "Titel", type: "text", required: true },
+    { id: "own-company", label: "Företag", type: "text", required: true },
+    { id: "own-city", label: "Ort", type: "text", required: true },
+    { id: "own-deadline", label: "Sista ansökningsdag", type: "date", required: true },
+    { id: "own-technologies", label: "Tekniker (separera med komma)", type: "text" },
+    { id: "own-description", label: "Beskrivning", type: "text" },
+    { id: "own-start", label: "Startdatum", type: "date" },
+    { id: "own-contact-name", label: "Kontaktperson", type: "text" },
+    { id: "own-contact-email", label: "Kontakt e-post", type: "email" },
+  ];
+
+  const hint = document.createElement("p");
+  hint.id = "own-place-hint";
+  hint.textContent = "* Obligatoriskt fält";
+  form.append(hint);
+
+  fields.forEach(function (field) {
+    const label = document.createElement("label");
+    label.htmlFor = field.id;
+    label.textContent = field.label;
+
+    if (field.required) {
+      const star = document.createElement("span");
+      star.className = "required-star";
+      star.textContent = " *";
+      label.append(star);
+    }
+
+    const input = document.createElement("input");
+    input.id = field.id;
+    input.type = field.type;
+
+    if (field.required) {
+      input.setAttribute("aria-required", "true");
+    }
+
+    const group = document.createElement("div");
+    group.className = "own-place-field";
+    group.append(label, input);
+    form.append(group);
+  });
+
+  const weeksLabel = document.createElement("label");
+  weeksLabel.htmlFor = "own-weeks";
+  weeksLabel.textContent = "Längd på LIA";
+
+  const weeksSelect = document.createElement("select");
+  weeksSelect.id = "own-weeks";
+  [8, 10, 12].forEach(function (week) {
+    const option = document.createElement("option");
+    option.value = week;
+    option.textContent = week + " veckor";
+    weeksSelect.append(option);
+  });
+
+  const submit = document.createElement("button");
+  submit.type = "submit";
+  submit.textContent = "Lägg till";
+
+  const message = document.createElement("p");
+  message.id = "own-place-message";
+
+  const weeksGroup = document.createElement("div");
+  weeksGroup.className = "own-place-field";
+  weeksGroup.append(weeksLabel, weeksSelect);
+
+  form.append(weeksGroup, submit, message);
+
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    const title = document.getElementById("own-title").value.trim();
+    const company = document.getElementById("own-company").value.trim();
+    const city = document.getElementById("own-city").value.trim();
+    const deadline = document.getElementById("own-deadline").value;
+    const weeks = Number(document.getElementById("own-weeks").value);
+    const description = document.getElementById("own-description").value.trim();
+    const startDate = document.getElementById("own-start").value;
+    const contactName = document.getElementById("own-contact-name").value.trim();
+    const contactEmail = document.getElementById("own-contact-email").value.trim();
+    const knownTechnologies = {};
+    state.ads.forEach(function (ad) {
+      ad.technologies.forEach(function (technology) {
+        knownTechnologies[technology.toLowerCase()] = technology;
+      });
+    });
+
+    const technologies = document
+      .getElementById("own-technologies")
+      .value.split(",")
+      .map(function (technology) {
+        const clean = technology.trim();
+        return knownTechnologies[clean.toLowerCase()] || clean;
+      })
+      .filter(function (technology) {
+        return technology !== "";
+      });
+
+    if (title === "" || company === "" || city === "" || deadline === "") {
+      message.textContent = "Fyll i alla fält som är markerade med *.";
+      return;
+    }
+
+    const today = new Date().toISOString().slice(0, 10);
+
+    if (deadline < today) {
+      message.textContent = "Sista ansökningsdag kan inte vara i det förflutna.";
+      return;
+    }
+
+    const newAd = {
+      id: Date.now(),
+      isOwn: true,
+      title: title,
+      company: company,
+      city: city,
+      location: getLocationByCity(city),
+      remote: false,
+      technologies: technologies,
+      description: description || "Egen tillagd LIA-plats.",
+      weeks: weeks,
+      startDate: startDate || "Ej angivet",
+      applicationDeadline: deadline,
+      postedDate: today,
+      contact: {
+        name: contactName || "Egen annons",
+        email: contactEmail || "ej angiven",
+      },
+    };
+
+    state.ads.unshift(newAd);
+    saveOwnAds();
+    form.reset();
+    message.textContent = "Din LIA-plats är tillagd.";
+    render();
+    wrapper.open = false;
+  });
+
+  document.addEventListener("click", function (event) {
+    if (wrapper.open && !wrapper.contains(event.target)) {
+      wrapper.open = false;
+    }
+  });
+
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") {
+      wrapper.open = false;
+    }
+  });
+
+  wrapper.addEventListener("toggle", function () {
+    if (!wrapper.open) {
+      message.textContent = "";
+    }
+  });
+  wrapper.append(summary, form);
+  return wrapper;
+}
+
 function createCard(ad) {
   const adElement = document.createElement("article");
 
@@ -336,7 +522,7 @@ function createCard(ad) {
   deadline.textContent = "Sista ansökningsdag är: " + ad.applicationDeadline;
 
   const technologies = document.createElement("p");
-  technologies.textContent = "Tekniker: " + ad.technologies.join(", "); 
+  technologies.textContent = "Tekniker: " + ad.technologies.join(", ");
 
   const details = document.createElement("details");
 
@@ -355,9 +541,30 @@ function createCard(ad) {
   const contact = document.createElement("p");
   contact.textContent = "Kontakt: " + ad.contact.name + ", " + ad.contact.email;
 
-  details.append(summary, description, weeks, startDate, contact); 
+  details.append(summary, description, weeks, startDate, contact);
 
   adElement.append(title, company, city, deadline, technologies, details);
+  if (ad.isOwn) {
+    const removeButton = document.createElement("button");
+    removeButton.type = "button";
+    removeButton.className = "remove-own-ad";
+    removeButton.textContent = "Ta bort";
+
+    removeButton.addEventListener("click", function () {
+      state.ads = state.ads.filter(function (item) {
+        return item.id !== ad.id;
+      });
+      saveOwnAds();
+      favorites = favorites.filter(function (id) {
+        return id !== ad.id;
+      });
+      saveFavorites();
+      render();
+      renderFavorites();
+    });
+
+    adElement.append(removeButton);
+  }
   return adElement;
 }
 
@@ -406,18 +613,18 @@ function render() {
 
   const today = new Date();
   today.setHours(0, 0, 0, 0);
-    const activeAds = state.ads.filter(function (ad){
-      const deadline = new Date(ad.applicationDeadline)
-      deadline.setHours(0, 0, 0, 0); 
-      
-      return deadline >= today;
+  const activeAds = state.ads.filter(function (ad) {
+    const deadline = new Date(ad.applicationDeadline);
+    deadline.setHours(0, 0, 0, 0);
+
+    return deadline >= today;
   });
 
   const filteredAds = activeAds
     .filter(matchesTechnologies)
     .filter(matchesWeeks)
     .filter(matchesDistance);
-  
+
   const resultsCount = document.getElementById("results-count");
 
   if (resultsCount) {
@@ -435,11 +642,13 @@ async function start() {
   try {
     state.ads = await loadAds();
 
+    state.ads = loadOwnAds().concat(state.ads);
+
     loadFilterSettings();
 
     renderFavorites();
 
-    document.getElementById("ads-container").before(createFilters());
+    document.getElementById("ads-container").before(createFilters(), createOwnPlaceForm());
 
   } catch (error) {
     state.error = "Kunde inte visa annonserna just nu.";
