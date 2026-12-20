@@ -120,19 +120,27 @@ function createWeeksFilter(weeks) {
   return select;
 }
 
-function createFilterDropdown(title, content) {
+function createFilterDropdown(title, content, placeholder) {
+  const group = document.createElement("div");
+  group.className = "filter-group";
+
+  const label = document.createElement("span");
+  label.className = "filter-label";
+  label.textContent = title;
+
   const dropdown = document.createElement("details");
   dropdown.className = "filter-dropdown";
 
   const summary = document.createElement("summary");
-  summary.textContent = title;
+  summary.textContent = placeholder;
 
   const body = document.createElement("div");
   body.className = "filter-body";
   body.append(content);
 
   dropdown.append(summary, body);
-  return dropdown;
+  group.append(label, dropdown);
+  return group;
 }
 
 function getLocationByCity(city) {
@@ -286,14 +294,19 @@ function createFilters() {
   const resultsCount = document.createElement("p");
   resultsCount.id = "results-count";
 
-  filters.append(
-    createDistanceFilter(),
-    createPositionInput(),
-    createFilterDropdown("Tekniker", createTechnologyFilter(getAllTechnologies(state.ads))),
-    createFilterDropdown("Längd på LIA", createWeeksFilter(getAllWeeks(state.ads))),
-    createClearButton(),
-    resultsCount
+  const topRow = document.createElement("div");
+  topRow.className = "filter-row";
+  topRow.append(createDistanceFilter(), createPositionInput(), createClearButton());
+
+  const bottomRow = document.createElement("div");
+  bottomRow.className = "filter-row";
+  bottomRow.append(
+    createFilterDropdown("Tekniker", createTechnologyFilter(getAllTechnologies(state.ads)), "Välj tekniker"),
+    createFilterDropdown("Längd på LIA", createWeeksFilter(getAllWeeks(state.ads)), "Välj längd"),
+    createOwnPlaceForm()
   );
+
+  filters.append(topRow, bottomRow, resultsCount);  
 
   return filters;
 }
@@ -653,7 +666,7 @@ async function start() {
 
     renderFavorites();
 
-    document.getElementById("ads-container").before(createFilters(), createOwnPlaceForm());
+    document.getElementById("ads-container").before(createFilters());
 
   } catch (error) {
     state.error = "Kunde inte visa annonserna just nu.";
