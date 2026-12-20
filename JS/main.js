@@ -148,7 +148,7 @@ function saveFilterSettings() {
     position: state.position,
     maxDistance: state.maxDistance,
   };
-    
+
   localStorage.setItem("liaFilterSettings", JSON.stringify(settings));
 }
 
@@ -161,7 +161,7 @@ function loadFilterSettings() {
     state.position = settings.position || "";
     state.maxDistance = Number(settings.maxDistance) || 10;
     state.userLocation = getLocationByCity(state.position);
-  
+
   }
 }
 
@@ -170,13 +170,13 @@ function createPositionInput() {
   const container = document.createElement("div");
   container.id = "position-filter";
 
- const inputWrapper = document.createElement("div");
-inputWrapper.className = "position-input-wrapper";
+  const inputWrapper = document.createElement("div");
+  inputWrapper.className = "position-input-wrapper";
 
-const icon = document.createElement("span");
-icon.className = "location-icon";
-icon.textContent = "📍";
-  
+  const icon = document.createElement("span");
+  icon.className = "location-icon";
+  icon.textContent = "📍";
+
   const input = document.createElement("input");
   input.type = "text";
   input.id = "position-input";
@@ -236,8 +236,8 @@ icon.textContent = "📍";
 
     saveFilterSettings();
     render();
-    });
-  
+  });
+
   inputWrapper.append(icon, input);
   container.append(inputWrapper, datalist);
   return container;
@@ -255,7 +255,7 @@ function createDistanceFilter() {
   select.id = "max-distance";
 
   const distances = [10, 25, 50, 100];
-  
+
   distances.forEach(function (distance) {
     const option = document.createElement("option");
     option.value = distance;
@@ -465,10 +465,6 @@ function createOwnPlaceForm() {
     form.reset();
     message.textContent = "Din LIA-plats är tillagd.";
     render();
-    state.ads.unshift(newAd);
-    form.reset();
-    message.textContent = "Din LIA-plats är tillagd.";
-    render();
     wrapper.open = false;
   });
 
@@ -509,7 +505,7 @@ function createCard(ad) {
   deadline.textContent = "Sista ansökningsdag är: " + ad.applicationDeadline;
 
   const technologies = document.createElement("p");
-  technologies.textContent = "Tekniker: " + ad.technologies.join(", "); 
+  technologies.textContent = "Tekniker: " + ad.technologies.join(", ");
 
   const details = document.createElement("details");
 
@@ -528,7 +524,7 @@ function createCard(ad) {
   const contact = document.createElement("p");
   contact.textContent = "Kontakt: " + ad.contact.name + ", " + ad.contact.email;
 
-  details.append(summary, description, weeks, startDate, contact); 
+  details.append(summary, description, weeks, startDate, contact);
 
   adElement.append(title, company, city, deadline, technologies, details);
   if (ad.isOwn) {
@@ -541,7 +537,12 @@ function createCard(ad) {
       state.ads = state.ads.filter(function (item) {
         return item.id !== ad.id;
       });
+      favorites = favorites.filter(function (id) {
+        return id !== ad.id;
+      });
+      saveFavorites();
       render();
+      renderFavorites();
     });
 
     adElement.append(removeButton);
@@ -594,18 +595,18 @@ function render() {
 
   const today = new Date();
   today.setHours(0, 0, 0, 0);
-    const activeAds = state.ads.filter(function (ad){
-      const deadline = new Date(ad.applicationDeadline)
-      deadline.setHours(0, 0, 0, 0); 
-      
-      return deadline >= today;
+  const activeAds = state.ads.filter(function (ad) {
+    const deadline = new Date(ad.applicationDeadline);
+    deadline.setHours(0, 0, 0, 0);
+
+    return deadline >= today;
   });
 
   const filteredAds = activeAds
     .filter(matchesTechnologies)
     .filter(matchesWeeks)
     .filter(matchesDistance);
-  
+
   const resultsCount = document.getElementById("results-count");
 
   if (resultsCount) {
