@@ -1,0 +1,64 @@
+/*Paginering */
+
+#pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 30px 0;
+}
+
+
+/* Knappar */
+
+#pagination button {
+  padding: 10px 15px;
+  border: 1px solid #092746;
+  border-radius: 8px;
+  background: white;
+  color: #092746;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+
+/* Hover */
+
+#pagination button:hover:not(:disabled) {
+  background: #e5f3fa;
+}
+
+
+/* Aktiv sida */
+
+#pagination button.active-page {
+  background: #092746;
+  color: white;
+  font-weight: bold;
+}
+
+
+/* Inaktiva knappar */
+
+#pagination button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+
+/* Mobilanpassning */
+
+@media (max-width: 600px) {
+
+  #pagination {
+    gap: 5px;
+  }
+
+  #pagination button {
+    padding: 8px 11px;
+    font-size: 13px;
+  }
+
+}
