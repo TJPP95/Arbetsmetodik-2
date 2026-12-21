@@ -1,0 +1,27 @@
+/* Markering för annonser som snart stänger */
+
+.deadline-message {
+  display: inline-block;
+  padding: 8px 12px;
+  margin-top: 8px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+/* 0–3 dagar kvar */
+
+.deadline-message.urgent {
+  background: #ffe0e0;
+  color: #b00020;
+  border: 1px solid #e63946;
+}
+
+/* 4–7 dagar kvar */
+
+.deadline-message.warning {
+  background: #fff0d6;
+  color: #925400;
+  border: 1px solid #e5a000;
+}
+

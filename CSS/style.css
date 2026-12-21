@@ -31,7 +31,7 @@ h1 {
   margin: 0 auto;
   /* centrerar listan på sidan */
   align-items: stretch;
-  /* varje kort behåller sin egen höjd när ett fälls ut */
+  /* varje kort anpassar sin egen höjd när ett fälls ut */
 }
 
 /* ===== Ett annonskort ===== */
