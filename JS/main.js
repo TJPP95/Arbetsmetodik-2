@@ -88,7 +88,8 @@ function createTechnologyFilter(technologies) {
   const list = document.createElement("div");
   list.id = "technology-list";
 
-  technologies.forEach(function (technology) {
+  technologies.forEach(function (item) {
+    const technology = item.name;
     const label = document.createElement("label");
     const checkbox = document.createElement("input");
     checkbox.type = "checkbox";
@@ -107,7 +108,7 @@ function createTechnologyFilter(technologies) {
       render();
     });
 
-    label.append(checkbox, technology);
+    label.append(checkbox, technology + " (" + item.count + ")");
     list.append(label);
   });
 
@@ -341,7 +342,7 @@ function createFilters() {
   const bottomRow = document.createElement("div");
   bottomRow.className = "filter-row";
   bottomRow.append(
-    createFilterDropdown("Tekniker", createTechnologyFilter(getAllTechnologies(state.ads)), "Välj tekniker"),
+    createFilterDropdown("Tekniker", createTechnologyFilter(getTechnologyCounts()), "Välj tekniker"),
     createFilterDropdown("Längd på LIA", createWeeksFilter(getAllWeeks(state.ads)), "Välj längd"),
     createOwnPlaceForm()
   );
