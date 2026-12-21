@@ -41,6 +41,36 @@ async function loadAds() {
   }
 }
 
+function getActiveAds() {
+  const today = new Date();
+  today.setHours(0, 0, 0, 0);
+
+  return state.ads.filter(function (ad) {
+    const deadline = new Date(ad.applicationDeadline);
+    deadline.setHours(0, 0, 0, 0);
+
+    return deadline >= today;
+  });
+}
+
+function getTechnologyCounts() {
+  const counts = {};
+
+  getActiveAds().forEach(function (ad) {
+    ad.technologies.forEach(function (technology) {
+      counts[technology] = (counts[technology] || 0) + 1;
+    });
+  });
+
+  return Object.keys(counts)
+    .map(function (name) {
+      return { name: name, count: counts[name] };
+    })
+    .sort(function (a, b) {
+      return b.count - a.count || a.name.localeCompare(b.name);
+    });
+}
+
 function getAllTechnologies(ads) {
   const technologies = [];
   ads.forEach(function (ad) {
@@ -661,14 +691,7 @@ function render() {
   container.innerHTML = "";
   errorMessage.textContent = state.error || "";
 
-  const today = new Date();
-  today.setHours(0, 0, 0, 0);
-  const activeAds = state.ads.filter(function (ad) {
-    const deadline = new Date(ad.applicationDeadline);
-    deadline.setHours(0, 0, 0, 0);
-
-    return deadline >= today;
-  });
+  const activeAds = getActiveAds();
 
   const filteredAds = activeAds
     .filter(matchesTechnologies)
