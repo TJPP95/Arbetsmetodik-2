@@ -67,14 +67,17 @@ function addFavoriteButtons() {
 
   if (!container) return;
 
-  const ads = getVisibleAds();
   const cards = container.querySelectorAll("article");
 
-  cards.forEach(function (card, index) {
+  cards.forEach(function (card) {
 
     if (card.querySelector(".favorite-button")) return;
 
-    const ad = ads[index];
+    const adId = card.dataset.adId;
+
+    const ad = state.ads.find(function (item) {
+      return String(item.id) === String(adId);
+    });
 
     if (!ad) return;
 
@@ -101,16 +104,19 @@ function updateFavoriteButtons() {
 
   if (!container) return;
 
-  const ads = getVisibleAds();
   const cards = container.querySelectorAll("article");
 
-  cards.forEach(function (card, index) {
+  cards.forEach(function (card) {
 
     const button = card.querySelector(".favorite-button");
 
     if (!button) return;
 
-    const ad = ads[index];
+    const adId = card.dataset.adId;
+
+    const ad = state.ads.find(function (item) {
+      return String(item.id) === String(adId);
+    });
 
     if (!ad) return;
 

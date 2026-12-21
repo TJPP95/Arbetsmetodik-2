@@ -526,7 +526,8 @@ function createOwnPlaceForm() {
 
 function createCard(ad) {
   const adElement = document.createElement("article");
-
+  adElement.dataset.adId = ad.id;
+  
   const title = document.createElement("h2");
   title.textContent = ad.title;
 
