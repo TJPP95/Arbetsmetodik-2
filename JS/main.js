@@ -63,6 +63,7 @@ function createTechnologyFilter(technologies) {
     const checkbox = document.createElement("input");
     checkbox.type = "checkbox";
     checkbox.value = technology;
+    checkbox.checked = state.selectedTechnologies.includes(technology);
 
     checkbox.addEventListener("change", function () {
       if (checkbox.checked) {
@@ -72,7 +73,7 @@ function createTechnologyFilter(technologies) {
           return selected !== technology;
         });
       }
-
+      saveFilterSettings();
       render();
     });
 
@@ -111,13 +112,14 @@ function createWeeksFilter(weeks) {
     option.textContent = week + " veckor";
     select.append(option);
   });
+  select.value = state.selectedWeeks;
 
-  select.addEventListener("change", function () {
-    state.selectedWeeks = select.value;
-    render();
+select.addEventListener("change", function () {
+  state.selectedWeeks = select.value;
+  saveFilterSettings();
+  render();
   });
-
-  return select;
+return select;
 }
 
 function createFilterDropdown(title, content, placeholder) {
@@ -155,23 +157,31 @@ function saveFilterSettings() {
   const settings = {
     position: state.position,
     maxDistance: state.maxDistance,
+    selectedTechnologies: state.selectedTechnologies,
+    selectedWeeks: state.selectedWeeks
   };
 
   localStorage.setItem("liaFilterSettings", JSON.stringify(settings));
 }
 
 function loadFilterSettings() {
-  const savedSettings = localStorage.getItem("liaFilterSettings");
-
-  if (savedSettings) {
-    const settings = JSON.parse(savedSettings);
-
-    state.position = settings.position || "";
-    state.maxDistance = Number(settings.maxDistance) || 10;
-    state.userLocation = getLocationByCity(state.position);
-
+  try {
+    const savedSettings = localStorage.getItem("liaFilterSettings");
+    if (savedSettings) {
+      const settings = JSON.parse(savedSettings);
+      state.position = settings.position || "";
+      state.maxDistance = Number(settings.maxDistance) || 10;
+      state.selectedTechnologies = Array.isArray(settings.selectedTechnologies)
+        ? settings.selectedTechnologies
+        : [];
+      state.selectedWeeks = settings.selectedWeeks || "";
+      state.userLocation = getLocationByCity(state.position);
+    }
+  } catch (error) {
+    console.error("Kunde inte läsa sparade filter:", error);
   }
 }
+
 
 
 function createPositionInput() {
@@ -311,28 +321,50 @@ function createFilters() {
   return filters;
 }
 
+// Tar bort sparade filter från localStorage
+function removeFilterSettings() {
+  localStorage.removeItem("liaFilterSettings");
+}
+
+
+// Nollställer alla filter
+function resetFilters() {
+
+  // Återställer standardinställningarna
+  state.selectedTechnologies = [];
+  state.selectedWeeks = "";
+  state.position = "";
+  state.maxDistance = 10;
+  state.userLocation = null;
+
+  // Avmarkerar alla valda tekniker
+  document.querySelectorAll("#technology-list input").forEach(function (input) {
+    input.checked = false;
+  });
+
+  // Återställer värdena i användargränssnittet
+  document.getElementById("weeks-filter").value = "";
+  document.getElementById("position-input").value = "";
+  document.getElementById("max-distance").value = "10";
+
+  // Tar bort sparade filter
+  removeFilterSettings();
+
+  // Uppdaterar annonslistan
+  render();
+}
+
+// Skapar knappen för att rensa filter
 function createClearButton() {
+
   const button = document.createElement("button");
+
   button.type = "button";
   button.id = "clear-filters";
   button.textContent = "Rensa filter";
 
   button.addEventListener("click", function () {
-    state.selectedTechnologies = [];
-    state.selectedWeeks = "";
-    state.position = "";
-    state.maxDistance = 10;
-    state.userLocation = null;
-
-    document.querySelectorAll("#technology-list input").forEach(function (input) {
-      input.checked = false;
-    });
-
-    document.getElementById("weeks-filter").value = "";
-    document.getElementById("position-input").value = "";
-    document.getElementById("max-distance").value = "10";
-    saveFilterSettings();
-    render();
+    resetFilters();
   });
 
   return button;
