@@ -17,7 +17,7 @@ Projektet är ett grupparbete i kursen Arbetsmetodik 2 (FE26).
 Sidan läser annonser från `internships.json` och visar dem i en lista. Status per story uppdateras efter varje sprint.
 
 | Nr | Story | Status |
-|----|-------|--------|
+| ---- | ------- | -------- |
 | 1 | Visa aktuella LIA-annonser | Pågår |
 | 2 | Filtrera på pendlingsavstånd | Ej påbörjad |
 | 3 | Filtrera på teknik | Ej påbörjad |
@@ -35,12 +35,14 @@ Hela backloggen med acceptanskriterier finns i [docs/backlog.md](docs/backlog.md
 Sidan använder `fetch` för att läsa datafilen, så den måste köras via en webbserver och inte öppnas direkt som en fil.
 
 1. Klona repot:
+
    ```
    git clone https://github.com/TJPP95/Arbetsmetodik-2.git
    ```
+
 2. Öppna mappen i VS Code.
 3. Installera tillägget **Live Server** om du inte har det.
-4. Klicka på **Go Live** nere till höger i VS Code. Sidan öppnas i webbläsaren, vanligtvis på http://127.0.0.1:5500.
+4. Klicka på **Go Live** nere till höger i VS Code. Sidan öppnas i webbläsaren, vanligtvis på <http://127.0.0.1:5500>.
 
 Inget ramverk, ingen backend och ingen databas behövs. Inställningar och egna annonser sparas i webbläsarens `localStorage`.
 
@@ -67,7 +69,7 @@ Annonserna ligger i `internships.json`, som är en lista med 120 annonser. Filen
 ```
 
 | Nyckel | Betydelse |
-|--------|-----------|
+| -------- | ----------- |
 | `id` | Unikt nummer för annonsen |
 | `title` | Rubrik |
 | `company` | Företagets namn |

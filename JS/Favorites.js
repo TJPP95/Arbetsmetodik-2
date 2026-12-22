@@ -60,7 +60,8 @@ function getVisibleAds() {
 }
 
 
-// Skapar favoritknappar på annonskorten
+// Skapar favoritknappar på annonskorten// 
+
 function addFavoriteButtons() {
 
   const container = document.getElementById("ads-container");
@@ -115,6 +116,7 @@ function updateFavoriteButtons() {
     const adId = card.dataset.adId;
 
     const ad = state.ads.find(function (item) {
+
       return String(item.id) === String(adId);
     });
 
@@ -204,7 +206,6 @@ function createFavoritesSection() {
 
     if (event.key === "Escape") {
       panel.hidden = true;
-
       toggleButton.setAttribute(
         "aria-expanded",
         "false"
@@ -256,64 +257,65 @@ function renderFavorites() {
 
     // Knapp för att komma till annonsen
     const showButton = document.createElement("button");
+
     showButton.textContent = "Visa annons";
     showButton.type = "button";
 
     showButton.addEventListener("click", function () {
 
-      const cards = document.querySelectorAll("#ads-container article");
+      // Hämtar annonser som matchar filtren
+      const visibleAds = getVisibleAds().filter(matchesDistance);
 
-      let matchingCard = null;
-
-      cards.forEach(function (card) {
-
-        const cardTitle = card.querySelector("h2");
-        const paragraphs = card.querySelectorAll("p");
-
-        const hasCompany = Array.from(paragraphs).some(function (p) {
-          return p.textContent === "Företag: " + ad.company;
-        });
-
-        const hasCity = Array.from(paragraphs).some(function (p) {
-          return p.textContent === "Ort: " + ad.city;
-        });
-
-        if (
-          cardTitle &&
-          cardTitle.textContent === ad.title &&
-          hasCompany &&
-          hasCity
-        ) {
-          matchingCard = card;
-        }
+      // Hittar annonsens plats i listan
+      const adIndex = visibleAds.findIndex(function (item) {
+        return String(item.id) === String(ad.id);
       });
 
-      if (matchingCard) {
-
-        // Öppnar annonsens informationsruta
-        const details = matchingCard.querySelector("details");
-
-        if (details) {
-          details.open = true;
-        }
-
-        // Rullar till annonsen
-        matchingCard.scrollIntoView({
-          behavior: "smooth",
-          block: "center"
-        });
-
-        // Stänger favoritmenyn
-        const panel = document.getElementById("favorites-panel");
-        const toggleButton = document.getElementById("favorites-toggle");
-
-        panel.hidden = true;
-        toggleButton.setAttribute("aria-expanded", "false");
-
-      } else {
+      // Kontrollerar att annonsen finns
+      if (adIndex === -1) {
         alert("Annonsen visas inte just nu. Kontrollera dina filter.");
+        return;
       }
 
+      // Räknar ut vilken sida annonsen finns på
+      currentPage = Math.floor(adIndex / adsPerPage) + 1;
+
+      // Uppdaterar annonslistan
+      render();
+
+      // Väntar tills annonskorten har uppdaterats
+      requestAnimationFrame(function () {
+
+        const matchingCard = document.querySelector(
+          '#ads-container article[data-ad-id="' + ad.id + '"]'
+        );
+
+        if (matchingCard) {
+
+          // Öppnar annonsens information
+          const details = matchingCard.querySelector("details");
+
+          if (details) {
+            details.open = true;
+          }
+
+          // Rullar till annonsen
+          matchingCard.scrollIntoView({
+            behavior: "smooth",
+            block: "center"
+          });
+        }
+
+      });
+
+      // Stänger favoritmenyn
+      const panel = document.getElementById("favorites-panel");
+      const toggleButton = document.getElementById("favorites-toggle");
+
+      if (panel && toggleButton) {
+        panel.hidden = true;
+        toggleButton.setAttribute("aria-expanded", "false");
+      }
     });
 
     // Knapp för att ta bort favorit
@@ -328,6 +330,7 @@ function renderFavorites() {
     item.append(title, company, city, showButton, removeButton);
 
     list.append(item);
+
   });
 
   updateFavoritesCount();

@@ -8,7 +8,7 @@
 - Gruppen lyckades samarbeta och lösa problem trots tekniska svårigheter och vissa konflikter.
 - Det fanns ett tydligt grundupplägg för hur arbetet skulle genomföras.
 
-2. Vad fungerade mindre bra?
+1. Vad fungerade mindre bra?
 
 - Arbetsfördelningen var inte tillräckligt tydlig.
 - Flera personer arbetade med samma User Story samtidigt, vilket ledde till att kod krockade.
@@ -17,7 +17,7 @@
 - Det saknades tydliga gemensamma regler för frånvaro och hur beslut skulle fattas när någon inte kunde delta.
 - Det uppstod ibland konflikter och osäkerhet kring vem som ansvarade för vad.
 
-3. Vad vi vill förändra inför sprint 2?
+1. Vad vi vill förändra inför sprint 2?
 Ni identifierade flera förbättringsområden:
 
 - Fördela arbetet tydligare genom att dela upp User Stories i mindre Tasks och ge varje person tydligare ansvarsområden.
