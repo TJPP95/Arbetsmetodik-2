@@ -1,38 +1,35 @@
 # LIA-sökaren
 
-En webbsida där studerande på yrkeshögskolan kan se alla LIA-annonser på ett ställe, sålla på pendlingsavstånd och teknik, och se vad som snart stänger.
+LIA-sökaren är en webbsida där studenter kan hitta LIA-platser (praktik). Sidan listar annonser från en JSON-fil och låter användaren filtrera, spara favoriter och lägga in egna platser. Projektet görs i kursen Arbetsmetodik 2 (FE26).
 
-Projektet är ett grupparbete i kursen Arbetsmetodik 2 (FE26).
+Sidan är byggd i ren HTML, CSS och JavaScript. Den använder inget ramverk och ingen backend.
 
-## Teamet
+## Team
 
 - Tim Pettersson
-- Linn Sunden
+- Linn Sundén
 - Carl Hörnell
 - Elin Wilhelmsson
 - Amira Alagha
 
-## Vad produkten gör
+## Funktioner
 
-Sidan läser annonser från `internships.json` och visar dem i en lista. Status per story uppdateras efter varje sprint.
+- **Annonslista:** annonserna hämtas från `internships.json` och visas som kort med företag, ort, sista ansökningsdag och tekniker. "Visa mer" visar beskrivning, antal veckor, startdatum och kontaktperson.
+- **Paginering:** annonserna visas uppdelade på sidor.
+- **Aktuella annonser:** annonser med passerad ansökningsdag visas inte. Kort som snart stänger får en markering.
+- **Filtrera på teknik:** tekniker hämtas automatiskt från annonsdatan. Man kan välja en eller flera, och annonser med minst en av de valda teknikerna visas.
+- **Mest efterfrågade tekniker:** teknikfiltret visar hur många aktuella annonser som söker varje teknik, med de vanligaste överst.
+- **Filtrera på längd på LIA:** man väljer antal veckor.
+- **Filtrera på ort och pendlingsavstånd:** man skriver eller väljer en ort och ett max avstånd (10, 25, 50 eller 100 km).
+- **Filtren fungerar tillsammans:** teknik, längd, ort och avstånd kan kombineras. Antalet matchande annonser visas under filtren.
+- **Rensa filter:** en knapp nollställer alla filter.
+- **Sparade filter:** filterinställningarna sparas i webbläsaren och finns kvar när sidan laddas om.
+- **Favoriter:** man kan markera annonser med ett hjärta. Favoriterna sparas i webbläsaren.
+- **Egen LIA-plats:** man kan lägga till en egen plats via ett formulär. Den visas överst som ett vanligt kort, går att filtrera, göra till favorit och ta bort. Egna platser sparas i webbläsaren.
+- **Felmeddelande:** om annonserna inte kan hämtas visas ett felmeddelande.
+- **Responsiv layout:** sidan fungerar på både dator, mobil och surfplatta.
 
-| Nr | Story | Status |
-|----|-------|--------|
-| 1 | Visa aktuella LIA-annonser | Pågår |
-| 2 | Filtrera på pendlingsavstånd | Ej påbörjad |
-| 3 | Filtrera på teknik | Ej påbörjad |
-| 4 | Se vad som stänger snart | Ej påbörjad |
-| 5 | Kom ihåg mina inställningar | Ej påbörjad |
-| 6 | Spara intressanta annonser | Ej påbörjad |
-| 7 | Mest efterfrågade tekniker | Ej påbörjad |
-| 8 | Lägg in en egen plats | Ej påbörjad |
-| 9 | Sök ort med fritext (frivillig) | Ej påbörjad |
-
-Hela backloggen med acceptanskriterier finns i [docs/backlog.md](docs/backlog.md).
-
-## Så kör du projektet
-
-Sidan använder `fetch` för att läsa datafilen, så den måste köras via en webbserver och inte öppnas direkt som en fil.
+## Starta projektet
 
 1. Klona repot:
    ```
@@ -40,13 +37,34 @@ Sidan använder `fetch` för att läsa datafilen, så den måste köras via en w
    ```
 2. Öppna mappen i VS Code.
 3. Installera tillägget **Live Server** om du inte har det.
-4. Klicka på **Go Live** nere till höger i VS Code. Sidan öppnas i webbläsaren, vanligtvis på http://127.0.0.1:5500.
+4. Klicka på **Go Live** längst ner.
+5. Sidan öppnas i webbläsaren, vanligtvis på http://127.0.0.1:5500.
 
-Inget ramverk, ingen backend och ingen databas behövs. Inställningar och egna annonser sparas i webbläsarens `localStorage`.
+Sidan måste startas via en server (som Live Server). Om du öppnar `index.html` direkt i webbläsaren kan annonserna inte hämtas.
 
-## Så är datafilen uppbyggd
+## Projektstruktur
 
-Annonserna ligger i `internships.json`, som är en lista med 120 annonser. Filen ändras aldrig av oss. Annonser som användaren lägger in själv sparas i `localStorage` med samma form.
+| Fil eller mapp | Innehåll |
+|----------------|----------|
+| `index.html` | Sidans struktur |
+| `JS/main.js` | Annonser, filter, egna platser och rendering |
+| `JS/Favorites.js` | Favoritfunktionen |
+| `JS/Paginering.js` | Pagineringen |
+| `JS/deadline.js` | Markering av annonser som snart stänger |
+| `CSS/style.css` | Utseende för sidan och filtren |
+| `CSS/Favorites.css` | Utseende för favoriter |
+| `CSS/Paginering.css` | Utseende för pagineringen |
+| `CSS/deadline.css` | Utseende för markeringen av annonser som snart stänger |
+| `CSS/header-footer.css` | Utseende för sidhuvud och sidfot |
+| `Bilder/` | Bilder, till exempel loggan |
+| `docs/` | Retrospektiv för sprint 1 och 2 |
+| `internships.json` | Annonsdata |
+
+## Datafilen
+
+Annonserna ligger i `internships.json`. Filen är en lista med annonser och ändras inte av sidan. Egna annonser sparas i webbläsaren (`localStorage`) och har samma form som annonserna i filen, med tillägget `isOwn: true`.
+
+En annons ser ut så här:
 
 ```json
 {
@@ -66,79 +84,48 @@ Annonserna ligger i `internships.json`, som är en lista med 120 annonser. Filen
 }
 ```
 
-| Nyckel | Betydelse |
-|--------|-----------|
-| `id` | Unikt nummer för annonsen |
-| `title` | Rubrik |
-| `company` | Företagets namn |
-| `city` | Ort |
-| `location` | Ortens koordinater (`lat` och `lng` i grader), används för avståndet |
-| `remote` | `true` om rollen är på distans |
-| `technologies` | Lista med tekniker som företaget efterfrågar |
-| `description` | Beskrivning av LIA-platsen |
-| `weeks` | Antal veckor |
-| `startDate` | Startdatum, ISO-format (ÅÅÅÅ-MM-DD) |
-| `applicationDeadline` | Sista ansökningsdag, ISO-format |
-| `postedDate` | Datum då annonsen lades upp, ISO-format |
+| Fält | Betydelse |
+|------|-----------|
+| `id` | Annonsens unika nummer |
+| `title`, `company`, `city` | Titel, företag och ort |
+| `location` | Ortens koordinater (`lat` och `lng`), används för avståndet |
+| `remote` | `true` om platsen är på distans. Sådana annonser visas alltid, oavsett avstånd |
+| `technologies` | Lista med tekniker som företaget söker |
+| `description` | Beskrivning av platsen |
+| `weeks` | Längd på LIA i veckor |
+| `startDate` | Startdatum (ÅÅÅÅ-MM-DD) |
+| `applicationDeadline` | Sista ansökningsdag (ÅÅÅÅ-MM-DD). Annonser där dagen passerat visas inte |
+| `postedDate` | Datum då annonsen lades ut |
 | `contact` | Kontaktperson med `name` och `email` |
 
-## Verktyg vi använder
+Avståndet mellan användarens ort och annonsens ort räknas fågelvägen med funktionen `distanceInKm`.
 
-- **Git** för versionshantering. Varje task görs i en egen branch med små commits.
-- **GitHub** för repot och pull requests. Alla ändringar granskas av någon annan i teamet innan de går in i `main`.
-- **VS Code** som utvecklingsmiljö, med tillägget Live Server för att köra sidan.
-- **Trello** för vår scrum-board.
+## Teknik
+
+- HTML, CSS och JavaScript (inget ramverk)
+- `fetch` för att läsa `internships.json`
+- `localStorage` för favoriter, egna annonser och filterinställningar
+
+## Verktyg
+
+- **Git och GitHub:** versionshantering. Varje task görs i en egen branch och mergas till `main` via en pull request som någon annan granskat.
+- **VS Code med Live Server:** vi skriver koden i VS Code och kör sidan lokalt med Live Server. Git används både i terminalen och i VS Codes Source Control.
+- **Trello:** Scrum-board med stories och tasks, där korten flyttas mellan kolumnerna i takt med arbetet.
+- **Teams:** kommunikation i gruppen, till exempel dailys och frågor om granskning.
+- **Webbläsarens utvecklarverktyg (Safari och Chrome):** felsökning av kod och layout, till exempel konsolen och mobilläget.
 
 ## Så arbetar vi
 
-### Scrum-board
+Vi arbetar enligt Scrum med två sprintar. Arbetet planeras som user stories i Trello, där varje story delas upp i tasks. Tim var scrum master för sprint 1 och Elin för sprint 2. 
 
-Vi använder en Trello-board med kolumnerna Backlog, Sprint, TODO, DOING, TEST, DONE och DONE (stories). Stories och tasks är numrerade (story 1, tasks 1.1, 1.2 …) så att det syns vilken story en task hör till.
+- Varje kort går genom listorna TODO, DOING, TEST och DONE.
+- Vi arbetar i en egen branch per kort, till exempel `feature/7-egen-plats`.
+- Commit-meddelanden börjar med kortets nummer, till exempel `7.1 formulär för egen LIA-plats`.
+- Varje kort får en pull request. En annan i gruppen granskar och testar PR:en och sen mergar den.
+- Ett kort är klart när det är granskat, mergat och kontrollerat i `main`.
+- Vi pushar inte direkt till `main`.
 
-- En task flyttas från TODO till DOING när någon börjar.
-- Den flyttas till TEST när en pull request är öppen och någon annan testar.
-- Den flyttas till DONE när den är mergad i `main`.
-- När alla tasks i en story är klara flyttas storyn till DONE (stories).
+## Kända begränsningar
 
-### Git-flöde
-
-- `main` ska alltid fungera. Ingen pushar direkt till `main`.
-- Varje task görs i en egen branch med namnet `feature/<task-nummer>-<beskrivning>`, till exempel `feature/1.2-hamta-data`.
-- Vi committar ofta, efter varje litet delmoment. Commit-meddelandet säger vad ändringen gör och varför.
-- Innan en pull request öppnas hämtar vi `main` och mergar in den i vår branch, så att eventuella konflikter löses i branchen och inte i `main`.
-- Varje pull request granskas och testas av någon annan i teamet. Först därefter mergas den.
-
-### Definition of done
-
-**En task är klar när**
-
-- koden ligger i en egen feature branch och har mergats till `main` via en pull request som någon annan i teamet har granskat
-- någon annan än författaren har testat ändringen i branchen innan merge
-- det fungerar i `main` efter merge, inte bara i branchen
-- det inte visas några fel i webbläsarens konsol
-- kortet på Trello-tavlan är flyttat till DONE
-
-**En story är klar när**
-
-- alla tasks som hör till storyn är i DONE
-- alla acceptanskriterier på story-kortet är uppfyllda
-- storyn går att demonstrera på sprint review
-- kortet är flyttat till DONE (stories)
-
-### Scrum-händelser
-
-Vi har daily varje arbetsdag, planning i början av varje sprint, review inför klassen i slutet av varje sprint och en retrospektiv efter varje review. Det som beslutas på retrospektiven skrivs ned i `docs/retro-sprint-1.md` och `docs/retro-sprint-2.md`. Scrum master roterar mellan sprintarna.
-
-## Mappstruktur
-
-```
-index.html          Sidans struktur
-style.css           Utseende
-main.js             Programkoden
-internships.json    Annonserna (ändras aldrig)
-docs/               Backlog och retrospektiv
-```
-
-## Vad som inte fungerar
-
-Fylls i sist.
+- Egna annonser, favoriter och filter sparas bara i den webbläsare där de skapades. De följer inte med till en annan dator.
+- Avståndsfiltret använder koordinater från annonserna. Orter som inte finns i annonsdatan kan inte filtreras på avstånd.
