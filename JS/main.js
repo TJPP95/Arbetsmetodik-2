@@ -589,7 +589,8 @@ function createOwnPlaceForm() {
 
 function createCard(ad) {
   const adElement = document.createElement("article");
-
+  adElement.dataset.adId = ad.id;
+  
   const title = document.createElement("h2");
   title.textContent = ad.title;
 
@@ -705,9 +706,24 @@ function render() {
     resultsCount.textContent = filteredAds.length + " matchande annonser";
   }
 
-  filteredAds.forEach(function (ad) {
-    container.appendChild(createCard(ad));
+  // Skapa en nyckel som känner av ändrade filter
+  const filterKey = JSON.stringify({
+    technologies: state.selectedTechnologies,
+    weeks: state.selectedWeeks,
+    position: state.position,
+    distance: state.maxDistance,
+    ads: filteredAds.map(function (ad) {
+      return ad.id;
+    })
   });
+
+  // Visa annonser med paginering
+  renderPaginatedAds(
+    filteredAds,
+    container,
+    createCard,
+    filterKey
+  );
 
   addFavoriteButtons();
 }
