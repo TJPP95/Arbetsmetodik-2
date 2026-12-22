@@ -145,12 +145,12 @@ function createWeeksFilter(weeks) {
   });
   select.value = state.selectedWeeks;
 
-select.addEventListener("change", function () {
-  state.selectedWeeks = select.value;
-  saveFilterSettings();
-  render();
+  select.addEventListener("change", function () {
+    state.selectedWeeks = select.value;
+    saveFilterSettings();
+    render();
   });
-return select;
+  return select;
 }
 
 function createFilterDropdown(title, content, placeholder) {
@@ -347,7 +347,7 @@ function createFilters() {
     createOwnPlaceForm()
   );
 
-  filters.append(topRow, bottomRow, resultsCount);  
+  filters.append(topRow, bottomRow, resultsCount);
 
   return filters;
 }
@@ -590,7 +590,7 @@ function createOwnPlaceForm() {
 function createCard(ad) {
   const adElement = document.createElement("article");
   adElement.dataset.adId = ad.id;
-  
+
   const title = document.createElement("h2");
   title.textContent = ad.title;
 

@@ -9,49 +9,49 @@ let currentPage = 1;
 let lastFilterKey = "";
 
 
-// Visa annonser med paginering //
+// Visa annonser med paginering 
 
 function renderPaginatedAds(ads, container, createCard, filterKey) {
 
-  // Kontrollera om filtren eller annonserna har ändrats //
+  // Kontrollera om filtren eller annonserna har ändrats 
   if (filterKey !== lastFilterKey) {
     currentPage = 1;
     lastFilterKey = filterKey;
   }
 
-  // Räkna ut antal sidor //
+  // Räkna ut antal sidor 
   const totalPages = Math.ceil(ads.length / adsPerPage);
 
-  // Säkerställ att aktuell sida finns //
+  // Säkerställ att aktuell sida finns 
   if (currentPage > totalPages) {
     currentPage = Math.max(1, totalPages);
   }
 
-  // Töm annonscontainern //
+  // Töm annonscontainern 
   container.innerHTML = "";
 
-  // Räkna ut vilka annonser som ska visas //
+  // Räkna ut vilka annonser som ska visas 
   const startIndex = (currentPage - 1) * adsPerPage;
   const endIndex = startIndex + adsPerPage;
 
-  // Hämta annonserna för aktuell sida //
+  // Hämta annonserna för aktuell sida 
   const adsToShow = ads.slice(startIndex, endIndex);
 
-  // Skapa annonskorten //
+  // Skapa annonskorten 
   adsToShow.forEach(function (ad) {
     container.appendChild(createCard(ad));
   });
 
-  // Visa sidknappar //
+  // Visa sidknappar 
   createPaginationButtons(totalPages, container);
 }
 
 
-//  Skapa sidknappar //
+//  Skapa sidknappar 
 
 function createPaginationButtons(totalPages, container) {
 
-  // Hitta eller skapa pagineringsbehållaren //
+  // Hitta eller skapa pagineringsbehållaren 
   let pagination = document.getElementById("pagination");
 
   if (!pagination) {
@@ -61,15 +61,15 @@ function createPaginationButtons(totalPages, container) {
     container.insertAdjacentElement("afterend", pagination);
   }
 
-  // Töm gamla knappar //
+  // Töm gamla knappar 
   pagination.innerHTML = "";
 
-  // Dölj pagineringen om den inte behövs //
+  // Dölj pagineringen om den inte behövs 
   if (totalPages <= 1) {
     return;
   }
 
-  // Föregående-knapp //
+  // Föregående-knapp 
   const previousButton = document.createElement("button");
 
   previousButton.textContent = "Föregående";
@@ -78,19 +78,24 @@ function createPaginationButtons(totalPages, container) {
   previousButton.addEventListener("click", function () {
     currentPage--;
     render();
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+
   });
 
   pagination.appendChild(previousButton);
 
 
-  // Skapa sidnummer //
+  // Skapa sidnummer 
   for (let page = 1; page <= totalPages; page++) {
 
     const pageButton = document.createElement("button");
 
     pageButton.textContent = page;
 
-    // Markera aktuell sida  //
+    // Markera aktuell sida  
     if (page === currentPage) {
       pageButton.classList.add("active-page");
     }
@@ -98,13 +103,18 @@ function createPaginationButtons(totalPages, container) {
     pageButton.addEventListener("click", function () {
       currentPage = page;
       render();
-    });
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+      });
+
 
     pagination.appendChild(pageButton);
   }
 
 
-  // Nästa-knapp  //
+  // Nästa-knapp  
   const nextButton = document.createElement("button");
 
   nextButton.textContent = "Nästa";
@@ -113,6 +123,10 @@ function createPaginationButtons(totalPages, container) {
   nextButton.addEventListener("click", function () {
     currentPage++;
     render();
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
   });
 
   pagination.appendChild(nextButton);

@@ -32,9 +32,11 @@ Sidan är byggd i ren HTML, CSS och JavaScript. Den använder inget ramverk och 
 ## Starta projektet
 
 1. Klona repot:
+
    ```
    git clone https://github.com/TJPP95/Arbetsmetodik-2.git
    ```
+
 2. Öppna mappen i VS Code.
 3. Installera tillägget **Live Server** om du inte har det.
 4. Klicka på **Go Live** längst ner.
